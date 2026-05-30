@@ -1,0 +1,725 @@
+Elle possédait une barre qui contenait le nom du programme, et deux flèches: une vers le bas qui transforme l"application en icône, et une vers le haut qui agrandit la fenêtre.
+Quand les données dépassaient la taille de la fenêtre, ces dernières était pourvues de barres de défilement horizontale et verticale.
+Pour chaque application DOS il y avait un fichier PIF, éditable, qui permettait de les exécuter sous certains paramètres: arguments, mémoire allouée, mode fenêtre ou plein écran.
+c"est-à-dire sans fenêtre, et l"utilisateur ne pouvait utiliser le menu système et ses options.
+Windows 2 possédait un logiciel d"impression qui fonctionnait en arrière-plan, permettant à l"utilisateur de poursuivre son travail.
+Sinon il possédait aussi un presse-papier, un panneau de configuration pour la couleur, les sons système et un panneau de contrôle pour la date et l"heure et les coordonnées géographiques.
+=== Windows/286 2. 10 et Windows/386 2. 10 sortent le, soit moins d"un an après la sortie de Windows 2. 0.
+Pour la première fois, un disque dur est nécessaire afin de pouvoir installer le système sur sa machine.
+En plus d"être opérationnel avec un Intel 80286, Windows/286 est doté d"un nouveau driver DOS, HIMEM. SYS, qui permet d"allouer plus de mémoire vive aux programmes (high memory area, HMA).
+Malgré son nom, cette version est également entièrement opérationnelle avec des processeurs 8088 ou 8086 mais n"utilisera pas de ce fait la HMA.
+peut être utilisée si présente.
+Par exemple, certains IBM Personal System/2 Model 25 était vendus à l"époque avec un 8086.
+Windows/386: Windows/386 apparaît comme beaucoup plus avancé que son prédécesseur.
+Il introduit un noyau en mode protégé, au-dessus duquel l"interface graphique et les applications s"exécutent en mode virtuel 8086.
+Il permet ainsi à des programmes MS-DOS de tourner en parallèle et évite ainsi de devoir suspendre ses applications en tâche de fond.
+Windows/386 permet également l"émulation par logiciel, utilisant les fonctions de gestion de la mémoire des 80386 de sorte que la RAM soit supérieure à 640 kb.
+À noter qu"en écrasant le fichier WIN200. BIN avec COMMAND. COM, il est également possible d"utiliser l"émulation EMS sous DOS sans démarrer l"interface graphique Windows.
+Cependant, la mémoire virtuelle n"est pas prise en charge, de sorte que plusieurs programmes DOS doivent s"adapter à la mémoire vive et, par conséquent, Microsoft recommandera d"acheter davantage de mémoire si nécessaire.
+Le, Windows 2. 11 est sorti pour Windows/286 et 386, apportant des changements mineurs par rapport à la gestion de la mémoire, un support AppleTalk et mettant à jour les pilotes d"impression.
+Aucune des deux versions ne fonctionne cependant avec les gestionnaires de mémoire DOS, tels que CEMM (Compaq Expanded Memory Manager) et QEMM (Quarterdeck Expanded Memory Manager).
+Ceci sera corrigé lors de la sortie de Windows 3. 0 deux ans plus tard, en.
+Le support de Windows 2. 1x s"est arrêté le.
+Le mithril (" éclat gris " en sindarin), également appelé " vrai-argent " ou " argent de la Moria ", est un métal de fiction issu de la Terre du Milieu dans l"œuvre de l"auteur britannique.
+Il apparaît notamment dans la série de romans Le Seigneur des anneaux.
+mais ne se ternissant pas, le mithril est très résistant aux chocs.
+Il peut être forgé et poli sans que ses qualités de légèreté et de solidité n"en soient altérées.
+Avidement recherché par les Elfes et les Nains de la Terre du Milieu pour ses propriétés uniques, il provoquera indirectement la chute de ces derniers, qui perdront à cause de lui la mine de la Moria.
+Le terme " est un terme sindarin composé de ", " gris ", et, " étincelant ".
+En quenya, ce métal se nomme.
+argent " ou " argent de la Moria ".
+Les Nains ont leur propre terme, secret, pour le désigner.
+=== Dans Le Seigneur des anneaux, Tolkien indique que les mines naines de la Moria (Khazad-dûm) constituaient l"une des sources principales connues de mithril.
+Cette caractéristique fonde largement la richesse des descendants de Durin et leur désir constant de reconquérir leur demeure en dépit des dangers.
+À Khazad-dûm, c"est en prospectant la veine principale de mithril que les Nains réveillèrent par erreur un Balrog des profondeurs de la mine, qui ruina les Nains et détruisit la Moria ().
+L"attrait et la possibilité d"obtenir du mithril, pour lequel ils avaient de nombreux usages, joua également un rôle dans l"installation des Elfes Ñoldor, dirigés par Celebrimbor en Eregion, aux portes de la Moria.
+Dans les Contes et légendes inachevés également, Tolkien indique que du mithril pouvait également être trouvé à Númenor au cours du Second Âge.
+=== La ductilité du mithril, sa solidité et la tenue de son éclat permettaient de nombreux usages.
+Un grand nombre d"artefacts importants de l"univers de la Terre du Milieu sont composés de mithril.
+Nenya, l"anneau de Galadriel, ou encore les heaumes des gardes de la citadelle de Minas Tirith.
+Un emploi particulier du mithril est son utilisation sous forme d’ithildin, un matériau visible seulement à la lueur des étoiles et de la lune.
+Dans Bilbo le Hobbit, la carte du Mont Solitaire de Thorin ne porte pas des inscriptions à base de mithril mais la plume qui a tracé ces runes était d"un alliage de mithril et d"argent, employée également pour l"inscription se trouvant sur la porte d"entrée ouest des mines de la Moria.
+Le mithril apparaît tard dans l"œuvre de Tolkien, lors de la rédaction du Seigneur des anneaux.
+Le terme fut ensuite rétrospectivement ajouté dans la troisième édition révisée de Bilbo le Hobbit, le terme remplaçant celui d"" acier argenté ", employé depuis la première édition (1937).
+Le nom mithril, parfois orthographié de façon légèrement différente, est employé dans de nombreux jeux vidéo et jeux de rôle pour désigner des matériaux proches, par l"apparence et les caractéristiques, du mithril de Tolkien.
+est également le nom d"une série de figurines illustrant le monde de Tolkien, créée en 1988 par le sculpteur Chris Tubb et éditée par la société Prince August.
+Pour vous motiver vous êtes autorisé à barrer un Pape dont vous avez fait l"effort d"améliorer sa biographie et de signer votre travail à coté (uniquement dans cette section, qui sera transférée en " discussion " à la fin de l"article de la semaine consacrée au conclave).
+ceci en remplacement ou complément du réseau actuel de satellites et pylônes.
+Le prototype fut construit en 2005 et les essais en vol ont commencé en 2006.
+Les aérostats comme le Stratellite flotteront dans l"atmosphère terrestre, plus bas qu"un satellite mais plus haut que le " courant-jet ", le couloir de vents très forts troposphériques reliés aux fronts météorologiques.
+Ces aérostats se posteront plus haut que les zones de phénomènes météorologiques, environ 20 kilomètres (13 mi.
+) au-dessus de la Terre.
+Un seul aérostat pourrait passer les émissions de radiodiffusion, de la radio et de la télévision numérique terrestre sur une grande région.
+L"aérostat aurait moins d"attente (jusqu"à 2000 fois de moins) qu"un satellite.
+Il s"agirait d"un ballon, genre ballon dirigeable, qui serait maintenu dans une position fixe grâce à des moteurs électriques alimentés par l"énergie solaire.
+La position sera déterminée par système de positionnement par satellites et contrôlée depuis un centre d"opérations au sol.
+Toutes les opérations seront télécommandées depuis le sol, il n"y aura pas d"opérateurs à bord de l"aérostat.
+Un seul Stratellite pourrait couvrir une superficie égale à celle de la France ou du Texas (à peu près ).
+Plusieurs séries de comics basées sur l"univers de L’Âge de cristal ont été publiées par différents éditeurs.
+s Run est une série de comics de Marvel adaptant et basé sur film de 1976 en sept volumes.
+Ce comics sera publié en France dans la revue petit format Eclipso n°64, 75 et 76 des éditions Arédit/Artima en 1978.
+Marvel publie un épisode en 1981 dans Bizarre Aventure n°28.
+Logan"s Run Annual qui est une séquelle de la série TV.
+Le volume Logan"s Run Annual contient trois BD avec les personnages de la série.
+Run est une adaptation du premier roman, publié par Malibu sous l"indice de publication Adventure Comics.
+La série est constituée de 6 épisodes parus entre et.
+=== Logan’s World === En 1991, après le succès de la première adaptation, Adventure Comics fait l"adaptation du deuxième roman.
+Storm Entertainment depuis 2015.
+de à une série en 6 épisodes plus un numéro 0. il s"agit d"une adaptation libre du premier roman.
+Run Black Flower.
+L"histoire fait suite aux romans.
+Elle a été publiée au USA en février et.
+Voici la liste des chefs de gouvernement d"Albanie.
+Gimli est un personnage du roman de J. R. R.
+Le Seigneur des anneaux.
+Il est choisi pour représenter sa race, les Nains, au sein de la Communauté de l"Anneau.
+Il est le fils de Glóin, l"un des compagnons de Thorin Lécudechesne dans Le Hobbit.
+Le nom Gimli provient du vieux norrois, comme ceux des treize nains du Hobbit, mais contrairement à eux, il n"apparaît pas dans le Dvergatal, le " catalogue des nains " de la Völuspá et du Gylfaginning.
+Manfred Zimmermann rappelle que le nom du père de Gimli, Glóin, dérive du vieux norrois glóinn " le Rougeoyant ", et propose d"interpréter -li comme un suffixe diminutif, ce qui donnerait à Gimli le sens de " petite flamme " ou " étincelle ", un nom hautement approprié pour le fils du Rougeoyant.
+Un Gimli apparaît également dans les Contes perdus, la première version des mythes du Silmarillion, écrite par Tolkien dans les années 1910-1920.
+Il s"agit d"un elfe dont l"ouïe était la plus fine qui ait été au monde, libéré en même temps que Beren de sa prison.
+) rédigé vers la même période traduit gimli par l"ouïe.
+Gimli naît en l"an 2879 du Troisième Âge.
+mettent au point l"expédition d"Erebor, en 2941, Gimli est jugé trop jeune pour se joindre aux compagnons de Thorin, parmi lesquels se trouve son père, Glóin. À la fin de l"an 3018, Glóin et Gimli se rendent à Fondcombe en quête de conseils: un messager du Mordor, la Bouche de Sauron, s"est présenté en Erebor, offrant les Anneaux de Pouvoir des nains en échange d"informations sur Bilbon Sacquet et les Hobbits.
+À la suite du Conseil d"Elrond, Gimli est choisi pour représenter les Nains dans la Communauté de l"Anneau.
+Lors du passage de la Fraternité dans la Lothlórien, Gimli tombe sous le charme de Galadriel, qui lui fait présent d"une mèche de ses cheveux.
+Il ne cesse ensuite de vanter la beauté et les charmes de la Dame de Lórien, notamment auprès d"Éomer, ce qui déclenche entre eux une querelle franche, mais courtoise.
+Le séjour de Gimli en Lórien fait également naître une profonde amitié entre Legolas et lui. Après la guerre de l"Anneau, Gimli mène une colonie de Nains dans les cavernes d"Aglarond, au Rohan.
+Son amitié avec Legolas lui permet, grâce à l"intercession de Galadriel, de partir pour Tol Eressëa en même temps que ce dernier, à la mort d"Aragorn, en l"an 120 du Quatrième Âge.
+== Dans les brouillons du Seigneur des anneaux, publiés dans, Gimli est nommé Frar, puis Burin, et est le fils de Balin.
+et qu"il se rend à Aglarond une fois par an.
+Ce n"est que plus tard que Tolkien le fait s"établir directement dans les Brillantes Cavernes.
+L"amour de Gimli pour Galadriel rappelle l"amour courtois médiéval.
+est interprété par Eric Lugg dans la première adaptation radiophonique du Seigneur des anneaux pour la BBC (1955).
+Chugg pour l"adaptation radiophonique américaine de Mind"s Eye (1979).
+Douglas Livingstone interprète Gimli dans la deuxième adaptation de la BBC (1981).
+Dans l"adaptation animée du Seigneur des anneaux de Ralph Bakshi en 1978, Gimli est doublé par David Buck dans la version originale et René Arrieu dans la version française.
+Le personnage est absent de l"adaptation en dessin animé du Retour du roi produite par Rankin/Bass (1980).
+Dans l"adaptation de Peter Jackson, le rôle de Gimli est tenu par John Rhys-Davies.
+Rhys-Davies est plus grand que les acteurs jouant les hobbits, mais étant de la même taille qu"Orlando Bloom et Viggo Mortensen (jouant Legolas et Aragorn), l"acteur Brett Beattie l"a doublé pour permettre de fixer sa taille.
+Il y acquiert un aspect " comique " plus présent que dans les livres.
+Il est également cité dans l"adaptation du Hobbit par Peter Jackson: lorsque les elfes sylvains capturent la Compagnie dans la Forêt Noire, Legolas s"empare du médaillon de Gloin, dans lequel se trouve un portrait du jeune Gimli.
+Legolas qualifie le jeune nain de "gobelin mutant".
+Gimli dans les comédies musicales produites par Clear Stage Cincinnati (2001-2003).
+Brooks Darrah joue Gimli dans l"adaptation sur scène des Deux Tours au de Chicago.
+Dans l"adaptation de trois heures créée à Toronto en 2006, Gimli est interprété par Ross Williams.
+La Guerre de l"anneau, Gimli est doublé par.
+Dans le jeu vidéo The lord of the rings: return to Moria, Gimli part à la Moria avec d"autres peuples nains pour reconquérir la mine.
+La Communauté de l"Anneau ( en anglais, Fraternité de l"Anneau dans la seconde traduction de Daniel Lauzon) plus souvent nommée Compagnie de l"Anneau, est dans le roman Le Seigneur des anneaux la troupe formée de neuf personnes qui est chargée d"amener l"Anneau unique vers la Montagne du Destin en Mordor.
+Elle donne son nom au premier tome de la trilogie, La Communauté de l"Anneau.
+L"adaptation cinématographique reprend le nom de la première traduction: La Communauté de l"Anneau.
+Elle a été formée à Fondcombe (Fendeval dans la deuxième traduction).
+= Pour les Hobbits de la Comté: Frodon Sacquet, le Porteur de l"Anneau.
+Samsagace Gamegie, dit Sam, jardinier de Frodon qui l"accompagne tout le long du récit.
+Meriadoc Brandebouc, dit Merry, ami et cousin de Frodon.
+Peregrin Touque, dit Pippin, ami et cousin de Frodon.
+Pour les Hommes: Aragorn, alias Grands-Pas, héritier légitime du trône de Gondor et d"Arnor.
+Boromir, fils de Denethor II le Seigneur et Intendant du Gondor.
+Pour les Elfes: Legolas, fils de Thranduil, roi des elfes sylvains de la Forêt de Grand"Peur.
+Pour les Nains: Gimli, fils de Glóin, du royaume d"Erebor.
+Et Gandalf le Gris, Maia incarné en magicien de l"ordre des Istari.
+le 25 décembre 3018 du Troisième Âge.
+Elle commence son voyage en longeant les Montagnes de Brume afin d"arriver par la Trouée du Rohan et se diriger vers l"Est.
+Les membres de la communauté sont attaqués sur leur route par les Wargs, puis sont repérés par les Crébains de Dunlande envoyés par Saruman le Blanc depuis l"Isengard.
+Ils traversent alors le col de Caradhras mais se heurtent aux maléfices du magicien.
+Acculés, ils décident de traverser les ténèbres de l"ancien royaume nain de la Moria.
+C"est là qu"ils découvriront le tombeau de Balin, cousin de Gimli, qui avait fondé une colonie quelques décennies plus tôt pour reconquérir la Moria.
+Dans ses ruines, la Communauté se trouve poursuivie par les Gobelins puis par un Balrog de Morgoth.
+Sur le pont de Khazad-Dûm, près des portes orientales, Gandalf tombe dans le gouffre face au Balrog jusqu"aux ultimes fondations de la pierre.
+La Communauté parvient ensuite en Lothlórien, en étant accueillis par le Seigneur Celeborn et Dame Galadriel.
+Trouvant repos et quiétude, les compagnons se virent offrir le pain de route elfique en grande quantité, le Lembas.
+Ils naviguèrent ensuite sur le fleuve Anduin, passant devant les portes de l"Argonath et parvenant à Amon Hen. Près des frontières septentrionales du Gondor, Boromir tente de s"emparer de l"anneau et Frodon se rend compte du danger que lui-même représente pour les autres membres de la Communauté.
+Il décide de continuer le chemin seul, mais Sam le rejoint.
+Boromir meurt en tentant de les sauver.
+Aragorn, Legolas et Gimli décident de poursuivre les Orques.
+== Pour Catherine Royer-Hémet, lorsque Elrond fonde la Communauté à la fin de son conseil, il procède là à la fondation d"un groupe d"individus liés par une même motivation, une sorte d"association à la façon des ordres de chevalerie de l"époque médiévale, ajoutant que les diverses traductions françaises du terme " " (communauté, fraternité et confrérie) accentuent cette idée.
+Claire Jardillier ajoute que " " est employé pour désigner les chevaliers du roi Arthur dans la légende arthurienne.
+Pierre Durand dit Pascal Pia, né le dans le arrondissement de Paris où il est mort le, est un écrivain, journaliste, érudit et résistant français.
+il en utilisa beaucoup d"autres comme: Avinin Mireur, Léger Alype, Pascal Rosé, etc.
+= Fils de Arthur Émile Durand, caissier, et de Rosine Bertrand, employée, domiciliés au 22 rue Philippe-de-Girard.
+Ce que nous savons de son enfance est relaté par l"écrivain néerlandais Edgar du Perron.
+Après la mort de son père, tombé en Champagne en 1915 durant la Première Guerre mondiale, il semble que Pierre Durand ait quitté le domicile maternel, muni d"un certificat d"études, pour se réfugier dans le Midi auprès de son grand-père maternel.
+Revenu à Paris, il vit dans des hôtels, autour de Montmartre, assure l"implantation parisienne d"une revue anversoise, Ça ira, et travaille dans une compagnie d"assurances, mais aussi chez l"éditeur Albin Michel.
+À compter de la fin 1921, il publie des poèmes en prose dans quantité de revues comme Les Cahiers idéalistes français, la revue Action (aux côtés de Fernand Fleuret et Max Jacob), Signaux, Montparnasse, L"Œuf dur, Le Disque vert.
+Dans Les Écrits nouveaux, Maurice Martin du Gard le range parmi les nouvelles voix prometteuses de la poésie et il fait son entrée à La Nouvelle Revue française. Mais c"est surtout avec son ami René Bonnel qu"il se lance en 1925 dans l"édition clandestine d"ouvrages érotiques.
+C"est ainsi qu"en 1928 il réalise par exemple les maquettes pour l"édition de Histoire de l"œil de Lord Auch (pseudonyme de Georges Bataille), illustré anonymement par André Masson.
+Il écrit aussi des poèmes, qu"il attribue faussement à Apollinaire, à Baudelaire et à Radiguet.
+Il renouvelle son talent de faussaire en faisant publier avec son ami Bonnel de prétendus inédits d"Apollinaire, comme Cortège priapique (1925) et Le Verger des amours (1927), orné de six pointes-sèches de Foujita.
+Le 12 novembre 1927, il épouse à Ixelles, Marie Ghislaine Yonnet.
+La Chasse spirituelle, censé être un manuscrit inédit très recherché d"Arthur Rimbaud, texte que Verlaine prétend avoir oublié chez sa femme au moment de leur escapade en Belgique.
+Le journal Combat publia des extraits du recueil qui est publié la même année au Mercure de France.
+Mais André Breton dénonce rapidement l’imposture, et les comédiens Akakia-Viala et Nicolas Bataille reconnurent être les auteurs de ce faux.
+Les Fermiers Généraux ", liquidé en décembre 1953 et qu"il doit revendre en catastrophe aux Éditions du Cap.
+Satrape du Collège de "Pataphysique, d"où naît une profonde amitié avec François Caradec.
+En juin 1953, pour un article publié dans ce même périodique, il est condamné pour propos diffamatoires envers Paul Auriol (1918-1992), le fils de Vincent Auriol.
+Simultanément, Pia signe aussi des chroniques dans La Quinzaine littéraire et dans Le Magazine littéraire.
+Parallèlement à cette activité de chroniqueur, Pascal Pia se mue en une agence de renseignements littéraires dont bien des chercheurs, bibliographes ou universitaires auront profité.
+C"est ainsi qu"en 1978, prolongeant et développant les travaux d"Apollinaire, Fleuret et Perceau, il publie en deux volumes une somme, qui fait toujours référence, sur les livres de l"enfer de la Bibliothèque nationale de France où sont rangés les ouvrages réputés ou considérés comme contraires aux bonnes mœurs, compilation de centaines de notices sur des ouvrages licencieux, dont certains sont absents de la Bibliothèque nationale: Les Livres de l"Enfer.
+Bibliographie critique des ouvrages érotiques dans leurs différentes éditions du XVIe siècle à nos jours.
+calmement désespéré ", qui aurait mis la littérature au-dessus de tout s"il n"avait pensé qu"il y avait quelque chose au-dessus de l"écriture: le silence.
+À la fin de sa vie, refusant qu"on parle de lui, interdisant que l"on écrive sur lui après sa mort, il revendique le " droit au néant ".
+À une courtisane, poème inédit de Charles Baudelaire, avec eaux-fortes par Pere Créixams, Paris, J. Fort éditeur, 1925.
+Les Sculpteurs nouveaux ", 1930.
+Peintres nouveaux ", 1930.
+Voyages en Perse et description de ce royaume par Jean-Baptiste Tavernier marchand français et illustrés de cartes, plans et autres images anciennes, publiés par Pascal Pia, éditions du Carrefour, Paris, 1930 La Vie de famille (sous le pseudonyme de Pascal Rosé), Paris, Gallimard, 1935.
+Écrivains de toujours ", 1952.
+Écrivains de toujours ", 1954.
+Romanciers, poètes et essayistes du XIXe siècle, Paris, Maurice Nadeau, 1971.
+Bouquins ", 2001.
+réédition en 1 volume, Paris, Fayard, 1998.
+Correspondance avec Albert Camus, Paris, Fayard-Gallimard, 2000.
+Pièces d"archives ", 2006.
+Psalmanaazaar, le menteur de Formose et autres textes, Saint-André de Najac, Patrick Fréchet, 2007.
+Céline en liberté.
+Céline écrites entre 1955 et 1977).
+Chroniques littéraires (1954-1977), Tusson, éditions du Lérot, 2012.
+Bouquet poétique des médecins, chirurgiens, dentistes et apothicaires, collection de l"Écritoire, 1933.
+Arthur Rimbaud, La Chasse spirituelle (apocryphe), Mercure de France, 1949.
+Guillaume Apollinaire, L"Hérésiarque et compagnie, Club français du livre, 1954.
+Beaumarchais, Théâtre complet, Club français du livre, 1956.
+Henri Calet, Contre l"oubli, Grasset, 1956.
+Le Livre de Poche ", Librairie générale française, 1970.
+Mademoiselle de Mustelle et ses amies (attribué à Pierre Mac Orlan), Jean-Jacques Pauvert / Ramsay, 1980.
+== Dans les représentations == Plusieurs strophes de A une courtisane sont citées dans les dialogues de Comment réussir quand on est con et pleurnichard, film de Michel Audiard sorti en 1974.
+Gaétan Boucher, O. C. (né à Charlesbourg le ) est un patineur de vitesse sur longue piste québécois quadruple médaillé olympique.
+Il conserva le titre d"olympien canadien le plus décoré des jeux d"hiver jusqu"aux Jeux olympiques d"hiver de 2002. À Québec, dans l"arrondissement Sainte-Foy-Sillery-Cap-Rouge, l"anneau de glace a été nommé en son honneur.
+de, " de basse fidélité ") est une expression apparue à la fin des années 1980.
+L"expression est l"antonyme de hi-fi (abr.
+de, " de haute fidélité ".
+Daniel Johnston est considéré comme l"un des pères fondateurs du son lo-fi.
+Rep and the Quotas, Patti Smith, Sex Pistols, Sonic Youth, Boredoms, Neil Young) et college rock (R. E. M., Camper Van Beethoven, Beat Happening).
+Les groupes se réclamant du lo-fi s"imposent rapidement en tant qu"instigateurs d"un des mouvements majeurs de la scène indépendante américaine de l"époque.
+À la tête de ce mouvement, Pavement, Dinosaur Jr, Sebadoh, et Guided by Voices.
+L"idée de Venom d"enregistrer en lo-fi des albums est reprise lors des années 1990 par la grande majorité des groupes de black metal comme Mayhem.
+Ceux-ci recherchent une saleté qui doit retranscrire ce que leur musique signifie. Aujourd"hui le terme a pris un sens très différent, avec sa popularisation via YouTube.
+Les vidéos faisant usage de l’appellation lo-fi diffusent du Lofi hip-hop, et sont reconnaissables à leur esthétique empruntée à lanime japonais, par exemple la Lofi Girl, ou à des séries d"animation américaines version " triste " (elles mettent par exemple en scène des Looney Tunes ou un Homer Simpson pensif).
+Cette esthétique visuelle et sonore est influencé par l"émergence nippo-américaine du lofi hip-hop qui regroupe des beats lents et harmonieux, parfois mélancoliques, destinés à l"étude, à la relaxation, ou à produire un " simple " fond sonore.
+L"expression est l"antonyme de hi-fi (abr.
+de, " de haute fidélité ".
+Depuis lors, on a de plus en plus tendance à regrouper toute la musique enregistrée à la maison sous l"appellation " lo-fi ".
+C"est de cette évolution qu"est née la " pop de chambre " (ou bedroom pop), un genre musical vaguement défini qui fait référence aux artistes qui enregistrent à la maison plutôt que dans des lieux d"enregistrement traditionnels.
+La " pop de chambre " est également évoquée pour décrire une esthétique distincte.
+En 2006, Tammy LaGorce du " définit la pop de chambre comme une " musique de blog qui tente de rendre le monde meilleur par le biais d"une chanson parfaite faite maison ".
+Dans les années 2010, les journalistes appliquent le terme sans discernement à toute musique dont la qualité de production est " floue ".
+Jean Meslier, ou Mellier, né à Mazerny le, est un prêtre et philosophe des Lumières français, curé d"Étrépigny dans l"archidiocèse de Reims où il est mort au début de l"été 1729.
+Son existence n"a été connue qu"à partir de la publication en par Voltaire, sous le titre de Testament de J. Meslier, d"un texte qu"il présentait comme un extrait d"un document beaucoup plus volumineux, retrouvé chez lui et dans lequel un curé professait avec détermination son athéisme, et se livrait par ailleurs à une critique radicale des injustices de la société de son temps dans un texte, au titre original de Mémoires des pensées et sentiments de Jean Meslier…, parfois considéré comme le texte fondateur de l"athéisme et de l"anticléricalisme militant en France.
+== Biographie == Né d"un père ouvrier en serge ou propriétaire et fabricant de laine du village de Mazerny, Gérard Meslier et de Symphorienne Braidy, il fit quelques études à l"école publique de sa paroisse où le curé le trouva doué, avant de les poursuivre au séminaire de Reims.
+Initié au sacerdoce en 1688, très estimé de ses supérieurs, il fut ordonné prêtre à la cathédrale Saint-Étienne de Châlons-sur-Marne, puis nommé le curé d"Étrépigny et de Balaives dans ses Ardennes natales, où il restera jusqu"à sa mort.
+Il avait pour amis deux curés, MM. Voiri et Delavaux qui inhumèrent son corps dans le jardin de la cure sans inscrire d"acte mortuaire sur les registres de sa paroisse.
+Les éléments biographiques donnés par Voltaire dans ses Lettres à S. A. le Prince de *** sur Rabelais, etc. sont entachés de nombreuses erreurs, il faudra attendre Maurice Dommanget pour avoir la première biographie sérieuse. D"après Voltaire, il choisissait pour bonnes des femmes n"ayant pas atteint l"âge canonique, sa conduite scandalisait et lui valait réprimandes et punitions de la part des autorités ecclésiastiques.
+Ses démêlés avec le châtelain du lieu lui en avaient valu d"autres.
+En effet, indigné par les mauvais traitements que faisait subir le seigneur de Touilly aux paysans de sa paroisse, Jean Meslier l"avait dénoncé un jour en chaire de vérité.
+Sévèrement tancé par l"évêché, il aurait alors cessé de faire parler de lui, se réservant pour l"écrit posthume dont il a publié des extraits.
+Thieriot entretient Voltaire de l"existence des manuscrits dans une lettre de.
+Des copies manuscrites circulent d"abord sous le manteau à Paris, dans le milieu des encyclopédistes.
+Ce n"est que 27 ans plus tard que Voltaire fait publier, en 1762, des extraits de l"œuvre dans un abrégé dont il réécrit certains passages suivant sa conception déiste, disant que l"original était " écrit dans un style de cheval de carrosse ".
+Jean Meslier suivi de son testament.
+Ablaing van Gissenburg, dit Rudolf Charles Meijer, et le milieu matérialiste-libre penseur hollandais publient une première édition complète en trois volumes in 8° de 350 pages chacun en 1864.
+La pensée de Meslier annonce la Révolution française et, bien au-delà, le socialisme utopique, le matérialisme, le communisme et l"anarchisme.
+Pour Régis Messac, le curé Meslier est un penseur libertin, " précurseur des philosophes qui proclameront bien haut leur croyance au progrès, et en la nécessité de ce progrès ".
+Ce testament philosophique fait de lui un précurseur des Lumières de tout premier plan.
+Il y est le premier à professer un athéisme sans concession tandis qu"il développe avant la lettre un matérialisme rigoureux et pose également en précurseur les bases d"une philosophie anarchiste, ainsi qu"une conception communiste de la société, selon Michel Onfray, qui le cite comme le premier philosophe athée radical et sans concessions (déisme, agnosticisme).
+Les présentent une grande période de trouble pour la foi chrétienne.
+Mais les diverses critiques qu"avait connues le christianisme de l"époque n"égalent pas en puissance de feu le manifeste de l"abbé Meslier, qui influencera les penseurs athées à venir.
+Ainsi, Anacharsis Cloots avait-il soumis à la Convention le projet d"ériger une statue à celui qu"il nomme " l"Intrépide ", " le Généreux ", " l"Exemplaire ", comme étant le premier prêtre à avoir " abjuré les idées religieuses et déchiré le voile de la superstition ".
+De même, les bolchéviques ont gravé son nom sur l"obélisque des Romanov, monument du jardin Alexandrovski élevé à Moscou pour les Romanov et transformé à la gloire des précurseurs du socialisme moderne, seul monument public qui célèbre la mémoire de Meslier.
+Le Testament a, quant à lui, été traduit en russe en 1924.
+= Fin du mois de.
+Renversement inattendu, le texte de Meslier est aussi révolutionnaire pour l’époque puisque les propositions athées qui y sont présentées ne sont cachées sous aucun subterfuge.
+L’auteur s’y déclare clairement athée et attaque directement la religion chrétienne en évitant la précaution habituelle qui entourait les textes philosophiques de l’époque qualifiés, à tort ou à raison, d’athées.
+Bien plus qu’une exposition de thèses athées, l’œuvre de Meslier se présente même comme une œuvre prosélyte s’attaquant directement à la foi du croyant: Meslier est conscient du caractère paradoxal de sa vie: pourquoi attendre la mort pour déclarer son athéisme?
+Il avoue sa peur, mais présente tout de même le caractère véridique de sa pensée athée.
+Il tient à ce que ses lecteurs tentent de le réfuter et, s’ils ne le peuvent, se rangent à son avis.
+S"ils craignent d"adopter cette position de leur vivant, ils devront le faire à leur mort: Meslier, comme les iconoclastes et contre les iconodules, voit dans les statues et images des églises des idoles.
+Il accuse les prêtres et exégètes d"interpréter la Bible à leur convenance, de maintenir leur emprise sur le peuple en utilisant la peur et de garder un silence complice face à l’abus des grands: L’athéisme de Meslier se veut donc quelque part humaniste, et n’est pas, contrairement à celui des libertins, mis en place afin de contrer la morale chrétienne.
+vous êtes tous payés pour cela ".
+Athée, matérialiste, dénonciateur de la misère sociale, Meslier avait donc mûri tout au long de sa vie une vive attaque contre les religions en général et le christianisme en particulier, n"adoptant cependant ces positions qu"à titre posthume.
+La lettre se termine sur l’annonce de l’existence d’un manuscrit déposé au greffe de la justice de la paroisse, où Meslier détaille ses thèses en trois manuscrits de trois cent soixante-six feuilles chacun.
+Le titre de ce manuscrit, à lui seul, présente l’ampleur de la tâche à laquelle Meslier a voulu s’attaquer: Le testament de Meslier se divise en huit parties.
+Elles ne sont que des inventions humaines.
+La foi, croyance aveugle, est un principe d’erreurs, d’illusions et d’impostures.
+Fausseté des " prétendues visions et révélations divines ".
+Erreurs de la doctrine et de la morale de la religion chrétienne.
+La religion chrétienne autorise les abus et la tyrannie des grands.
+Fausseté de la " prétendue existence des dieux ".
+Fausseté de l’idée de la spiritualité et de l’immortalité de l"âme.
+Parmi les thèses principales de cet ouvrage volumineux, l"une tente de réfuter l’existence de Dieu.
+Le premier argument de Meslier est celui de l’absence: comment un Dieu se voulant aimé, adoré et servi peut-il demeurer si " discret "?
+Ne devrait-il pas plutôt se présenter à nous comme une évidence certaine et irréfutable? Devant le caractère " discret ", l’absence de Dieu, Meslier s’interroge.
+Pourquoi Dieu ne nous fait-il pas connaître clairement et directement sa volonté, au lieu de laisser les hommes se disputer à son sujet, voire s’entre-tuer pour des querelles byzantines?
+Pour Meslier, soit Dieu existe et se moque de nous en nous conservant dans l’ignorance, soit Dieu n’existe tout simplement pas.
+On opposera sûrement à Meslier que Dieu se révèle aux hommes à travers la beauté du monde, l’œuvre de ses serviteurs ou bien par le biais de l’enseignement de son fils Jésus-Christ ou de l"Église.
+Notre-Dame de La Salette est une vision surnaturelle que deux enfants (Mélanie Calvat et Maximin Giraud) ont affirmé avoir reçue le en haut du village de La Salette-Fallavaux, près de Corps, en France, dans l"Isère.
+Cette apparition mariale, reconnue officiellement par l’Église catholique, a entraîné une dévotion à la Vierge Marie sous l"appellation de La Salette.
+Plusieurs églises et sanctuaires de par le monde lui sont consacrés. Notre-Dame de La Salette est aussi le nom du sanctuaire marial édifié sur les lieux de cette apparition, dans la montagne au-dessus de la commune de Corps.
+== Deux jeunes bergers, Mélanie Calvat, âgée d"un peu moins de, et Maximin Giraud, âgé de, disent avoir vu apparaître le samedi, aux environs de, sur une montagne proche du village de La Salette-Fallavaux, dans une lumière resplendissante, une belle dame en pleurs qui s"adresse à eux.
+Le soir, ils en parlent à leurs maîtres.
+La veuve Pra (dite veuve Caron), maîtresse de Mélanie, se dit d"avis qu"ils ont vu la Vierge Marie et on engage les enfants à tout raconter au curé de La Salette.
+Ils le font le lendemain dimanche au matin.
+Le curé pleure d"émotion, prend des notes et, de nouveau en larmes, parle du fait dans son prône.
+L"évêque de Grenoble, Philibert de Bruillard, une fois informé des événements, fait ouvrir une enquête canonique.
+Après conclusion de l"enquête, il publie le un texte destiné à être lu dans toutes les paroisses du diocèse où il proclame l"authenticité de l"apparition.
+En 1855, Jacques Ginoulhiac, évêque de Grenoble, après une nouvelle enquête confirme la décision de son prédécesseur.
+La Congrégation pour le culte divin publie le un décret inscrivant la célébration de la Vierge Marie sous le titre de La Salette dans le propre de France, au 19 septembre, à titre de mémoire facultative.
+Avant même la construction du sanctuaire, en 1848, l"évêque autorise la création de la confrérie Notre-Dame-Réconciliatrice, dont la dévotion est liée au message de la Vierge à La Salette.
+La première pierre d"une grande église est solennellement posée sur la montagne de La Salette, le, devant une grande assemblée de fidèles.
+Cette église sera plus tard promue au rang de basilique.
+Le dimanche 8 décembre 2024, jour de l"Immaculée Conception, la statue de Notre-Dame de La Salette est filmée avec des " larmes " coulant le long de ses joues.
+La vidéo, publiée sur les réseaux sociaux, enflamme la toile et trouve un écho dans le monde entier.
+La congrégation s"organise peu à peu autour du sanctuaire, elle est reconnue par le pape Léon XIII en 1879, et ses constitutions sont définitivement approuvées par Pie X en 1909.
+En 1930, naît la congrégation des Sœurs Missionnaires de Notre Dame de La Salette, et en 1962, cette congrégation féminine est officiellement rattachée à la branche masculine des (pères) missionnaires de Notre-Dame de la Salette.
+À partir de 2006, l"intégration de laïcs dans l"ordre se structure et s"organise: on parle alors de laïcs salettins suivant un programme de rencontres et de formations, dans une spiritualité salettine.
+= Si le sanctuaire de Notre Dame de La Salette est devenu un lieu de référence dans le Dauphiné, attirant des pèlerins et touristes du monde entier, il existe aussi de nombreux lieux de culte dans le reste du pays et dans le monde.
+la chapelle de Notre-Dame de La Salette à Saint-Leu de l"Ile de La Réunion où des milliers de pèlerins viennent durant toute l"année ainsi que lors d"une messe annuelle chaque 19 septembre afin de remercier la Vierge et lui demander des grâces.
+marial de La Salette dans le diocèse d"Imus (Philippines).
+JPG|Sanctuaire de La Salette à Oliveira de Azeméis (Portugal).
+N.-D. de La Salette à Rome (Italie).
+Rathaus. jpg|Église de Boms (Allemagne).
+Marie. jpg|Église d"Etikhove (Belgique).
+Fichier: Criciúma SC- 03. 06. 2014 030. JPG|Église de Criciúma (Brésil).
+Bayside jeh. jpg|Église de Bayside (États-Unis).
+Fichier: La Salette Shrine, Attleboro, Massachusetts. jpg|Église d"Attleboro (États-Unis).
+Ornithogalum est un genre de plantes monocotylédones, les ornithogales.
+Il appartient à la famille des Liliaceae selon la classification classique.
+La le place dans la famille des Asparagaceae.
+sont des plantes vivaces par leur bulbe, à feuilles basales, dont l"inflorescence se présente sous forme de racème ou de corymbe.
+Les fleurs sont étoilées, blanches ou verdâtres, à six tépales identiques (trois pétales et trois sépales pétaloïdes) et à six étamines.
+Le fruit est une capsule à six angles.
+Certaines espèces contiennent des alcaloïdes, dont la colchicine.
+Le genre contient des espèces toxiques et d"autres comestibles.
+Le nom du genre (déjà utilisé en grec et en latin) est formé sur les mots grecs ornithos (= oiseau) et gala (= lait), peut-être en raison de la forme et de la blancheur des pétales de l"ornithogale en ombelle, à moins qu"il ne s"agisse d"une allusion à une fleur belle ou rare comme le " lait d"oiseau ".
+= Désignée en France sous le nom poétique d"étoile de Bethléem (en anglais ), elle est parfois confondue avec l"ornithogale en ombelle.
+Ce nom vernaculaire est également parfois utilisé pour désigner le genre en raison de ses fleurs en forme d"étoiles à six branches, d"après l"étoile de Bethléem qui est apparue dans le récit biblique de la naissance de Jésus. Étoile de Bethléem, en français, désigne l"ornithogale d"Arabie (Ornithogalum arabicum) alors qu"en anglais la traduction de ou est couramment utilisée comme nom vernaculaire désignant non seulement Ornithogalum umbellatum mais également un certain nombre d"espèces du genre Ornithogalum. Étoile de Bethléem désigne également une autre espèce, appartenant à un autre genre: Hippobroma longiflora.
+Comme il porte à confusion pour les botanistes, c"est un nom vernaculaire qui n"est pas recommandé, bien qu"usité.
+est une ville italienne d"environ située en région Toscane, et constituant un important port de ferrys vers la Corse et la Sardaigne.
+La superficie de la ville est de.
+Elle se situe à trois mètres au-dessus du niveau de la mer.
+Livourne est sur une surface plane, sauf au sud de la ville, où commencent à se dessiner quelques collines.
+Les côtes de la ville sur la mer de Ligurie sont planes, comme c"est le cas de Carrare à Piombino.
+La ville n"est traversée par aucun cours d"eau important, mais uniquement par quelques petits torrents.
+Livourne est une ville à climat méditerranéen.
+Les étés par exemple sont généralement chauds et secs avec des températures allant de à et des pics de température de.
+Les pluies tombent fréquemment à une période allant de septembre à mars, avec parfois de violents orages d"automne (typiques de méditerranée).
+L"automne reste doux avec des températures allant de à en moyenne.
+La neige, elle, n"est pas à exclure car même si Livourne est située sur le littoral, les plaines et montagnes froides à l"intérieur de l"Italie peuvent faire effet sur la ville en hiver.
+Les chutes de neige à Livourne tombent souvent entre décembre et février, là où les perturbations faisant un "retour d"est" ramènent une vague de froid en provenance de l"Europe centrale.
+Les origines === Livourne était à son origine un petit village de pêcheurs, sur la côte tyrrhénienne, dans une petite baie naturelle, à quelques kilomètres au sud de l"embouchure de l"Arno et de la ville de Pise.
+Alors que ses sœurs toscanes, Florence, Lucques et Pise connaissaient une forte activité artistique, culturelle et commerciale, Livourne restait en marge de l"histoire.
+L"événement qui changea de manière définitive la destinée du petit village est l"ensablement naturel de l"unique débouché sur la mer que possédait la république de Pise: l"antique Porto Pisano, déjà connu des Étrusques et des Romains.
+Pise fut forcée de trouver une alternative pour maintenir le trafic maritime et ses échanges commerciaux.
+C"est ainsi sur le village de Livourne, dès lors fortifié et équipé, que la république jeta son dévolu.
+Au début du XIVe siècle, un phare (" il Fanale ") fut construit, et vers la fin du même siècle, une enceinte fortifiée fut élevée autour de la ville.
+L"essor florissant du port suscita la convoitise des grands voisins de Pise, que sont Gênes et Florence.
+Avec le déclin de la république de Pise, Livourne changea de main à plusieurs reprises, d"abord avec les Génois, puis avec les Français.
+C"est finalement sous la domination de Florence que la ville tomba en 1421, pour 100 000 florins d"or.
+Il faudra attendre 1500 et l"arrivée des Médicis pour assister à l"explosion démographique et commerciale de Livourne.
+Les Médicis, à commencer par Cosme, premier grand-duc de Toscane, réussirent à faire de Livourne un des plus grands ports de la Méditerranée.
+Il y fut construit un canal navigable (Canale dei Navicelli), entre Pise et Livourne, les Médicis créèrent l"Ordre des Chevaliers de San Stefano, dont la flotte était basée dans le port de Livourne.
+Le fils aîné de Cosme, François de Médicis, demanda à des architectes et des artistes renommés de l"époque, comme Bernardo Buontalenti, Alessandro Pieroni et Giovanni de Médicis, de réaliser les plans de la nouvelle ville.
+Celle-ci devait être la " ville idéale ".
+Le résultat est une ville splendide, avec des quartiers, des places et des routes dessinés avec un grand sens de l"urbanisme.
+Mais elle devait aussi être une ville forteresse, de forme pentagonale, entourée de murs imposants, remparts et " fortifications à la moderne ".
+=== En 1587, Ferdinand, frère de François de Médicis et fils de Cosme, prend la charge de grand-duc.
+C"est à lui que la ville doit son statut de port franc, et dès lors, les échanges commerciaux connurent une augmentation vertigineuse.
+Constitution Livournaise " (Costituzione Livornina).
+Ces lois prévoyaient l"immunité, des privilèges et des exonérations en faveur des marchands, quelle que soit leur provenance, mais pas seulement.
+Ces lois garantissaient également et surtout la liberté de culte.
+Terre de Livourne " (Terra di Livorno).
+Ferdinand, grand-duc de Toscane, proclama le: ".
+A tutti voi, mercanti di qualsivoglia nazione, Levantini, Ponentini, Spagnoli, Portoghesi, Greci, Tedeschi, Italiani, Ebrei, Turchi, Mori, Armeni, Persiani ed altri [.] concediamo [.] reale, libero e amplissimo salvacondotto e libera facoltà e licenza che possiate venire, stare, trafficare, passare e abitare con le famiglie e, senza partire, tornare e negoziare nella città di Pisa e terra di Livorno.
+Ces lois donneront à Livourne les caractéristiques d"une ville cosmopolite, tolérante, multiraciale et multi-religieuse.
+N"importe qui peut professer son culte, de nombreux édifices religieux et cimetières seront construits par les diverses communautés religieuses et étrangères de la ville: Juifs (Gorneyim), Arméniens, Grecs, Hollandais. Livourne est connue comme le dernier feu de la Nation juive portugaise.
+Base commerciale et culturelle, celle-ci joua le rôle de la communauté mère dans l"évolution des deux communautés sœurs, celles d"Amsterdam et de Tunis.
+Par la permanence de ses contacts étroits avec le monde arabe, elle assura la pérennité de cette identité maranne.
+Ce libéralisme marchand fit aussi de Livourne un centre de recel de blanchiment d"argent de trafics et de vente d"esclaves, entre pirates des corsos tant barbaresque que chrétien.
+=== XVIIIe siècle: la Maison de Lorraine === Jean Gaston de Médicis est le dernier représentant de la dynastie des Médicis, après Cosme II, Ferdinand II et Cosme III.
+Il meurt en l"an 1737 sans descendance, et Livourne, à laquelle il avait été attribué le titre de Ville au tout début du XVIIe siècle, dépasse alors les.
+La ville voit donc la Maison de Lorraine s"installer au pouvoir à la place des Médicis.
+Le premier représentant des Lorraine à assumer le titre de grand-duc de Toscane, est François II, mari de Marie Thérèse, fille de Charles VI, qui devient en 1745, Empereur d"Autriche et Empereur romain germanique.
+François II constituera un Conseil de Régence qui siège à Florence. Durant cette période, la ville connaît une forte expansion, au-delà du périmètre portuaire et de la zone côtière.
+La ville s"élargit, s"éloignant progressivement des fortifications, pour aller à la périphérie.
+Dans cette même période, on assiste à une importante reprise du commerce, des arts mais aussi de l"édition, qui trouve à Livourne un terrain fertile pour s"exprimer grâce au climat de tolérance de la ville.
+pene) de Cesare Beccaria en 1764 et, en 1770, le premier volume italien de l"Encyclopédie de Diderot et d"Alembert.
+En 1765, Léopold de Toscane succède à François II, après la mort de celui-ci.
+Il continua le projet urbanistique de son prédécesseur tout en donnant une impulsion nouvelle à la ville, en favorisant l"intégration de l"économie locale à celle de la région.
+Mais l"une des mesures les plus significatives est au niveau législatif.
+Il instaure une mesure d"avant-garde pour l"époque, à savoir l"abolition de peine de mort, en 1786.
+= En 1790, Léopold devient empereur.
+Par conséquent son fils Ferdinand III devient grand-duc de Toscane.
+C"est durant son règne que la ville sera conquise par les Français (Napoléon Bonaparte, en 1796), les Espagnols et les Anglais.
+En 1849, pendant les rébellions qui chassent le grand-duc Léopold II de Toscane, Livourne se proclama République autonome, et c"est la dernière ville toscane à capituler devant les Autrichiens qui restaurent le grand-duché. C"est ce même Léopold II qui sera obligé d"abandonner le trône en 1859, marquant la fin définitive du grand-duché de Toscane et de la maison de Lorraine à sa tête.
+Dès 1860, l"histoire de Livourne se fondera sur celle de l"Italie, avec la proclamation de l"unité italienne.
+En 1865, la ville perdra son statut de port-franc, ce qui entraînera une baisse drastique de l"activité commerciale et du trafic maritime, mais la naissance et le développement du " Chantier naval Orlando ", changera la face de la ville et amènera de nouvelles ressources.
+Un évènement fondamental pour la ville se produit le, avec la naissance de l"Académie Navale.
+L"Académie est un institut qui forme les officiers de la marine militaire italienne.
+Le début du XXe siècle voit fleurir de nombreux projets de valeur architecturale et urbanistique: d"élégants établissements thermaux et balnéaires, un funiculaire pour le " Santuario " (Sanctuaire) de Montenero, ainsi que la nouvelle gare ferroviaire.
+De nouveaux théâtres sont créés et le centre historique de la ville est entièrement rénové.
+En 1936, est constituée la société ANIC (Azienda Nazionale Idrogenazione Combustibili), un groupe énergétique, qui donnera, avec son complexe pétrochimique, un aspect plus industriel à la ville.
+Le déclenchement de la Seconde Guerre mondiale va bouleverser profondément l"histoire et l"aspect de Livourne.
+Le, la ville subit le premier d"une très longue série de bombardements (plus de 100).
+Les B-17 des forces alliées déversèrent des tonnes de bombes sur la ville avec pour cibles stratégiques, la raffinerie ANIC, les aciéries Motofides et le port, qui furent tous détruits.
+La loi universelle de la gravitation ou loi de l"attraction universelle, découverte par Isaac Newton, est la loi décrivant la gravitation comme une force responsable de la chute des corps et du mouvement des corps célestes, et de façon générale, de l"attraction entre des corps ayant une masse, par exemple les planètes, les satellites naturels ou artificiels.
+Il s"agit, parmi les quatre interactions élémentaires, de la première qui a été découverte.
+== Expression mathématique selon Newton == Deux corps ponctuels de masses respectives M_A et M_B s"attirent avec des forces vectoriellement opposées et de même valeur absolue.
+Cette valeur est proportionnelle au produit des deux masses, et inversement proportionnelle au carré de la distance qui les sépare.
+Ces 2 forces opposées ont pour axe commun la droite passant par les centres de gravité de ces deux corps.
+{F}_{A/B} et {F}_{B/A} en newton (N) où G est la constante gravitationnelle.
+\mbox{N}\cdot \mbox{m}^2 \cdot\ \mbox{kg}^{-2} ou aussi {\rm \ m^3 {\cdot} kg^{-1} {\cdot} s^{-2} }.
+Les dialogues sont inspirés entre autres des "duels d’éloquences", comme le dit Juanjo Guarnido  (dans Les Dessous de l’enquête) que se livraient Humphrey Bogart et Lauren Bacall dans l’adaptation du roman Le grand sommeil.
+cinématographique ", la narration, les couleurs ainsi que les thèmes abordés sont les films de Cornell Woolrich et Raymond Chandler ainsi que les scénarios d’Agent Secret X-9, raconte les aventures de John Blacksad dans le milieu du jazz et des drogues dures à La Nouvelle-Orléans.
+= Cette fois, il s"agit d"une histoire se déroulant à la Nouvelle-Orléans, où Blacksad est chargé de retrouver le pianiste Sebastian "Little hand" Fletcher, porté disparu depuis des mois.
+Ce tome aborde le sujet de la, un thème cher à Juan Díaz Canales, à travers des personnages ouvertement inspirés de Jack Kerouac (le lion Chad), Allen Ginsberg (le bison Abe) et William Burroughs (le flamant rose Billy).
+On y trouve également d"autres références culturelles, par exemple à L"Équipée sauvage à travers les personnages des motards.
+Après les tomes 1 à 4 qui portaient chacun en couverture une couleur propre (successivement noir, blanc, rouge et bleu), la couverture du cinquième est jaune ( voulant également dire " jaune " en espagnol).
+Ce tome a parfois été considéré comme " le plus faible de la série ", notamment à cause du scénario, jugé " inférieur " à ceux des tomes précédents, même si le dessin reste de grande qualité.
+Ces sixième et septième volumes se déroulent à New York, et évoquent les luttes de pouvoir entre mafias, syndicats, municipalité.
+Blacksad se confronte à la corruption d"un puissant architecte, Solomon, prêt à tout pour ses projets d"urbanisme.
+La ville est explorée depuis les hauteurs des buildings et des ponts jusqu"au profondeur du métro.
+Ce diptyque est aussi celui qui voit le retour d"Alma dans la vie de John.
+Les Dessous de l’enquête en catalan et espagnol Азбука-Аттикус: Les Dessous de l’enquête en russe (regroupé avec le tome 5) Rêve-en-Bulles: L’Atelier de Juanjo Guarnido Big wow!
+The Art of Juanjo Guarnido Big wow!
+The Art of Juanjo Guarnido Big wow!
+met en scène des animaux anthropomorphes.
+ainsi, le fait que Blacksad soit un chat lui confère une grande agilité.
+Par exemple, dans Amarillo, les motards sont représentés sous forme de moutons, ce qui permet à la fois de souligner le caractère grégaire des groupes de motards mais aussi de créer un décalage entre le stéréotype du mouton docile et le côté libre et rebelle de ces personnages et traduit et publié en français l"année suivante aux éditions La Loutre Rôliste.
+Une adaptation en jeu vidéo de Blacksad a été annoncée par l"éditeur Microids.
+Ys Interactive et madrilène Pendulo Studios, le jeu est prévu Q4 2018 sur Nintendo Switch, PlayStation 4, Xbox One et PC/Mac.
+En juin 2018, Microids présente les premières images du futur jeu, qui s"intitulera (Dans la peau).
+La sortie est prévue pour le 5 novembre 2019.
+Steve Smith, né le à Highland Park au Michigan (États-Unis), est un joueur américain de basket-ball ayant évolué dans le championnat NBA de 1991 à 2005.
+Smith, qui joue au poste d"arrière shooteur, est considéré comme un joueur d"expérience très adroit au tir à 3 points.
+Il a participé au All-Star Game en 1998 et a remporté la médaille d"or aux Jeux olympiques 2000 à Sydney.
+= Issu de l"université de Michigan State, Steve Smith est sélectionné en de la draft 1991 de la NBA par le Heat de Miami.
+Sa première saison, avec 12 points de moyenne, lui vaut d"être nommé dans la All-Rookie first team.
+Il évoluera pendant trois saisons à Miami avant d"être échangé au début de la saison 1994-1995 aux Hawks d"Atlanta avec Grant Long contre Kevin Willis.
+C"est là qu"il établira les plus belles années de sa carrière, en tournant à près de 20 points de moyenne pendant 5 saisons et en obtenant une sélection au All-Star Game 1998.
+Les Hawks le transfèrent durant l"intersaison 1999 aux Trail Blazers de Portland en échange du talentueux mais caractériel Isaiah Rider et de Jim Jackson.
+Son apport offensif s"érode sensiblement, mais Smith est quand même appelé dans la Team USA qui remporte l"or face à la France lors des Jeux olympiques 2000 à Sydney.
+Après deux honnêtes saisons à Portland (14, 9 et 13, 6 points de moyenne), il est échangé aux Spurs de San Antonio contre Derek Anderson et Steve Kerr pendant l"été 2001.
+Pendant les playoffs, David Robinson charrie les très fortes lacunes défensives de Smith en déclarant Steve a fait un excellent boulot en criant à l"aide à chaque fois que son défenseur avait le ballon.
+Il n"est plus qu"un joueur d"appoint, mais réalise un coup d"éclat en marquant 25 points lors de la septième manche décisive face au Heat de Miami lors du premier tour des playoffs.
+Malgré sa performance, les Hornets perdent le match et la série.
+Son contrat terminée, il rejoint la nouvelle franchise des Bobcats de Charlotte, où il fait figure de vétéran de l"effectif.
+Mais durant la saison, Bernie Bickerstaff, l"entraîneur des Bobcats, décide de transférer Smith pour laisser plus de temps de jeu aux jeunes joueurs.
+Dans un transfert très fair play de la part des Bobcats, il est transféré chez l"équipe de ses débuts, le Miami Heat, qui est un sérieux prétendant au titre en échange de Malik Allen.
+Il annonce finalement sa retraite en.
+Il fut considéré par la critique internationale comme l"un des réalisateurs les plus politisés de son pays et de son époque.
+Fils d"un couple d"acteurs espagnols, Rafael Bardem et, il était aussi le frère de l"actrice Pilar Bardem et l"oncle de Javier Bardem.
+= Après des études d"ingénieur agronome, il obtient le diplôme de l"Institut des investigations et expériences cinématographiques de Madrid.
+Il débute en réalisant, avec Luis García Berlanga, un court métrage documentaire Paseo sobre une guerra antigua (1948).
+Mr Marshall (1952), pour lequel il participe au scénario.
+Son premier film, personnel à double titre, Les Comédiens (Cómicos, 1953) décrit la réalité du monde théâtral qu"il connaît bien pour être lui-même fils de comédiens.
+Par la suite, Bardem exerce une critique pénétrante des mœurs de la classe bourgeoise sous le régime franquiste, en particulier dans deux œuvres très réussies: Mort d"un cycliste (1954) et Grand-rue (1956).
+Lui reprochant son appartenance au parti communiste d"Espagne, les autorités franquistes ordonnent son incarcération en 1956, avant même qu’il puisse finir Grand-rue.
+La censure de la bureaucratie du Caudillo s"exerce assez régulièrement contre lui en interdisant notamment la publication de sa revue cinématographique Objectivo.
+En 1986, il reçoit la médaille d"or du mérite des beaux-arts du ministère de l"Éducation, de la Culture et des Sports espagnol.
+Le cinéma espagnol lui a décerné, à titre posthume, le prix Goya d"honneur pour l"ensemble de son œuvre.
+Juan Antonio Bardem a quatre enfants, dont Juan, Rafael et María.
+Il meurt d"une défaillance cardiaque en.
+En mathématiques, une matrice stochastique (aussi appelée matrice de Markov) est une matrice carrée (finie ou infinie) dont chaque élément est un réel positif et dont la somme des éléments de chaque ligne vaut 1.
+Cela correspond, en théorie des probabilités, à la matrice de transition d"une chaîne de Markov.
+Une matrice M \in \mathcal{M}_n (\mathbb{R}) est dite stochastique si toutes ses entrées sont positives (ou nulles) et si, pour tout i = 1,., n, on a \sum_{j=1}^n m_{ij} = 1, c"est-à-dire que la somme des coordonnées de chaque ligne vaut 1.
+Une matrice stochastique est dite régulière s"il existe un entier k > 0 tel que la matrice M^k ne contient que des réels strictement positifs.
+si la somme des éléments de chaque ligne et de chaque colonne vaut 1, autrement si M et sa transposée M^t sont stochastiques.
+Une autre caractérisation des matrices stochastiques est donnée par: M est une matrice stochastique si et seulement si M\ge0 (ses coefficients sont positifs ou nuls) et Me=e, où e désigne le vecteur de \mathbb{R}^n dont toutes les coordonnées valent 1.
+Si M est une matrice stochastique, on appelle vecteur stable pour M un vecteur ligne non nul v tel que vM=v, autrement dit: un vecteur propre à gauche pour la valeur propre 1 (et M possède toujours au moins un vecteur stable).
+Si M est une matrice stochastique, alors ||Mx||_{\infty} \le ||x||_{\infty} pour tout x \in \mathbb{C}^n, de sorte que le rayon spectral \rho (M) \le 1.
+Or, comme Me = e, on a en fait \rho(M)=1.
+Le produit de deux matrices stochastiques est stochastique.
+Toute matrice stochastique indexée par E×E opère sur l"espace des applications bornées de E dans \mathbb{R}.
+Si M est une matrice stochastique et si p est une probabilité alors pM est une probabilité.
+M = \begin{pmatrix} 0{,}5 & 0{,}3 & 0{,}2 \\ 0{,}2 & 0{,}8 & 0 \\ 0{,}3 & 0{,}3& 0{,}4 \end{pmatrix}. Le vecteur \begin{pmatrix}3 & 6 & 1\end{pmatrix} est stable pour M. La matrice stochastique M est régulière car M^2 = \begin{pmatrix} 0{,}37 & 0{,}45 & 0{,}18\\ 0{,}26 & 0{,}70 & 0{,}04\\ 0{,}33 & 0{,}45 & 0{,}22 \end{pmatrix}.
+les coordonnées de t sont toutes strictement positives.
+De plus, si x0 est une loi initiale quelconque (i. e.
+quand k \to \infty.
+C’est-à-dire: \lim_{k \to \infty} \mathbf{x}_0 A^k = \textbf{t}.
+Le rôle des matrices stochastiques est important, notamment dans l"étude des chaînes de Markov.
+Une caractéristique importante des matrices doublement stochastiques (ou bistochastiques) est fourni par les matrices de permutation P(\sigma), \sigma \in \mathcal{S}^n, dont les coefficients valent p_{ij} = \delta_{\sigma(i)}^j, avec \delta le symbole de Kronecker.
+Une conséquence de théorème est donnée par le résultat suivant: Deux autres résultats sur les matrices bistochastiques utilisent la relation décrite par le symbole \prec, défini par: Soient a=(a_1,., a_n) et b=(b_1,., b_n) deux suites de n nombres réels.
+Il s"agit d"une relation d"ordre partielle.
+est une journaliste britannique.
+Employée initialement par la BBC pour couvrir la guerre en Afghanistan, Yvonne Ridley est par les talibans, puis libérée le.
+Elle s"est convertie à l"islam en.
+Embauchée alors par la chaîne, elle en fut licenciée à la suite de sa prise de position sur la liberté de parole des journalistes, à la suite de quoi elle fit un procès à cette chaîne et obtint qataris de dédommagement (environ 15000 euros à l"époque).
+Elle porta plainte aussi contre son précédent employeur,, chez lequel elle affirme avoir été victime de discriminations.
+Luis García Berlanga Martí (né le à Valence et mort le à Pozuelo de Alarcón du cinéma espagnol.
+Il est possible que son engagement dans la Légion Azul lui ait évité d"être par trop censuré par le régime franquiste pour ses films qui portent une ironie mordante plutôt mal vue dans un régime de dictature.
+Après la Seconde Guerre mondiale, il décide de devenir réalisateur et scénariste de films.
+Mr Marshall (¡Bienvenido, Mister Marshall!, 1952) raconte sur le ton d"une comédie ironique, ayant aussi valeur de charge contre les États-Unis, l"Espagne des années 1950 dans l"attente vaine de la modernité et du développement, apportés par l"Amérique.
+El verdugo, 1963), qui a remporté le Prix FIPRESCI de la Mostra de Venise, et La Carabine nationale (La escopeta nacional, 1978) sont aussi des œuvres très connues, devenues des classiques.
+L"analyse du cycle de vie (ACV) est une méthode d"évaluation normalisée (ISO 14040 et 14044) permettant de réaliser un bilan environnemental multicritère et multi-étape d"un système (produit, service, entreprise ou procédé) sur l"ensemble de son cycle de vie.
+Son but est de connaître et pouvoir comparer les impacts environnementaux d"un système tout au long de son cycle de vie, de l"extraction des matières premières nécessaires à sa fabrication à son traitement en fin de vie (mise en décharge, recyclage…), en passant par ses phases d"usage, d"entretien et de transport.
+de comparer du point de vue environnemental deux systèmes ayant la même fonction, à quantité de service rendu égale (voir la notion d"unité fonctionnelle).
+un modèle mathématique de transformations permettant de faire correspondre des flux à leurs impacts environnementaux.
+L"ACV est une méthode d"analyse permettant de compléter la connaissance de la soutenabilité du système étudié.
+Elle n"inclut ni les éléments économiques, ni les éléments sociaux.
+Les systèmes étudiés sont considérés comme en fonctionnement normal, les accidents sont donc exclus.
+Les impacts étudiés ont lieu dans la biosphère et non dans la technosphère.
+Ce qui arrive au sein de l"environnement de production n"est donc pas développé.
+Life Cycle Assessment).
+L’analyse sociale du cycle de vie (AsCV) est un outil permettant d’identifier les effets sociaux et socio-économiques potentiels sur différentes parties prenantes (par exemple: travailleurs, communautés locales, consommateurs) tout au long de la chaîne de valeur des produits et services.
+L’AsCV est encadrée et reconnue au niveau international par les " Lignes directrices pour l’analyse sociale du cycle de vie des produits ", publiées en 2009 au Québec.
+L"outil s’appuie sur les lignes directrices ISO 26000: 2010 pour la responsabilité sociale et les lignes directrices du Global Reporting Initiative (GRI).
+Tous ces éléments, gravitant dans le domaine de la " pensée en cycle de vie ", visent à compléter l"ACV.
+Les premiers travaux relevant de l"ACV datent des années 1970.
+Ces origines sont relatées dans les travaux de 1996 de Boustead et Hunt, respectivement au Royaume-Uni et aux États-Unis d"Amérique.
+Les premières méthodes d"évaluation des impacts environnementaux, telles que nous les connaissons toujours aujourd"hui sous la forme de l"ACV, remontent à 1992, soit environ vingt ans après les prémisses de la méthodologie.
+l"écosphère représente principalement l"environnement naturel.
+D"une certaine manière l"écosphère englobe la technosphère et est donc source de toutes les matières premières et réceptacle de tous les déchets de la technosphère.
+Afin de réaliser une ACV, tout système est décomposé en processus élémentaires et chaque processus élémentaire reçoit et émet des flux.
+les flux économiques qui proviennent (intrant) ou sont à destination (extrant/produit) de la technosphère.
+seuls des flux élémentaires devraient entrer et sortir du système, les flux économiques ne devraient que servir à joindre les processus élémentaires entre eux (hormis le produit final qui est un flux économique qui sort du système).
+Cependant ceci nécessiterait de prendre en compte trop de sous-systèmes comme tout ce qui sert à produire l"électricité nécessaire à un processus élémentaire.
+Par conséquent, il est fréquent que des processus élémentaires, comme l"approvisionnement d"électricité, soient simplifiés comme des processus dont on connaît les impacts environnementaux agrégés (les impacts de chaque processus élémentaire de la production d"électricité n"apparaissent plus individuellement, mais agrégés en impacts globaux).
+profil environnemental local ") est un élément de la démarche d"écoconception et/ou d’évaluation environnementale (quantitatif et/ou qualitatif).
+Analyse du cycle de vie.
+L’écoprofil est aussi le nom de la méthode permettant d’aboutir à ce type de profil, qui se présente généralement comme issu d’une modélisation décrivant les impacts environnementaux direct et indirects d’un produit (par exemple un objet produit en fonderie à partir d’un moule) ou d’un service (sur l’eau, l’air, le sol, les services écosystémiques et les écosystème) dans un contexte moyen.
+Selon les cas il est réalisé de manière plus ou moins approfondie, mais selon une méthode scientifique, publiée, répétable et vérifiable.
+Il peut faire partie de la " déclaration environnementale ".
+Certains auteurs le classe parmi les outils de l’éco-innovation.
+Des modèles fins sont nécessaires pour définir de nouveaux cadres européens (en cours d’élaboration en 2017-2018) aux ACV d’équipements électriques et électroniques, et pour la bonne gestion de cette filière de déchets.
+Ils aideront à clarifier les volumes et qualité de matières premières et de substances (additifs) utilisées (et éventuellement gaspillés en fin de vie).
+Pour aider les fabricants à écoconcevoir leurs produits afin d’économiser des ressources et limiter l"emploi de produits dangereux et mieux gérer le recyclage (y compris en réintégrant dans les processus des matières recyclées ou des composants réutilisables).
+le guide sur les méthodes d"impacts, qui fait l"analyse des méthodes existantes pose les recommandations européennes et établit les besoins d"amélioration.
+= Suivant les quatre ou cinq phases (suivant que l"on se réfère à l"ISO groupant objectifs et champ d"étude ou à l"ILCD les séparant), il faut d"abord définir l"objectif de l"étude, puis choisir en conséquence l"objet à étudier.
+Il faut ensuite étudier les systèmes impliqués par les produits à comparer, puis les flux de matières et d"énergie, puis les impacts environnementaux connus, pour chaque étape du cycle de vie.
+Il faut enfin pondérer ces impacts, habituellement sous la forme d"unités de charge écologique (UCE).
+Les bonnes pratiques impliquent d"intégrer une revue critique, qui est un processus de vérification par un tiers que l"Analyse du Cycle de Vie satisfait aux exigences de méthodologie, de données, d"interprétation et de communication et si elle est conforme aux principes de la méthodologie tels qu"ils sont indiqués par les normes en vigueur.
+Le tiers peut être un expert interne ou externe ou un comité des parties intéressées.
+Il vérifie la cohérence des méthodes relativement aux normes en vigueur, leur validité scientifique et technique, et la pertinence des données vis-à-vis des objectifs de l"étude.
+Il vérifie aussi que le rapport d"étude soit transparent, vérifiable et cohérent, ainsi que le reflet des interprétations au vu des limitations identifiées et des objectifs de l"étude.
+= Cette première partie se décompose en plusieurs sous-parties dont la structure était anciennement standardisée par la norme ISO 14041.
+En fonction de ces objectifs, les choix réalisés au cours de l"étude pourront varier, de même qu"une partie du processus.
+Par exemple, une analyse du cycle de vie rendue publique se doit d"être revue par des vérificateurs externes, ce qui n"est pas le cas pour une analyse utilisée à des fins internes.
+Le système à l"étude est composé de processus élémentaires liés par des flux issus de la technosphère directement attribuable au système.
+L’université d’Istanbul (en turc, İstanbul Üniversitesi) est la plus ancienne université turque, la première université de l’Empire ottoman mais également d"après le savant russe Danishefsky elle est la plus ancienne faculté de médecine au monde.
+Le campus et les facultés sont répartis dans tout Istanbul, le campus principal est à côté de la place Beyazit.
+= Fondée en 1453, sous la forme d’écoles par Mehmet le Conquérant, lors de la conquête de Constantinople, d’abord sous la forme de medrese qui jusqu’à la fin du XVIe siècle furent essentielles pour former les cadres de l"administration ottomane.
+Les madrasah (médersa) furent abolies en 1924 par Mustafa Kemal.
+vers la modernisation, le Darülfünun d"Istanbul prit le nom d"université d"Istanbul en 1933 au cours de la réforme universitaire, abritant les facultés de médecine, de droit, de littérature, de théologie et de sciences.
+Plus de 150 professeurs juifs allemands, réfugiés en Turquie à la suite de l"arrivée des nazis au pouvoir en Allemagne en 1933, ont contribué largement à ce mouvement de réforme.
+L"historien allemand Richard Honig croit que l"histoire de la médersa qui a d"abord évolué en tant que Darülfünun et devint plus tard l"université d"Istanbul a effectivement débuté le, sous le règne d"Osman en Bithynie, le berceau de l"État ottoman.
+pour répondre aux besoins des sciences et technologies modernes. À partir de 1874, certaines classes de littérature, droit et sciences appliquées ont été données à la construction du lycée de Galatasaray, qui s"est poursuivie régulièrement jusqu"en 1881.
+Le, l"école a été rebaptisée et réorganisée comme la Darülfünun-u şahane (Maison des sciences multiples) avec des cours sur les mathématiques, la littérature et la théologie.
+Maison des sciences multiples), tandis que le nombre de cours a été augmenté et les programmes ont été modernisés avec la création des écoles de médecine, droit, sciences appliquées (physique, chimie, mathématiques), littérature et théologie.
+Le, la république de Turquie a reconnu le Darülfünunu Istanbul comme une école publique et le, l"autonomie administrative du Darülfünunu Istanbul a été reconnue alors que les " écoles " (au sein du système ancien Medrese) sont devenues des "facultés" modernes.
+Le, Istanbul Darülfünunu a été réorganisé comme université d"Istanbul (Istanbul Üniversitesi) à la suite de la réforme de l"éducation de Mustafa Kemal Atatürk.
+Les classes ont débuté officiellement le.
+Pendant de longues décennies, cet établissement demeura la seule université du pays.
+Elle joua toujours un rôle de premier plan dans les mouvements d"étudiants.
+L"université a célébré son en 2003.
+L"université d"Istanbul compte actuellement 5000 enseignants et 70000 étudiants, et elle est la plus grande université du pays.
+L"Université d"Istanbul était depuis des décennies un bastion laïc interdisant l"accès du campus aux étudiantes voilées.
+Refha en 1997, qui avait abouti à la démission du premier ministre Erbakan.
+Depuis 2015, les étudiantes voilées peuvent également participer aux cours au sein des universités grâce aux efforts de l"AKP.
+L"université a dix-sept facultés sur cinq campus, le campus principal étant sur la place Beyazit à Istanbul, qui était connu comme le Forum Tauri dans la période romaine.
+Il dispose d"un personnel enseignant de 2000 professeurs et associés et 4000 assistants et personnel plus jeune.
+Plus de 60000 étudiants de premier cycle et 8000 étudiants de troisième cycle suivent les cours proposés par l"université d"Istanbul chaque année.
+Le campus principal avec sa porte emblématique était utilisé comme ministère ottoman de la Guerre.
+Située sur le terrain est la tour de Beyazit, tour de guet de 85 m pour les incendies.
+Il y avait avant le palais Eski (Old Palace) au même endroit.
+Quelques ruines romaines et byzantines sont encore visibles sur le terrain.
+La porte principale a été représentée sur l"envers des billets turcs de 500 lires de 1971-1984.
+Demirkent, professeure d"histoire turque.
+Necati Öncel, homme politique turc.
+Rauf Raif Denktaş (ou Denktash), né le à Paphos et mort le à Nicosie, est un homme d"État nord-chypriote.
+Il exerce la fonction de procureur à la cour de Nicosie dans les années 1950.
+Il se rapproche en même temps de Fazıl Küçük, leader de la défense des droits de la minorité turque de l"île et participe à la création du Türk Mudafa Teskilat.
+Il est vice-président de la république de Chypre du au.
+Il fonde le le Parti de l"unité nationale.
+Il a été le dirigeant de la république turque de Chypre nord autoproclamée du au, État reconnu uniquement par la Turquie qui a fait sécession de la république de Chypre.
+pour lui succéder au terme de quatre mandats de cinq ans.
+Mesnard-la-Barotière est une commune française située dans le département de la Vendée en région Pays de la Loire.
+Mesnard-la-Barotière est une commune située dans le Nord-Est de la Vendée.
+Elle fait partie du canton des Herbiers et de la circonscription de La Roche-sur-Yon.
+Proche des agglomérations de Cholet et de Nantes, elle profite du désenclavement du département et de la décentralisation des entreprises.
+Le centre-ville est très réduit et l"essentiel sert de cité-dortoir pour Les Herbiers.
+Comme dans tout le bassin herbretais, le chômage est quasi inexistant.
+Ses habitants sont appelés les Mesnardais.
+Le territoire municipal de Mesnard-la-Barotière s’étend sur 1185 hectares.
+L’altitude moyenne de la commune est de 94 mètres, avec des niveaux fluctuant entre 73 et 109 mètres.
+=== En 2010, le climat de la commune est de type climat océanique altéré, selon une étude du CNRS s"appuyant sur une série de données couvrant la période 1971-2000.
+En 2020, Météo-France publie une typologie des climats de la France métropolitaine dans laquelle la commune est exposée à un climat océanique et est dans la région climatique Bretagne orientale et méridionale, Pays nantais, Vendée, caractérisée par une faible pluviométrie en été et une bonne insolation. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d"émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+Au, Mesnard-la-Barotière est catégorisée bourg rural, selon la nouvelle grille communale de densité à sept niveaux définie par l"Insee en 2022.
+Elle est située hors unité urbaine.
+Par ailleurs la commune fait partie de l"aire d"attraction des Herbiers, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (80 % en 2018), en diminution par rapport à 1990 (81, 6 %).
+La répartition détaillée en 2018 est la suivante: terres arables (43, 1 %), zones agricoles hétérogènes (25, 9 %), forêts (11, 5 %), prairies (11 %), zones urbanisées (5, 1 %), eaux continentales (3, 3 %).
+L"évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+c"est en 1768 que leur nom est ajouté à celui de La Barotière.
+En poitevin, la commune est appelée La Barotére.
+== La Barotière, connue dès le XIIe siècle, a été la résidence des seigneurs locaux, les Barroteau puis les Mesnard au XVIIe siècle.
+Du château ancien, détruit pendant la Révolution, seuls subsistent une vieille tour en brique et un bâtiment de communs attenant à la chapelle.
+En 1766, le comte Alexandre Bonaventure, seigneur de la Barotière, obtient par lettre patente du roi que la terre de La Barotière soit érigée en comté de Mesnard.
+La commune possède deux églises sur son territoire.
+L"ancienne église des, abandonnée au XIXe siècle, a retrouvé une nouvelle vie depuis la récente découverte de fresques murales entièrement remises au jour.
+La seconde édifiée à la fin du XIXe siècle, sur les fonds privés des comtes de Mesnard, est le symbole de l"emprise de cette famille sur la commune tout au long du XIXe siècle et au début du XXe siècle.
+La cité, essentiellement agricole, voit aussi son avenir dans le tourisme, avec l"aménagement de la base de loisirs du lac de la Tricherie.
+Mesnard-la-Barotière est une commune de habitants ().
+=== En 2018, le taux de personnes d"un âge inférieur à s"élève à 41, 1 %, soit au-dessus de la moyenne départementale (31, 6 %).
+À l"inverse, le taux de personnes d"âge supérieur à est de 15, 8 % la même année, alors qu"il est de 31, 0 % au niveau départemental.
+En 2018, la commune comptait pour, soit un taux de 50, 61 % d"hommes, légèrement supérieur au taux départemental (48, 84 %).
+Les pyramides des âges de la commune et du département s"établissent comme suit.
+= Mesnard-la-Barotière est un village dont l"activité dominante est l"agriculture.
+Le commerce y est très peu présent mais on notera tout de même la présence d"un coiffeur, une école, une supérette, un tabac-presse, un institut de beauté.
+On y trouve aussi quelques artisans.
+À la base de loisirs de la Tricherie, on trouve un camping, un bar-crêperie, ainsi qu"un mini-golf et un accro-branche.
+L"été, la baignade y est pratiquée ainsi que la pêche.
+L"ancienne église Saint-Christophe,.
+L"intérêt de l"église tient à son décor peint.
+L"église Saint-Christophe (actuelle).
+sa chapelle est inscrite au titre des monuments historiques par arrêté du.
+Cette chapelle du XVIe siècle fut dévastée pendant la Révolution.
+Après sa restauration, elle fut rendue au culte par Louis Charles Bonaventure Pierre, comte de Mesnard, en mémoire du duc de Berry.
+Ces deux personnages sont représentés sur les deux vitraux derrière l"autel.
+Les murs de la chapelle restaurée (fin, style flamboyant) sont entièrement recouverts de peintures murales: coquilles et fleurs de lys.
+Cette chapelle devait servir d"étape aux pèlerins se rendant à Saint-Jacques-de-Compostelle.
+La devise de Mesnard-la-Barotière: De Barroteria.
+Le sunjeong manhwa, ou sunjung manhwa, est un style de manhwa dont la cible éditoriale est les jeunes filles, équivalent coréen du shōjo manga japonais.
+C"est une part importante de l"industrie du manhwa en Corée où la majorité des auteurs sont des femmes.
+Les premiers sunjeong manhwa ont été publiés dans les années 1950.
+Ils furent interdits par la censure dans les années 1970, avant de revenir en force au milieu des années 1980.
+Aujourd"hui, le sunjeong manhwa est l"un des genres dominant du manhwa.
+En France, la collection Saphira publie exclusivement des sunjeong manhwa.
+Joseph Ossanna (né le à Detroit, mort le ) est l"un des concepteurs du système d"exploitation Multics.
+== Biographie sommaire == Ossanna a obtenu son diplôme d"ingénieur à l"Université de Wayne State en 1952.
+Recruté par les laboratoires Bell, il se consacra à la conception d"amplificateurs à faible bruit et à contre-réaction, à la prédiction des angles de vue des satellites, à l’atténuation des signaux radio et au traitement statistique des données.
+Il participa à l"organisation du centre de calcul de Murray Hill et à la programmation du système d"exploitation Multics.
+Les laboratoires Bell avaient acheté une photocomposeuse programmable pour que les chercheurs puissent effectuer des tirages de qualité professionnelle de leurs articles et brevets.
+Ossanna programma une version de nroff avec un pilote pour cette imprimante de luxe: l"équipe l"appela troff, pour typesetter "roff": c"est ainsi qu"en 1973 il réalisa la première version de troff pour Unix entièrement écrite dans le langage assembleur du PDP-11, mais Ossanna leur avait donné une impulsion fondamentale, auquel le programme groff doit encore l"essentiel.
+Voici une liste de détroits, classés par ordre alphabétique.
+Il relie le lac Sainte-Claire au lac Érié.
+Oliva van Mierlo, dit Hans van Mierlo, parfois surnommé Hafmo en raison de ses initiales, né le à Bréda et mort le à Amsterdam, est un journaliste et homme politique néerlandais.
+Membre fondateur du parti Démocrates 66 (D66), qu"il dirige à deux reprises, de sa création en 1966 à 1973 et de 1986 à 1998, il est également ministre de la Défense de 1981 à 1982 sous Dries van Agt, puis vice-Premier ministre et ministre des Affaires étrangères de 1994 à 1998 sous Wim Kok.
+=== Après avoir fini ses études secondaires à Nimègue en 1951, il effectue des études supérieures de droit à l"université catholique de Nimègue entre 1952 et 1960.
+En 1957, il commence à travailler comme rédacteur adjoint au journal français L"Indépendant, à Perpignan, tout en voyageant à travers la France.
+Il revient aux Pays-Bas en 1960, comme rédacteur de lAlgemeen Handelsblad, pour lequel il travaille pendant sept ans.
+=== Vie privée === D"origine catholique, une religion qu"il pratique un temps, Hans van Mierlo est issu d"une famille de banquiers.
+Il est marié trois fois et père de trois enfants.
+En 1961, il épouse Anna Los, avec qui il aura un fils, Oliver Joseph. Ils se séparent au bout de deux ans, lui se remarie en 1964 avec Olla van Maasdijk.
+Ensemble, ils auront deux filles, Marieke et Stanja.
+Le couple divorce au bout de vingt ans.
+Il fréquente ensuite Gretta Nieuwenhuizen, à qui il fera rencontrer son futur mari, Wim Duisenberg.
+Il vit également une aventure avec Aafke van der Made.
+Il entame, en 1999, une relation avec l"écrivaine Connie Palmen, qu"il épouse en 2009.
+Il décède cependant un an plus tard, à 78 ans, dans un hôpital d"Amsterdam.
+Une messe en sa mémoire est célébrée le 16 mars dans l"enceinte des États généraux.
+Il est enterré deux jours plus tard, dans le cimetière de Zorgvlied, à Amsterdam.
+À partir de 2000, Hans van Mierlo vit avec un foie transplanté, car le sien est détruit par une hépatite C contractée en 1982, maladie qui finira cependant par causer sa mort.
+En 2021, sa famille inaugure le pont Hans van Mierlo (Hans van Mierlobrug) au-dessus du Herengracht dans le centre-ville d"Amsterdam, dans le prolongement du Blauwburgwal.
+La municipalité valide l"année précédente le projet de baptiser le pont en l"honneur de Hans van Mierlo, sur proposition des Démocrates 66.
+Situé dans le quartier dans lequel Hans van Mierlo résidait de son vivant, il porte le numéro 18 dans la nomenclature des ponts de la ville.
+Construit en 1977, le pont, à l"instar de nombreux autres à Amsterdam, ne dispose jusque-là que de son numéro, sans nom.
+Le, Hans van Mierlo se réunit à Amsterdam avec plusieurs autres personnes, dont certaines font partie de partis politiques existants, pour débattre d"une nouvelle initiative politique.
+Il prend la tête de ce groupe le 14 septembre, puis lance, le 10 octobre suivant, " l"appel de 1966 ", qui invite les Néerlandais à reprendre le contrôle de leurs institutions, dénonce le système de la pilarisation et appelle à la mise en œuvre d"une politique pragmatique et scientifique.
+Les initiateurs de l"appel décident alors de créer un parti, dont la fondation a lieu quatre jours plus tard sous le nom de Démocrates 66 (D"66).
+Élu chef politique de la formation, Hans van Mierlo est désigné, le 27 décembre, chef de file pour les élections législatives du.
+En dépit de la jeunesse de son parti et grâce à une campagne moderne, qui lui vaut de faire la une du New York Times, il réussit à faire entrer les Démocrates 66 à la Seconde Chambre des États généraux avec 4, 4 % des voix et 7 mandats de représentants.
+Il est alors porté à la présidence du groupe parlementaire.
+Très vite toutefois, un désaccord va survenir entre lui et ses troupes.
+Il soutient en effet l"idée d"une alliance avec le Parti travailliste (PvdA), d"orientation sociale-démocrate, ce que son groupe refuse car il s"oppose au système politique dans son ensemble et au fait d"être une remorque du PvdA.
+Un peu avant les élections du, il décide toutefois de faire participer le parti à un " cabinet fantôme " avec les sociaux-démocrates et le Parti politique des radicaux (PPR), dans lequel il est vice-Premier ministre et ministre sans portefeuille. Lors du scrutin, le parti progresse à 6, 7 % des suffrages et 11 mandats de représentants, mais la coalition pressentie ne récolte que 52 postes de parlementaires.
+un nouveau scrutin est convoqué le.
+À nouveau chef de file, Van Mierlo ne recueille cette fois-ci que 4, 1 % des suffages et 6 mandats de représentants, ce qui le pousse à démissionner de la direction du parti et du groupe parlementaire.
+Il reste toutefois représentant, occupant le poste de porte-parole du groupe pour les Affaires étrangères et la Défense, jusqu"aux élections de 1977, après lesquelles il se met en retrait de la vie politique.
+Le retour de la droite ".
+En 1980, il est choisi par Laurens Jan Brinkhorst pour prononcer le discours d"ouverture du congrès des Démocrates 66.
+Non, sauf ". === Ministre de la Défense, puis sénateur (1981-1986) === Lorsque Dries van Agt, de l"Appel chrétien-démocrate (CDA), décide de former une coalition gouvernementale avec le Parti travailliste et les Démocrates 66, Hans van Mierlo fait partie des personnalités appelées à l"exécutif.
+Il hérite du portefeuille de la Défense à partir du, dans le deuxième cabinet de Van Agt.
+À ce titre, il se déplace au Liban en 1982 afin de rendre visite aux soldats néerlandais de la FINUL et contracte, à l"occasion d"une transfusion sanguine, l"hépatite C. Le gouvernement chute, à la suite du retrait des sociaux-démocrates, le, tandis qu"un cabinet minoritaire prend le relais dix-sept jours plus tard, avec mission d"organiser les élections anticipées du 8 septembre suivant.
+Une coalition gouvernementale de centre droit dirigée par Ruud Lubbers entre en fonction et Hans van Mierlo quitte le gouvernement le 4 novembre.
+Un an plus tard, il fait partie des six candidats des Démocrates 66 élus à la Première Chambre des États généraux, où il siège jusqu"en 1986.
+Dans le même temps, il fait à nouveau partie du CONS et intègre le comité consultatif des affaires de la défense (ADA).
+=== Retour à la direction du parti et au gouvernement (1986-1998) === Réélu chef politique des Démocrates 66 le, il est proclamé le même jour chef de file pour les élections législatives du 21 mai, au cours desquelles le parti passe de six à neuf mandats de représentants.
+Il retrouve alors la présidence du groupe parlementaire à la Seconde Chambre.
+Au scrutin anticipé du, le parti obtient trois mandats de plus et est même un temps pressenti pour revenir au gouvernement avec le CDA et le PvdA, mais refuse finalement de participer.
+Les D66 s"opposent en effet à l"exigence des chrétiens-démocrates de détenir la majorité des postes ministériels.
+Il conduit à nouveau la campagne des Démocrates 66 lors des élections du et obtient le score alors historique de 15, 9 % des voix et 24 représentants sur 150.
+Il négocie la participation de son parti à une " coalition violette ", la première du genre, l"associant aux sociaux-démocrates de Wim Kok et aux libéraux (VVD) de Frits Bolkestein.
+Le, après un processus de formation de cent onze jours, Hans van Mierlo est nommé vice-Premier ministre et ministre des Affaires étrangères dans le premier gouvernement sans participation d"un parti confessionnel depuis 1918.
+=== Après avoir annoncé, en, sa volonté de ne pas être de nouveau chef de file pour les élections législatives de 1998 et de renoncer à la direction politique des Démocrates 66, il propose, le 2 juin, la candidature de la ministre de la Santé, Els Borst, pour le remplacer.
+Cette dernière lui succède à la direction du parti et en tant que vice-Première ministre le 3 août dans le second cabinet de Wim Kok.
+Hans van Mierlo figure toutefois sur la liste du parti pour le scrutin du, mais décide de démissionner de son mandat de représentant le 18 août, ce qui lui vaut les critiques de la Gauche verte (GL).
+Il reçoit, le 24 octobre, le titre de ministre d"État, un titre honorifique décerné par le souverain sur proposition du gouvernement.
+Il est choisi quatre ans plus tard pour faire partie de la Convention sur l"avenir de l"Europe, dont il démissionne en 2004 à la suite d"un désaccord avec le gouvernement du chrétien-démocrate Jan Peter Balkenende.
+Une bibliothèque universitaire (BU) est une bibliothèque rattachée à une université.
+Les documents et les services présents dans la bibliothèque universitaire peuvent ainsi servir à la double mission des universités, qu"est l"enseignement et la recherche.
+Toutefois, une université peut avoir, en plus d"une bibliothèque universitaire, d"autres bibliothèques rattachées à une faculté (UFR en France), un laboratoire, un centre de recherche ou un institut.
+D"autre part, une bibliothèque peut avoir une double fonction, nationale et universitaire, ou publique et universitaire (Bibliothèque cantonale et universitaire de Lausanne, Bibliothèque Sainte-Geneviève).
+Une bibliothèque utilisée par plusieurs universités peut être qualifiée de bibliothèque interuniversitaire (BIU).
+Les bibliothèques peuvent aussi être organisées en bibliothèques et autres structures de documentation des établissements d"enseignement supérieur créées sous forme de services communs organisées notamment, en France, par les articles D714-28 et D714-29 du Code de l"Éducation.
+Le service interétablissement exerce tout ou partie des missions définies à l"article D. 714-29 du précédent code, en coordination avec les services communs de la documentation des établissements contractants s"ils existent, et en liaison avec les réseaux de coopération régionaux et nationaux.
+En conséquence des évolutions technologiques et de la nécessité de leur ministère, les bibliothèques universitaires favorisent l"accès aux MOOC.
+L"histoire des bibliothèques universitaires est liée à celle des universités.
+L"apparition de celles-ci et leur développement, dès la fin du XIIe siècle et au XIIIe siècle, crée de nouveaux besoins autour du livre, notamment celui d"organiser des bibliothèques dont les documents étaient parfois achetées aux bibliothèques monastiques ou encore recopiés par des spécialistes rattachés à l"université.
+Autour des universités et de leurs bibliothèques, on voit se former une industrie et un commerce du livre marquée par la présence de copistes laïcs qui brisent le monopole du scriptorium monastique.
+Le livre étant à cette époque un objet auquel on attache du prix, de nombreuses précautions sont prises pour assurer la sécurité des collections des bibliothèques universitaires.
+à sécuriser à l"aide de chaînes les documents sur les pupitres afin d"éviter le vol et à prêter des doubles destinés à être recopiés, est dotée de collections sur la religion, la médecine, la philosophie et les autres savoirs datant de cette époque. Après avoir commencé avec des manuscrits, les bibliothèques universitaires ont très vite adopté les ouvrages imprimés.
+C"est surtout au et au XXe siècles que se développe une édition plus proprement universitaire, aussi bien par les ouvrages de cours que par les documents de recherche et les thèses.
+C"est la raison pour laquelle il faut attendre cette époque pour que les bibliothèques universitaires acquièrent une documentation spécifique.
+Au XIXe siècle, les bibliothèques universitaires allemandes se sont beaucoup développées, et la France a suivi avec un certain retard.
+En 1873 des crédits sont votés pour les bibliothèques universitaires.
+En 1879 est instauré un certificat d"aptitude aux fonctions de bibliothécaires dans les bibliothèques universitaires.
+La bibliothèque est ouverte aux professeurs et aux étudiants.
+C"est l"extension des études supérieures, surtout à partir des années 1950 qui a introduit de grands changements dans les bibliothèques universitaires.
+Toutefois, l"augmentation de la population étudiante a été prise en compte un peu tard, et la modernisation des bibliothèques a pris du retard, que les pouvoirs publics se sont ensuite efforcés de combler.
+= Aujourd"hui, par leur action dans les institutions universitaires, les bibliothécaires universitaires jouent un rôle important dans le monde de la recherche académique.
+Le travail qu’ils accomplissent prend plusieurs formes selon leur fonction dans la bibliothèque et requiert souvent une formation préalable dans les domaines d’études qu’ils desservent au sein de l’institution.
+Parmi les tâches que les bibliothécaires universitaires sont amenés à accomplir, on peut nommer les suivantes: la référence, primordiale en recherche et prenant généralement la forme d"entrevues de référence la formation, par exemple auprès des étudiants au sujet de la recherche d"information ou de la litératie informationnelle le développement de collections, notamment par la souscription à des bases de données et à des revues scientifiques la diffusion de la recherche, notamment par le dépôt institutionnel des thèses et mémoires des étudiants de second cycle.
+La diffusion peut s"effectuer grâce à la collaboration avec les presses universitaires ou encore si la bibliothèque se fait elle-même éditrice, par exemple grâce à sa propre plateforme de diffusion.
+s"effectue dans un contexte interdisciplinaire, particulièrement en sciences humaines ou sociales, car si les usagers issus des sciences de la nature ont tendance à avoir un comportement de recherche très spécialisé, ceux issus des domaines appartenant aux sciences humaines font un très grand usage de la littérature des autres domaines.
+Dans ce contexte, les bibliothécaires universitaires peuvent prendre un rôle de médiation: il leur arrive souvent de faire le pont entre différents domaines selon les besoins de l"usager en ayant une vue d"ensemble de la recherche ou encore des collections et des bases de données disponibles à l"institution.
+Il maîtrise des compétences informationnelles qui sont de nature à améliorer la qualité de l"apprentissage, par exemple grâce à la formation à la recherche documentaire.
+Les bibliothèques universitaires sont, avec les universités, présentes dans le monde entier.
+L"activité traditionnelle de ces bibliothèques se poursuit: acquisitions d"ouvrages imprimés, abonnements, traitement intellectuel et matériel des collections, conservation, prêt et communication des documents.
+Toutefois, la documentation électronique prend un poids croissant dans l"activité du personnel et le budget des bibliothèques universitaires.
+Celles-ci assurent donc de plus en plus d"autres missions: activités culturelles: organisation de colloques, expositions… services d"aide aux usagers formation des usagers à la recherche documentaire développement de services en ligne et de bibliothèques virtuelles.
+Au Canada === Le potentiel des bibliothèques est exploité très tard au Canada.
+Les premières bibliothèques se forment autour de collections privées d"immigrants européens et de celles des communautés religieuses comme la Compagnie de Jésus avec la fondation du Collège des Jésuites de Québec en 1635.
+Avec le développement vers l"Est au cours du XIXe siècle à la suite de la confédération canadienne, plusieurs bibliothèques universitaires sont construites en même temps que de nouvelles universités et de nouveaux collèges.
+Le développement des collections restait cependant peu important.
+Il faut attendre la fin de la Deuxième guerre mondiale et les années 1950 pour voir un certain regain d"intérêt pour le développement des bibliothèques universitaires.
+Certaines provinces, la Colombie-Britannique étant le meilleur exemple, subventionnent le financement pour la création de nouvelles bibliothèques universitaires.
+D"autres subventions servant à l"enrichissement des collections proviennent aussi d"organismes comme le Conseil des arts du Canada ou encore le Conseil de recherches en sciences humaines au Canada.
+Quelques données concernant les plus importantes bibliothèques universitaires canadiennes: Bibliothèque de l"Université Laval: accès à 24000 journaux et revues (dont 18000 sont électroniques), 450 bases de données accessibles en ligne, 20000 enregistrements audio, 216000 diapositives, 1. 3 million de microformes, 16500 films/vidéo/DVD, 5000 atlas et 125000 cartes.
+Bibliothèques de l"Université de Montréal: 18 bibliothèques et 1 bibliothèque associée, 4 millions de documents.
+Bibliothèques de l"Université McGill: 13 bibliothèques, 6 millions d"items dont 1 million de livres électroniques, 38000 journaux électroniques.
+Bibliothèque de l"Université de l"Alberta: 3. 2 millions de livres Bibliothèque de l"Université de la Colombie-Britannique: 20 branches et divisions, 5. 5 millions de volumes, 260000 e-books et 65000 abonnements de revues.
+Bibliothèques de l"Université de Toronto: 30 bibliothèques, 10. 5 millions de livres et de revues, 5, 4 millions de microformes, 1. 9 million d"items audiovisuels, 900 indexes, plus électroniques et 3000 journaux électroniques.
+Les universités américaines sont réputées pour leurs bibliothèques universitaires de qualité.
+Les plus importantes d"entre elles, datant en général de la période coloniale, ont accumulé d"importantes collections.
+Elles emploient plusieurs centaines de personnes et leurs fonds atteignent la taille de ceux de la Bibliothèque nationale de France: 15 millions de livres à Harvard (la deuxième du monde), 11, 6 millions à l"université de Chicago, 10 millions à l"université de l"Illinois, 9, 3 millions à Columbia, 7 millions à Cornell, 6 millions à Brown, etc.
+La bibliothèque principale est souvent ouverte 24h / 24 (à Columbia par exemple).
+Pink Floyd: Live at Pompeii est un film musical d"Adrian Maben, sorti en 1972. À l"origine, il s"agissait d"un projet de télévisions européennes prévoyant de filmer Pink Floyd interprétant certains de ses morceaux dans l"univers minéral de Pompéi et du Vésuve.
+La première version sortie en salle dure soixante minutes, et on n"y voit que les scènes de Pompéi et de Paris.
+Cette version contenait une introduction ressemblant à Echoes avec de l"air, un sifflement et un petit air de guitare joué par David Gilmour.
+Us and Them et de Brain Damage), ainsi que des extraits d"entretiens des quatre membres du groupe avec Adrian Maben.
+Cette version, de même que le, ont pour introduction un battement de cœur comme sur Speak to Me.
+These Days apparaissent tournées sur place (on y voit Richard Wright portant la barbe, absente des scènes filmées en studio).
+Le reste a été enregistré en studio à Paris, avec des images de Pompéi projetées derrière les musiciens.
+Malgré les apparences, certaines scènes des titres tournés à Pompéi ont été reprises à Paris, hormis pour One of These Days.
+La majorité des plans concernant cette dernière chanson ont été perdus, si bien que l"on ne voit quasiment que le batteur Nick Mason sur cette séquence (il perd d"ailleurs une baguette, mais réussit à en sortir une autre tout en conservant le rythme). Bien qu"on lui ait proposé de jouer en playback, le groupe a préféré se produire en direct.
+L"acoustique de l"amphithéâtre de Pompéi est remarquable et le cadre antique du site donne une dimension supplémentaire à la musique du groupe.
+à la plupart des albums en public qui sont le plus souvent enregistrés pendant des concerts, le Live at Pompeii de Pink Floyd est joué devant un théâtre vide de ses spectateurs.
+Cela renforce encore l"impression d"un son totalement pur, idée récurrente chez Pink Floyd.
+Le film se révèle donc être " une sorte d"anti-Woodstock " (Adrian Maben), où le but serait de se focaliser sur la musique et rien que sur la musique, laissant de côté " les réactions du public ".
+En 2003 sort une version DVD dite director"s cut, qui dure 92 minutes: y ont été ajoutées des séquences en images de synthèse représentant l"espace, Pompéi et sa destruction par les laves du Vésuve, ainsi que des images provenant d"Abbey Road et des missions Apollo.
+Le DVD contient également le film de 1972 (60 minutes), mais avec comme générique le battement de cœur, comme la version longue de 1974.
+Les Démocrates 66 (en néerlandais, Democraten 66, abrégé en D66 et jusqu"en 1985 D"66) sont un parti politique néerlandais de type social-libéral, fondé, comme son nom l"indique, en 1966, par Hans van Mierlo.
+Membre de l"Alliance des libéraux et des démocrates pour l"Europe (ALDE) et de l"Internationale libérale (IL), le parti est dirigé par Rob Jetten depuis 2023.
+Le parti est fondé le par 44 fondateurs, 25 d’entre eux venant d’autres partis politiques.
+Les deux principaux dirigeants sont alors Hans van Mierlo, un journaliste d’ qui en devient le chef, et Hans Gruijters.
+Aux élections de la de 1967, il obtient, et 11 aux élections suivantes de 1971, puis n’obtient que aux élections de 1972.
+Il accède au gouvernement en 1973 dans une coalition à cinq.
+Après les élections provinciales de 1974 menées par Jan Terlouw qui donnent des résultats encore moins bons et une période sous la direction de Maarten Engwirda, le parti renoue avec le succès en 1990 quand Hans van Mierlo redevient le candidat principal aux élections ( ou tête de liste).
+D66 devient le partenaire de deux coalitions " mauves ", et envoie des ministres aux deux cabinets de Wim Kok.
+Thom de Graaf, qui est chef de D66 depuis 1997, est tête de liste.
+Le nombre de sièges passe de 14 à 7 et le parti retourne dans l’opposition.
+En 2003, le parti tombe à.
+Thom de Graaf décide de ne plus rester à la tête du parti mais reste membre du parlement.
+Dittrich lui succède.
+Après l"échec de la formation d’un cabinet chrétien-démocrate et social-démocrate, D66 rejoint une coalition formée du CDA et du VVD.
+Thom de Graaf devient vice-Premier ministre et ministre des Réformes administratives.
+Il porte son attention sur l’élection directe des bourgmestres et la transformation du système électoral.

@@ -1,0 +1,2 @@
+Un chîn-carres ( ) est eune forme géométrique tch"a chîn carres, chîn côtes en lîngne draite et chînq angl"yes dé tchi la somme est 540 d"grés. Un chîn-carres rédgulyi a ses chîn côtes d"eune londgeu et châque angl"ye a 108 d"grés.
+A = \frac{{t^2 \sqrt {25 + 10\sqrt 5 } }}{4} = \frac{5t^2 \cdot \tan(54^\circ)}{4}\ \approx 1. 720477401 t^2.

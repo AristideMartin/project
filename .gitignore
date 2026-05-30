@@ -1,0 +1,29 @@
+/.venv
+/.vscode
+/dataset_phrases_français_step7bis.csv
+/dataset_phrases_step7bis.csv
+/encoded_data.pkl
+/models
+/Norman_detector-Aristide_MARTIN copy.ipynb
+/nouveau_projet
+/remove_redirect_files.py
+/vocab_projet.json
+/wikipedia_français
+/wikipedia_français_step1
+/wikipedia_français_step2
+/wikipedia_français_step3
+/wikipedia_français_step4
+/wikipedia_français_step5
+/wikipedia_français_step6
+/wikipedia_français_step7
+/wikipedia_normand
+/wikipedia_normand copy
+/wikipedia_normand copy 2
+/wikipedia_normand_step1
+/wikipedia_normand_step2
+/wikipedia_normand_step3
+/wikipedia_normand_step4
+/wikipedia_normand_step5
+/wikipedia_normand_step6
+/wikipedia_normand_step7
+/wiki_sentences.csv

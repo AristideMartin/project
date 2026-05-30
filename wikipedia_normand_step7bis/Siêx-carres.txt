@@ -1,0 +1,2 @@
+Un siêx-carres ( ) est eune forme géométrique tch"a siêx carres, siêx côtes en lîngne draite et siêx angl"yes dé tchi la somme est 720 d"grés. Un siêx-carres rédgulyi a ses siêx côtes d"eune londgeu et châque angl"ye a 120 d"grés.
+Pouor caltchuler la susfache d"un siêx-carres rédgulyi dé tchi châque côte à a\,\! d"long, nou fait:: A = \frac{3 \sqrt{3}}{2}a^2.

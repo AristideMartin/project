@@ -1,0 +1,1443 @@
+Tous les vestiges de l’aristocratie avaient disparu en faveur d’une efficacité brute.
+Après la bataille de Changping les généraux Qin ordonnèrent l’exécution de quelque 400 000 prisonniers de guerre du royaume voisin de Zhao.
+Au milieu du IIIe siècle av. J.-C., le Qin entame un projet massif afin de confirmer sa prééminence.
+Le royaume de Han était effrayé par l’expansion des Qin vers l’est, qui se ferait probablement à leurs dépens.
+Le roi du Han tente alors de détruire le Qin, non par les armes, ce qui aurait été inutile, mais à l’aide d"un ingénieur hydraulique.
+Les Qin avait montré leur penchant pour la construction de très larges canaux, comme celui du plan d’irrigation de la rivière Min.
+L’idée de l"ingénieur Zheng Guo était de convaincre le roi du Qin de consacrer ses ressources dans un canal encore plus grand.
+Le Qin accepta de construire cet ouvrage ruineux, mais malheureusement pour le Han leur plan échoua.
+Bien qu’il ait effectivement permis de retarder l"expansion du Qin, il ne permit pas de venir à bout des ressources du Qin.
+Après l’achèvement du canal en 246 av. J.-C., toutes les pertes du Qin étaient rattrapées et le royaume disposait même d’un vaste excédent.
+États féodaux avait été réduit de plusieurs centaines en sept grands royaumes.
+Les deux plus puissants État étaient le Qin et le Chu.
+Cependant, l’expansion de ce dernier avait été contrariée par la résistance des États voisins.
+Au contraire, le Qin avait pu facilement annexer les faibles États voisins et, bien que le Chu ait pu finalement venir à bout du Yue, à la fin du IVe siècle av. J.-C., la longue campagne militaire avait épuisé ses ressources.
+Malgré tout cela, le Chu demeurait un rival pour le pouvoir croissant du Qin.
+Les ennemis les plus immédiats pour le Qin étaient le Zhao et le Han qui étaient tous les deux puissants, le premier restant une menace.
+Qin, qui développe une politique d"expansion territoriale sous le ministre Fan Sui, gagna une victoire décisive contre Zhao à la bataille de Changping en 260 av. J.-C. Il fallait également composer avec les rois Zhou toujours en théorie maîtres de la Chine.
+En 256 av. J.-C. ces derniers furent déposés, réglant définitivement le problème.
+Cette action était un message clair des Qin envers les six autres royaumes: le Qin avait l’intention de diriger l’ensemble de la Chine.
+Seize ans plus tard, Ying Zheng devait lancer la longue campagne d"unification de la Chine par une invasion de l’État du Han, tel que le préconisait son nouveau ministre, le légiste Li Si.
+le Qin se tourne alors vers le Zhao, dont l’armée avait été mise en déroute à Changping trente ans plus tôt.
+Le Zhao tombe en 228 av. J.-C., puis le Wei suit rapidement.
+À partir de là, il semblait probable que la victoire finale du Qin était proche.
+L"égalité de Parseval dite parfois théorème de Parseval ou relation de Parseval est une formule fondamentale de la théorie des séries de Fourier.
+Parseval des Chênes (1755-1836).
+Elle est également appelée identité de Rayleigh du nom du physicien John William Strutt Rayleigh.
+Cette formule peut être interprétée comme une généralisation du théorème de Pythagore pour les séries dans les espaces de Hilbert.
+Dans de nombreuses applications physiques (courant électrique par exemple), cette formule peut s"interpréter comme suit: l"énergie totale s"obtient en sommant les contributions des différents harmoniques.
+L"énergie totale d"un signal ne dépend pas de la représentation choisie: fréquentielle ou temporelle.
+Le théorème suivant est démontré dans l"article détaillé.
+== Formule pour les séries de Fourier == Soit une fonction -périodique et de carré intégrable sur une période (c"est donc valable notamment pour une fonction -périodique et continue par morceaux).
+On définit ses coefficients de Fourier: c_n=\frac1T\int_{-T/2}^{T/2} f(t)\operatorname e^{-\mathrm in \frac{2\pi}T t}~\mathrm dt.
+L"égalité de Parseval affirme la convergence de la série suivante et énonce l"identité: \sum_{n=-\infty}^{+\infty}|c_n|^2=\frac1T\int_{-T/2}^{T/2}|f(t)|^2~\mathrm dt=\|f\|^2.
+b_n=\frac2T\int_{-T/2}^{T/2} f(t) \sin\frac{2\pi nt}T~\mathrm dt.
+L"égalité de Parseval devient: \|f\|^2 = a_0^2 +\frac12 \sum_{n=1}^{+\infty}\left(a_n^2+b_n^2\right).
+certains auteurs préfèrent une convention pour laquelle l"expression de est aussi en: a_0=\frac2T\int_{-T/2}^{T/2} f(t)~\mathrm dt.
+La formule de Parseval devient alors: \|f\|^2 = \frac14 a_0^2 +\frac12 \sum_{n=1}^{+\infty}\left(a_n^2+b_n^2\right).
+Ces résultats s"appliquent en particulier au cas d"un espace préhilbertien de dimension finie, par exemple en analyse harmonique sur un groupe abélien fini.
+Si deux fonctions de carré intégrable f et g ont le même spectre en fréquences (mêmes coefficients de Fourier), alors les coefficients de Fourier de f - g sont tous nuls (par linéarité) et ║f - g║ = 0.
+De fait, f et g sont égales presque partout.
+Si de plus f et g sont continues par morceaux, f et g sont égales hormis au niveau des points de discontinuité de f et de g. Lorsque l"intégrale est plus facile à calculer que la série, l"égalité de Parseval est un moyen de calculer un certain nombre de séries numériques (on peut aussi utiliser l"égalité en un point entre la fonction et sa série de Fourier, donnée par exemple par le théorème de Dirichlet).
+L"égalité de Parseval permet d"obtenir l"inégalité de Wirtinger entre les normes d"une fonction périodique et de sa dérivée, puis l"inégalité isopérimétrique classique.
+On note ℓ l"espace vectoriel des suites (c_n)_{n \in \Z} telles que la série \sum_{-\infty}^{+\infty}\|c_n\|^2\ converge.
+Le théorème de Riesz-Fischer permet d"énoncer qu"une telle suite (c_n)_{n \in \Z} est la suite des coefficients de Fourier d"une fonction de carré intégrable, -périodique.
+La formule de Parseval montre qu"il s"agit même d"une isométrie.
+Un pulvériseur est un Instrument aratoire servant à la préparation du sol à faible profondeur (une douzaine de centimètres) pour les cultures en pulvérisant les mottes.
+Actuellement les pulvériseurs sont des outils à disques constitués de un ou plusieurs trains de disques.
+Les bêches roulantes en sont cependant très proches.
+Les charrues à disques reposant sur le même principe de fonctionnement en sont des versions lourdes à un seul train de disques mais travaillant jusqu"à 30cm.
+Ils sont également utilisés pour le déchaumage (dans ce contexte on dit aussi déchaumeuse à disques ou covercrop), en pseudo-labour comme élément de travail simplifié et pour réaliser des faux semis.
+=21 mai 2005= À supprimer le 28 mai 2005 si accord pour supprimer, ou supprimer le bandeau si accord pour conserver.
+[ Mettre Wikipédia: Pages à supprimer/21 mai 2005 dans ma liste de suivi] ---- == Espéranto: Bibliographie en français (traité) == Cette page est une copie conforme de la section bibliographie de l"article Espéranto.
+Personne ne consultera ces trois lignes qui n"ont aucune existence propre.
+ça aurait été plus correct d"aller voir les gens du portail esperanto (vu que leur portail pointe sur la page) que de passer directement ici.
+Je suis aller voir ces messieurs mais le temps de réaction n"est peut-être pas leur fort.
+C"est vrai on n’est pas très rapide mais on est persévérant.:-) la page est maintenant complétée.
+il reste à faire une intro et un peu de présentation.
+Et pourquoi "ces messieurs" ya aussi des filles qui bossent.;-).
+Milles excuses!
+Page supprimée par mes soins.
+Mérite (traité)== supprimé.
+== Consensus conserver.
+== Barpau == Article de deux lignes sur un pokemon.
+Il faudrait faire comme dans la catégorie Les Simpsons et créer un descriptif des pokemon mineurs.
+Tu déconnes ou quoi?
+Il existe une catégorie Pokémon sur wiki.
+C"est pas possible, après il ne faut plus s"étonner de rien.
+Il est peut-être déjà trop tard.
+Avez-vous vu Liste de Pokémons et Liste des Pokémon?
+Ceci devrait convaincre un monde incrédule que le cauchemar a déjà commencé.
+Sans oublier que les Anglais ont déjà toutes les images copyrightées.
+Cham 21 mai 2005 à 19: 44 (CEST) les japonais ont gagné: liste japonaise des pokémons!
+si vous voulez réorganiser, créer vous-même la page synthèse et faites les REDIRECT, pas besoin de passer ici.
+Conserver J"ai failli proposer pas mal de pages sur les Pokemons dans les page à supprimer jusqu"au moment ou j"ai consulté les articles anglais sur les mêmes sujets.
+C"est fou ce qu"il est possible d"écrire sur un sujet qui me parraissait idiot mais mes enfants ne sont vraiment pas d"accord avec moi.
+Problème réglé!
+Tous les articles qui ne contenaient pas un minimum d"information ont été transformés en redirects.
+déplacé pas encore supprimé == Déplacer le contenu vers Aquarium puis supprimer.
+Cham 21 mai 2005 à 17: 44 (CEST) renommer en entretien d"un aquarium ou autre expression appropriée.
+Regrouper éventuellement avec aquarium si le sujet est traité dans ce dernier article.
+== A effacer svp, double emploi avec Union protestante plus approprié.
+Pourquoi pas une redirection?
+REdirection: s"il s"agit du même sujet en deux titres différents, c"est quelqu"un peut refaire la même erreur.
+Pierre Bosco (1909-1993), peintre français d"origine italienne.
+San Juan Bosco, canton équatorien de la province de Morona-Santiago.
+Jérôme Bosch (~1453-~1516), peintre néerlandais.
+) est un instrument aratoire manuel dont l"extrémité est perpendiculaire au manche contrairement aux instruments aratoires de la famille de la bêche.
+Plusieurs outils largement utilisés, comme la serfouette ou la binette, dérivent de la houe.
+Le terme de houe est également parfois employé pour désigner des outils mécaniques de travail du sol, principalement la houe rotative (rotovator).
+Une houe est un outil agricole, horticole et de jardinage utilisé pour le travail du sol superficiellement ou à moyenne profondeur.
+Elle est indispensable pour effectuer de nombreux travaux, notamment pour remuer et émietter la terre après bêchage, désherber, butter les pommes de terre, et creuser le sol pour les plantations.
+De nos jours, la houe est constituée d"un manche en bois (souvent de frêne) de 1 m à ou plus, à l"extrémité duquel est fixé l"outil proprement dit.
+Celui-ci généralement d"une seule pièce forgée comprend la douille d"emmanchement et une partie tranchante appelée " fer " ou soc (une lame quadrangulaire plate et coupante assurant une percussion lancée) en acier au carbone forgé, oblique ou perpendiculaire au manche, ce qui la distingue de la bêche dont la lame se trouve dans le même plan et qui est enfoncée dans le sol par pression du pied (outil à percussion posée).
+La longueur du manche doit être adaptée à la taille de l"utilisateur afin d"éviter les fatigues articulaires du dos notamment lors d"utilisations prolongées.
+La bonne longueur se situe entre le sol et le coude replié dans la position debout.
+Contrairement aux besoins courants, le commerce généraliste ne propose que des longueurs de maximum.
+Les socs de houes les plus larges demandent davantage d"efforts mais leur rendement sera meilleur dans un terrain léger que dans les terres compactes.
+La houe se rapproche plus de la pioche que de la binette qui ne travaille que superficiellement le sol.
+La pièce de travail, pièce métallique, est aplatie sous forme d"une lame qui peut être pleine ou à dents.
+La houe est un outil agricole dont l"usage est attesté depuis le néolithique.
+Lorsque le métal de la lame remplace le silex caréné des premières houes, les hommes pratiquent l"emmanchement dans une douille perforée à l"extrémité du soc, ce qui donne de grandes houes, qui constituent, avec les bêches, les deux principaux outils de " labour à bras " durant l"Antiquité, car à cette époque les araires, instruments aratoires attelés, ne réalisent pas un véritable labour (elles scarifient le sol sans le retourner).
+Ce labour manuel est long et pénible, son rendement est si faible qu"il ne peut s"étendre à la totalité des jachères et explique qu"il contribue à la crise de subsistance chronique des sociétés méditerranéennes et européennes de l"Antiquité.
+Cette crise paraît inséparable du développement de la guerre, de la formation des cités-États militarisées, de la colonisation et de l"esclavage qui ont marqué ces sociétés jusqu"à la fin du Ier millénaire de l"ère chrétienne.
+Dès l"Antiquité les houes semblent avoir été réalisées en fer contrairement aux bêches qui au Moyen Âge en France était encore en bois simplement renforcé de fer sur la partie coupante.
+La Sainte Ligue catholique (du Saint-Empire) est une alliance des États allemands catholiques formée afin de contrecarrer l"Union protestante.
+La tension entre ces deux groupes mettra par la suite, le feu dans la première phase de la guerre de Trente Ans.
+Le duc Maximilien de Bavière, fondateur de cette ligue, en fut également le premier commandant.
+En 1609, les États du Saint-Empire romain germanique se réunirent à Munich pour signer entre eux, pour une durée de neuf ans, un traité d"alliance militaire.
+Peu avant cette échéance, la guerre éclata entre Ferdinand II, empereur du Saint-Empire, et Frédéric V, électeur palatin.
+L"Union protestante se groupa naturellement derrière Frédéric V, contre la Ligue catholique soutenue par Ferdinand II.
+Cette dernière parvint à défaire les protestants dans la première phase de la guerre.
+Spartacus est un film américain de Stanley Kubrick sorti en 1960, adapté du roman homonyme de Howard Fast, publié en 1951.
+Inspiré par l"histoire de la vie de Spartacus, le chef d"une révolte d"esclaves dans l"antiquité, et des événements de la troisième guerre servile, le film met en scène dans les rôles principaux les acteurs Kirk Douglas en tant que Spartacus et Laurence Olivier en tant que le général romain et homme politique Marcus Licinius Crassus.
+La distribution principale est complétée par les acteurs Peter Ustinov, lauréat d"un Oscar du meilleur second rôle masculin qui incarne le marchand d"esclaves Lentulus Batiatus, de John Gavin en tant que Jules César, de Jean Simmons en tant que Varinia, de Charles Laughton en tant que Sempronius Gracchus et de Tony Curtis en tant qu"Antoninus.
+En 2017, le film est sélectionné pour être conservé par le National Film Registry de la Bibliothèque du Congrès américain pour son " importance culturelle, historique ou esthétique ".
+== Synopsis == En 73 av. J.-C., Spartacus est un esclave thrace que l"on fait travailler dans les mines de Lydie.
+Marcellus qui l"initie au métier de gladiateur.
+Il fait connaissance avec les autres esclaves, dont Draba le Noir et Crixus.
+Il est aussi intéressé par Varinia, une des esclaves que Marcellus donne parfois en récompense pour une nuit aux gladiateurs qui l"ont mérité.
+Crassus arrive bientôt à l"école de gladiateurs avec son épouse, le frère de celle-ci, Marcus Glabrus, et l"épouse de celui-ci.
+Il demande à Batiatus, pour fêter le mariage tout récent de son beau-frère, de faire combattre deux paires de gladiateurs jusqu"à la mort.
+Spartacus est sélectionné pour se battre dans l"arène contre Draba, l"Éthiopien.
+Il est vaincu, mais Draba refuse de le tuer et lance son trident vers la loge des spectateurs.
+Il s"élance ensuite pour monter sur l"estrade mais Crassus le tue d"un coup de dague.
+Écœuré de la mort de Draba et de la provocation de Marcellus, qui lui révèle que Varinia a été achetée par Crassus, Spartacus s"en prend à Marcellus ce qui entraîne la révolte des gladiateurs.
+Marcellus est égorgé par Spartacus et Batiatus, voyant qu"il ne viendra pas à bout de la rébellion, se sauve en emmenant Varinia avec lui.
+Spartacus devient le chef de cette troupe qui projette de libérer les esclaves romains et de s"enfuir de l"Italie grâce aux bateaux des pirates ciliciens.
+de Crassus, fait voter une motion donnant à Marcus Glabrus, chef de la garnison de Rome et protégé de Crassus, le commandement d"une armée chargée de mater la révolte des esclaves qui se sont réfugiés sur les flancs du Vésuve.
+En attendant, César, allié de Gracchus, prend le commandement de la garnison de la ville.
+Au moment du départ de l"armée de Glabrus, Antoninus, un esclave poète de Crassus, s"évade et part rejoindre les révoltés.
+Ceux-ci taillent en pièces l"armée de Glabrus.
+Le but de Spartacus est de faire traverser l"Italie à ses hommes, jusqu"à la mer où il paiera les pirates ciliciens pour les faire embarquer sur leurs bateaux et les transporter le plus loin possible de Rome.
+Au début du voyage, il est rejoint par Varinia, qui a réussi à échapper à Batiatus.
+Ils deviennent amants et Varinia attend bientôt un enfant. Quand les esclaves arrivent à la côte, le chef cilicien leur apprend qu"il ne pourra pas les embarquer car Crassus a payé leur flotte pour qu"elle appareille.
+Il offre seulement d"embarquer Spartacus, Varinia et quelques uns de ses officiers sur son bateau personnel, mais Spartacus refuse et le fait jeter dehors du camp.
+Il s"apprête alors à affronter les armées romaines.
+À Rome, Crassus a promis d"écraser la rébellion à condition qu"il soit nommé dictateur, et le Sénat a accepté malgré les protestations de Gracchus.
+Les esclaves voient bientôt la menace se préciser.
+L"armée de Crassus arrive de Rome et elle est épaulée par celle de Pompée, qui vient de Calabre, et celle de Lucullus, qui a accosté à Brundisium.
+L"armée esclave subit une défaite complète et Crixus est tué dans la bataille.
+Spartacus et Antoninus sont faits prisonniers.
+Sur le champ de bataille, Crassus trouve Varinia, qui vient d"accoucher, et la fait ramener à Rome.
+Il la convoitait depuis qu"il l"avait entrevue dans la maison de Batiatus à Capoue.
+Crassus promet aux captifs qu"ils ne seront pas punis s"ils lui livrent Spartacus.
+À sa grande surprise, tous déclarent: " Je suis Spartacus! ".
+Le vainqueur les condamne à être crucifiés tout le long de la Voie Appienne jusqu"aux portes de Rome.
+Il ordonne qu"Antoninus et Spartacus, enchaînés l"un à l"autre, soient les derniers à être mis en croix.
+Batiatus, ruiné par la révolte de ses gladiateurs, veut prendre sa revanche sur Crassus, qu"il accuse d"être la cause de son malheur.
+Il retourne à Rome et s"allie à Gracchus, maintenant disgracié.
+Celui-ci lui donne de l"argent pour enlever Varinia et l"emmener en Gaule où elle trouvera la liberté.
+Après leur départ, Gracchus se suicide.
+Pendant ce temps, Crassus à qui s"est rallié César est aux portes de Rome et ordonne à Spartacus et à Antoninus de se battre en duel jusqu"à la mort.
+Le vainqueur sera ensuite mis en croix.
+Spartacus remporte le combat et c"est lui qui est crucifié à proximité des murs de Rome.
+Le lendemain matin, Batiatus et Varinia sortent de la ville en empruntant la voie Appienne et aperçoivent Spartacus, encore mourant sur sa croix.
+Varinia lui montre son fils en lui déclarant qu"il sera un citoyen libre avant de s"éloigner dans le chariot avec son ancien maître.
+Bryna Productions, Inc., et Universal Pictures Company, Inc.
+=== L"acteur et producteur Kirk Douglas, intéressé par le roman de Fast, décida de le produire et demanda à Dalton Trumbo de l"adapter.
+qui avait été emprisonné puis soumis à une interdiction de travailler dans le cinéma en raison de son adhésion pendant 5 ans au parti communiste, et qui dut commencer à travailler sur le film sous le pseudonyme de " Sam Jackson ".
+À la fin de la production du film, la Liste noire de Hollywood n"avait plus cours et Trumbo a pu être dûment crédité.
+Le romancier Howard Fast et le scénariste Dalton Trumbo avaient été condamnés par la commission des activités anti-américaines.
+Victimes du maccarthysme, ils mirent dans leur narration tous leurs élans de liberté humaine.
+Le scénario du film comporte de nombreuses allusions par anticipation à l"histoire américaine et aux débats politiques de son époque: pour certains, Spartacus est un pré-chrétien, pour d"autres un pré-communiste, etc.
+on demanda alors à Laurence Olivier de le faire, mais il refusa lui aussi, arguant du fait que le double rôle d"acteur et de réalisateur serait trop prenant.
+L"Inscription de privilège prêteur de deniers ou IPPD est un type de garantie de prêt immobilier.
+Le sigle PPD est plus communément utilisé par les praticiens du droit immobilier (notaires et avocats) pour faire référence à ce privilège.
+Très peu de pays hormis la France connaissent le privilège de prêteur de deniers.
+Dans le droit local en Alsace et en Moselle, il existe, mais n"est cependant pas très usité, et est souvent remplacé par une inscription hypothécaire.
+Le privilège de prêteur de deniers n"est pas une hypothèque, mais, comme son nom l"indique, un privilège, c"est-à-dire, selon l"article 2324 du Code civil, un droit que la nature même de la créance donne à un créancier d"être préféré à d"autres créanciers (l"article 2373 du Code civil distingue d"ailleurs trois types de sûretés sur immeuble: les privilèges, l"hypothèque et l"antichrèse).
+Le privilège de prêteur de deniers est institué par l"article 2374-2° du Code civil, qui nomme, parmi les créanciers privilégiés sur un immeuble, ceux qui ont fourni les deniers pour l"acquisition d"un immeuble, pourvu qu"il soit authentiquement constaté, par l"acte d"emprunt, que la somme était destinée à cet emploi et, par quittance du vendeur, que ce paiement a été fait des deniers empruntés.
+En d"autres termes, l"emprunteur doit expressément promettre, dans l"acte de prêt, d"employer tout ou partie des fonds empruntés au paiement du prix de vente, et le vendeur doit expressément reconnaître, dans l"acte de vente, que tout ou partie du prix de vente a été réglé au moyen des fonds prêtés à l"acquéreur.
+Le prêteur qui bénéficie d"un PPD est, à cette fin, également partie à l"acte de vente.
+= Bien que par nature différent de l"hypothèque, le privilège de prêteur de deniers n"en produit pas moins des effets quasiment identiques.
+Il constitue une garantie pouvant être prise par tout prêteur de fonds (généralement un établissement bancaire) lors du financement d"une acquisition immobilière.
+Le privilège de prêteur de deniers, comme l"hypothèque, permet donc au prêteur de se prémunir contre le risque de non remboursement du prêt par l"emprunteur.
+En effet, si l"emprunteur ne rembourse pas le prêt (ou ne paie pas les intérêts), le créancier peut intenter une procédure de saisie immobilière aboutissant à la mise en vente du bien et le remboursement prioritaire du bénéficiaire du privilège.
+Toutefois, contrairement à l"hypothèque, le privilège de prêteur de deniers ne peut porter que sur le bien financé.
+En outre, il ne peut garantir que le remboursement de fonds directement affectés au paiement du prix de vente d"un bien immobilier.
+En conséquence, un prêt (ou une fraction de prêt) destiné à financer des travaux ou des frais de notaire ne peut donner lieu à l"inscription d"un privilège de prêteur de deniers.
+Par exemple, dans l"hypothèse d"un prêt dont le montant est destiné, à concurrence de 80 %, au paiement du prix de vente et, pour le solde, au financement de travaux, un privilège de prêteur de deniers pourra être pris pour garantir 80 % du prêt, tandis que les 20 % restants seront garantis par une inscription hypothécaire.
+== Coût == L"inscription d"un privilège de prêteur de deniers est sensiblement moins onéreuse que celle d"une hypothèque, car elle n"est pas assujettie à la taxe de publicité foncière (communément appelée " TPF ").
+En effet, la TPF, pour une inscription hypothécaire, s"élève (en 2013) à 0, 71498 % du montant garanti.
+Ce dernier est égal à la somme (i) du montant de principal garanti (par exemple, le montant du prêt) et (ii) des " accessoires " (destinés principalement à couvrir les frais de poursuite), que les parties peuvent évaluer librement (cette évaluation peut varier, selon le type d"opération et le pouvoir de négociation du débiteur, de 5 % à 20 % du principal).
+En revanche, l"inscription d"un privilège de prêteur de deniers comme celle d"une hypothèque requièrent le paiement de la taxe de contribution de sécurité immobilière, qui (en 2013) s"élève à 0, 05 % du montant garanti (calculé comme indiqué ci-dessus).
+Le privilège de prêteur de deniers doit être constaté par un acte authentique établi par un notaire et inscrit (par le notaire du créancier) à la Conservation des hypothèques dans les deux mois qui suivent la vente.
+Le privilège de prêteur de deniers se distingue à cet égard de l"hypothèque, en ce que son inscription prend rang à la date de la vente (c"est-à-dire que le créancier qui en bénéficie sera, en cas de vente sur saisie, payé par priorité avant les créanciers ayant pris une hypothèque postérieurement à cette vente), tandis que l"hypothèque ne prend rang qu"à la date de son inscription.
+Si le privilège n"est pas inscrit dans le délai de deux mois susmentionnés, il dégénère alors en hypothèque (c"est-à-dire qu"il ne prend plus rang qu"à la date de son inscription).
+Si le notaire oublie d"inscrire le privilège de prêteur de deniers dans le délai imparti (2 mois suivant la vente du bien) la date d"effet sera la date d"inscription à la Conservation des hypothèques.
+En cas de revente du bien immobilier par l"emprunteur avant expiration du prêt, il peut être procédé à la mainlevée de l"inscription de privilège de prêteur de deniers, ce qui entraîne des frais à la charge de l"emprunteur-vendeur à l"occasion de cette revente.
+Toutefois, si le nouvel acquéreur lui aussi emprunte pour acheter l"immeuble, son prêteur peut se faire subroger dans l"inscription existante de privilège de prêteur de deniers, ce qui est bien moins onéreux que de procéder à la radiation de l"inscription existante puis à l"inscription d"un nouveau privilège.
+La radiation de l"IPPD se fait auprès du Conservateur des hypothèques par l"intermédiaire d"un notaire.
+AFP) ou AppleShare est un protocole de partage de fichiers utilisé sur Macintosh.
+AFP s"utilise généralement à travers le port TCP 548.
+Mac OS X ou Classic, tout comme les protocoles SMB, NFS ou WebDAV.
+AFP fait partie de la couche Présentation (ou sixième couche) de la pile de protocoles de communication AppleTalk.
+Cette pile peut être comparée à l"association des couches Présentation et Application du modèle OSI.
+Unicode pour les noms de fichiers, les permissions POSIX, les listes de contrôles d"accès et les quotas utilisateurs d"UNIX.
+permet de base d"utiliser ses homologues SMB et FTP.
+La prise en charge du protocole AFP prend fin en 2020 à partir de la version Mac OS 11.
+Il existe une implémentation libre et open-source d"AFP:.
+Body Count est un groupe de rap metal américain, originaire de Los Angeles, en Californie.
+Le guitariste D-Roc, le bassiste Mooseman et le batteur Beatmaster-V viennent compléter la formation de départ.
+=== L"intérêt porté par Ice-T au heavy metal émerge à la période durant laquelle il partage sa chambre avec son cousin Earl, un fan de rock et auditeur fidèle du genre à la radio.
+Ice-T apprécie particulièrement Edgar Winter, Led Zeppelin et Black Sabbath (il avait fait ses études à la Crenshaw High School, où plusieurs de ses camarades de classe partageaient sa passion, parmi lesquels les musiciens Ernie C, Mooseman, Beatmaster V et D-Roc the Executioner).
+Il entame une carrière solo de rappeur, mais décide ensuite de former Body Count avec ses amis.
+Ice-T écrit la musique et les paroles du groupe avec le guitariste Ernie C et endosse les parties vocales, pensant pourtant ne pas être fait pour chanter.
+La formation originale se compose de Mooseman à la basse, Beatmaster V à la batterie et de D-Roc à la guitare rythmique.
+=== Ice-T présente le groupe au Lollapalooza 1991, dont la moitié du temps de scène est consacré à ses chansons hip-hop et l"autre moitié au répertoire de Body Count, ce qui attire l"intérêt des fans de musique alternative et des adolescents des classes moyennes.
+Certains considèrent les performances de Body Count comme à la hauteur de la tournée.
+Le groupe fait sa première apparition dans l"album solo d"Ice-T, ", en 1991.
+Le titre " est précédé par une introduction parlée.
+Le premier album éponyme de Body Count est publié par le label Sire/Warner Bros.
+Records le 31 mars 1992.
+Après l"album, Body Count se lance dans une tournée internationale et agrandit significativement son public.
+Ice-T explique: Je pensais être en sécurité.
+Je croyais que dans le monde du rock"n"roll, je pouvais être libre d"écrire ce que je voulais.
+Enforcement Association du Texas lancent une pétition pour empêcher Warner Bros.
+Records de publier l"album.
+En une semaine, elles sont rejointes par des organisations policières de tous les États-Unis.
+" est remplacée par une nouvelle version de ", une chanson extraite de l"album solo d"Ice-T ", publié en 1989.
+La chanson est rééditée afin de lui attribuer un son plus rock.
+Ice-T quitte Warner Bros.
+Records l"année suivante à la suite de divergences concernant son album solo ".
+rapporte 480 000 exemplaires vendus de l"album le 29 janvier 1993.
+=== En 1993, Body Count enregistre une reprise du titre " pour un album dédié à Jimi Hendrix, ".
+Le groupe publie son deuxième album, ", en 1994 au label Virgin Records.
+Avant l"enregistrement du troisième album de Body Count, " (1997), le bassiste Mooseman quitte le groupe et est remplacé par Griz.
+Le batteur Beatmaster V succombe d"une leucémie peu après les dernières finitions de l"album et un nouveau batteur nommé O. T. prend alors sa succession.
+entretemps, l"ancien bassiste Mooseman est tué par balle en février 2001 après la préparation d"une autre tournée aux côtés d"Iggy Pop et de son groupe Trolls.
+La formation suivante inclut le batteur O. T., le bassiste Vincent Price et le guitariste Bendrix.
+On maintiendra le groupe.
+Je ne sais pas si ça sera toujours Body Count, mais dans un certain sens, Ice et moi-même serons toujours ensemble.
+Mike Sullivan d"ExploreMusic parvient à s"entretenir avec Ernie C du Vans Warped Tour.
+Ernie C divulgue brièvement l"enregistrement d"un cinquième album.
+Body Count écrit une chanson exclusive, {{lang|en|The Gears of War, pour le jeu vidéo.
+Le 9 décembre 2012, Ice-T annonce sur Twitter la production d"un cinquième album de Body Count en janvier 2013.
+Count sur le label Sumerian Records.
+Le 10 mai 2013, Ice-T annonce le titre de leur futur album,.
+L"album est publié le 10 juin 2014.
+Le 31 mars 2017, le groupe sort son sixième album Bloodlust.
+Le 6 mars 2020, le groupe sort son septième album Carnivore.
+Griz - basse (1997-2001) O. T.
+Au hasard Balthazar est un film de mélodrame suédois-français réalisé et écrit par Robert Bresson, sorti en 1966.
+On pense qu"il s"inspire d"un passage du roman L"Idiot de Fiodor Dostoïevski (1868-1869), le film suit un âne alors qu"il est donné à divers propriétaires, dont la plupart le traitent avec insensibilité.
+Remarqué pour le style de mise en scène ascétique de Bresson et considéré comme une œuvre à l"effet émotionnel profond, il est fréquemment répertorié comme l"un des plus grands films de tous les temps.
+== Les tribulations d"un âne dans les Pyrénées des années 1960, prétexte à la peinture des travers humains.
+Les premières années de l"âne Balthazar sont heureuses, en compagnie de Marie (Anne Wiazemsky), petite fille originaire du pays basque, et de Jacques (Walter Green), son compagnon de vacances parisien.
+Plus tard, des problèmes apparaissent entre les parents des deux enfants et tout le monde en souffre, y compris l"âne que Marie délaisse.
+Un boulanger achète Balthazar pour porter le pain que livre Gérard (François Lafarge), un jeune voyou qui n"a aucun mal à séduire Marie.
+Balthazar est maltraité par Gérard, puis par Arnold (Jean-Claude Guilbert), un vagabond soupçonné d"un assassinat dans lequel Gérard et sa bande ont peut-être trempé.
+L"âne s"enfuit et se réfugie dans un cirque où on le dresse.
+De retour avec Arnold, les maltraitances se poursuivent jusqu"au décès de cet alcoolique invétéré.
+Revenu auprès de Marie, ses souffrances se confondent avec celles de cette dernière qui disparaît.
+Repris par Gérard qui l"utilise pour la contrebande, il est blessé dans un échange de coups de feu, s"enfuit et meurt dans la montagne, entouré par un troupeau de moutons.
+Mostra de Venise 1966: == Sur le film == Bresson raconte que le titre du film lui avait été donné par la princesse Bibesco, sa voisine, quai de Bourbon.
+Au hasard Balthazar " était la devise des seigneurs des Baux de Provence, qui se prétendaient descendants directs du roi mage Balthazar.
+J"eus le sentiment du chef-d"œuvre.
+Sans la moindre inquiétude, j"invitai à la première projection quelques-uns de mes amis et connaissances, dont Marguerite Duras, Roger Stéphane et Jean-Luc Godard, qui crièrent au chef-d"œuvre ".
+Godard s"éprend à tel point de la protagoniste, Anne Wiazemsky, qu"il l"épouse quelques mois après la première du film.
+Pour le plaisir " de l’ORTF produite par Roger Stéphane et Roland Darbois est consacré à la sortie du film et diffusé le 11 mai 1966.
+Dans cette émission, Jean-Luc Godard, Louis Malle, François Reichenbach et Marguerite Duras présentent le film comme une œuvre exceptionnelle, marquant un tournant dans l’art cinématographique.
+Au hasard Balthazar.
+Le film est rythmé par l"andantino de la Sonate pour piano nº 20 de Schubert.
+| légende = Paysages estival dans les montagnes de la wilaya.
+) est une wilaya algérienne, située à l"est d"Alger.
+La wilaya de Sétif compte 60 communes, s"étendant sur, pour une population de 1489979 habitants en 2008 ce qui la classe au après la wilaya d"Alger et d"Oran.
+Le territoire de la wilaya est recouvert de forêts de sapins au nord.
+Elle est traversée par l"Atlas tellien, le point culminant de la wilaya étant le mont Babor à 2004 m d"altitude au nord de la wilaya en Petite Kabylie.
+La wilaya de Sétif a une superficie de soit 0, 27 % du territoire national avec un découpage naturel composé de trois grandes zones: une zone montagneuse au nord représentée par la chaîne des Babors qui s"étend sur une centaine de kilomètres couvrant pratiquement le nord où on rencontre des cimes élevés dont la montagne de Babors 2004 m (commune de Babor), Sidi Mimoune 1646 m (commune de Beni Aziz) et Tilioune 1698 m (commune d"Aït Tizi), une zone des hautes plaines: elle occupe la région centrale dont l"altitude varie entre.
+au centre: djebel Youcef Aferhane, 1442 m (Guedjal, Bir Haddada).
+Melloul près de Guellal.
+Le climat est continental avec des étés chauds et secs et des hivers rudes.
+Le mois le plus pluvieux est avril et le plus sec est juillet.
+== D"abord rattachée au département du nom de Constantine (93) créée en 1848 dont elle est une sous-préfecture, Sétif devient en 1956 le chef-lieu de l"un des 12 nouveaux départements français d"Algérie.
+À l"indépendance, la wilaya de Sétif est l"une des 15 wilayas d"Algérie et couvrait alors plus de.
+La wilaya perdra beaucoup de sa superficie avec la création des wilayas de Béjaia et de M"Sila en 1974, ainsi que de celle de Bordj Bou Arreridj plus tard en 1984.
+En raison de sa localisation, la wilaya de Sétif connaît une mosaïque de cultures et de traditions.
+Le nord-ouest de la wilaya (du côté de guenzet) situé dans les Babors est peuplé par des Zouaoua berbérophones le centre reflète la culture arabo-sétifienne, et en général celle des Hauts Plateaux de l’Est algérien, l"est et le nord est sont quant à eux initialement peuplés par les berbères Ketamas.
+Enfin l’extrême sud de la wilaya qui est lui en partie peuplée de chaouis (notamment dans la région du Boutaleb).
+== À Sétif on parle une variante de l’arabe algérien, issu des parlers hilaliens et un dialecte typique de l’Est algérien.
+Leur accent est reconnaissable car prononcé et utilisant le suffixe " a " a la fin des mots ou phrases.
+Les Sétifiens parlent en ga /g/ contrairement aux parlers pré-hilaliens qui parlent en qāf (ق).
+Le poste de wali de la wilaya de Sétif a été occupé par plusieurs personnalités politiques nationales depuis sa création le par le décret n 63-189 qui organise le territoire algérien en un nombre de quinze wilayas.
+barrage de Draâ Diss.
+Ces barrages font partie des 65 barrages opérationnels en Algérie alors que 30 autres sont en cours de réalisation en 2015.
+est un film japonais réalisé par Akira Kurosawa, sorti en 1993.
+Il s"agit du dernier film réalisé par Kurosawa, un accident en 1995 l"empêchant d"assumer lui-même la réalisation de ses derniers scénarios.
+celui-ci donne lieu à un rituel immuable: mimant les enfants qui jouent à cache-cache, les élèves demandent " maadakai ", (" êtes-vous prêt?
+Le tournage du film commence fin février 1992 à Gotenba, près de Tokyo, où Akira Kurosawa possède une maison.
+forêts, terres boisées et broussailles méditerranéennes " ou " forêts sclérophylles ", l’environnement méditerranéen correspond à un des 14 grands biomes répartis sur l’ensemble de la planète.
+On y retrouve près de 20 % des espèces de plantes répertoriées, formations de xérophytes sclérophylles et aphylles qui se sont adaptées au climat méditerranéen de ces régions.
+Une importante adaptation de la végétation s’y est opérée: bas plafond, peu dense, peu verte, elle vit à un rythme ralenti et subit les aléas climatiques des régions méditerranéennes: une courte saison sèche, des précipitations irrégulières, des vents importants mais également le feu et les actions de l’homme qui continuent de dégrader encore plus ce biome qui a déjà perdu la moitié de ses terres potentielles.
+Le terme sclérophylle provient du vocabulaire grec où il signifie à feuilles résistantes ce terme s’applique aux plantes méditerranéennes comme les oliviers ou les chênes verts, aux protéacées et a été appliqué à l’ensemble de la végétation méditerranéenne qui a dû s’adapter aux contraintes du climat local.
+Mais la majorité des plantes que l’on peut qualifier de sclérophylles se trouvent dans le bush australien.
+Ce biome se situe dans les régions au climat méditerranéen telles que la Californie, le Chili, l’Afrique du Sud ainsi que le Sud de l"Australie.
+Ces régions ne se situent qu’à l’ouest des continents, en partie en raison des vents d’ouest, qui apportent une relative douceur aux côtes en hiver.
+Ces zones sont situées sous des latitudes de l’ordre de 30 à 45° et connaissent un climat tempéré chaud qui correspond à la transition entre les climats subtropicaux et les climats tempérés en général.
+Des étés chauds et secs, voire caniculaires, des hivers assez doux et parfois humides rythment ce climat rude pour la végétation locale qui a dû s’adapter.
+On observe une pluviométrie annuelle de l’ordre de 300 à 800 mm selon la latitude et l’exposition, avec des chiffres supérieurs pour les régions montagneuses de l’arrière-pays (par exemple, plus de 1500 mm à Tleta ktama (Maroc, Rif) ou les Cévennes: plus de 2000 mm au mont Aigoual).
+Le climat méditerranéen est également caractérisé par des orages spontanés, diluviens, survenant la plupart du temps à la fin de l’été et durant l’automne, qui peuvent déverser une quantité très importante d’eau en très peu de temps et donc provoquer de graves inondations (de l’ordre de 400 mm voire plus: 730 mm en 24 h à Anduze (Gard) du 8 au ).
+Ces orages se produisent après de longues périodes de sécheresse et de canicule, quand l’eau encore chaude de la Méditerranée () s’évapore, créant de l’air chaud et très humide entrant en conflit direct avec les premières descentes d’air froid sur l’Europe centrale.
+Un inévitable choc thermique se produit, propice à la formation de " super-cellules " orageuses souvent stationnaires d’où des cumuls parfois impressionnants.
+Particularité: en mer Méditerranée occidentale, le maximum pluviométrique est atteint lors de la transition été-hiver alors qu’en mer Méditerranée orientale il est plus printanier.
+L’ensoleillement est très important dans ces régions, plus de 2500 heures par an, mais cela va de pair avec une rareté des jours de pluie, moins de 100 en général.
+La saison aride dure 3 à 4 mois en général et se situe en été.
+La température moyenne annuelle est de.
+L’amplitude thermique y est de l’ordre de, soit des gelées quasi exceptionnelles sauf dans l’immédiat arrière-pays des côtes méditerranéennes du nord et du Maghreb et les zones montagneuses de plus de 500 m environ de méditerranée orientale où il peut neiger en hiver.
+Une autre caractéristique du climat méditerranéen est la présence de vents forts et rapides tels la tramontane, le mistral, le sirocco ou encore la bora.
+Ce sont des vents continentaux puissants et secs qui s’abattent sur les côtes prenant de la vitesse dans le goulot d’étranglement que constitue, par exemple, la vallée du Rhône, entre le Massif Central et les Alpes, pour déclencher de violentes tempêtes sur le littoral ou en mer, renforçant la sensation de froid en hiver.
+La végétation méditerranéenne comporte un nombre important de plantes annuelles qui accomplissent leur cycle végétatif souvent avant et après l’été.
+La lignification due à la forte luminosité est très répandue.
+Les sols sont très souvent calcaires, de type karstiques (favorisant le ruissellement et la disparition rapide des eaux en surface d’où cet aspect souvent " aride " du paysage) qui peuvent parfois se développer sur des sols rouges riches en argile kaolinique et teintés par l’hématite, qui sont des reliques du Quaternaire où l’humidité était plus accentuée.
+La forêt méditerranéenne a été très attaquée par l’homme depuis des millénaires notamment par le feu permettant la conquête de nouveaux territoires agricoles et l’élevage intensif de capridés, ainsi que par déboisement systématique (par exemple, pour la construction navale sous l"empire romain).
+Ainsi la " forêt originelle ", plus humide, essentiellement composée de chênes blancs ne subsiste qu’en morceaux.
+Aujourd’hui, des chercheurs étudient la réintroduction des feuillus pour que la forêt méditerranéenne résiste mieux aux aléas (incendies, rongeurs,.).
+Selon le type de végétation dominante on peut différencier: la forêt de chêne vert (ou Yeuse)(Quercus ilex), qui se développe sur tous les substrats pourvus qu’ils soient relativement secs.
+C’est une forêt de basse pente, la plupart du temps sur calcaire.
+Elle peut cependant atteindre des altitudes plus élevées (au pic Saint-Loup par exemple ou encore sur les versants sud des montagnes jusqu’aux environs de 700 m).
+L’étage arbustif comporte des pistachiers (pistachia terebentthus et pistachia Lentiscus), le caroubier, le laurier, le sumac (rhus), la filaire (phillyrea angustifolia), le thym, le romarin, l’arbousier, le chêne kermès (quercus coccifera), le genévrier, le romarin officinal, l’érable de Montpellier, le pin d’Alep (pinus halepensis), le pin maritime (pinus pinaster), le pin parasol (pinus pinea), les cyprès, les cistes, la coronille glauque de Montpellier, la lavande (lavandula stoechas) la forêt de chêne-liège (quercus suber), sur sols siliceux et climat plus humide, souvent difficilement pénétrable comme dans le massif des Maures.
+L’accompagnent le pin maritime (pinus pinaster), le pin d’Alep (pinus halepensis), le pistachier (pistachia lentiscus), le myrte, des cistes, la lavande, la callune (calluna vulgaris).
+Dans le milieu méditerranéen, on retrouve trois grands types de strates végétales: la strate arborescente ainsi que la strate arbustive et sous-arbustive qui ne forment qu’un ici et la strate herbacée.
+Mais on a également trois grands types de formations végétales: le maquis, la garrigue et la pinède qui permettent trois organisations totalement différentes du paysage " fermés " ou " ouverts ".
+Ce qui permet la différenciation de ces trois végétations est l’aridité mais surtout la nature des sols, le maquis s’établissant sur des terrains siliceux et la garrigue sur des sols plus secs et calcaires.
+La pinède, qui s’est considérablement développée depuis le début du XXe siècle et l’abandon des terres peut se retrouver pratiquement partout, le pin d’Alep étant, notamment, une espèce pionnière au développement rapide.
+Le maquis (est une forêt où les grands arbres sont absents) est la formation végétale atypique des climats méditerranéens, elle se forme sur les terrains siliceux.
+On y retrouve de nombreuses variétés de plantes, qui se sont notamment acclimatées à ce milieu et qui sont donc devenues endémiques à ce dernier.
+La strate arborée (ou arborescente) est relativement riche et correspond à de grands arbres à fort recouvrement, sa cime atteint en général les 15 mètres.
+Les principaux arbres qui composent cette strate sont: les chênes verts principalement, ils correspondent à la végétation climacique du biome, des chênes-lièges, les châtaigniers, on retrouve également d’autres types de chênes, des pins ainsi que des oliviers.
+La strate arbustive, relativement dense, atteint environ 4 mètres de haut et correspond au maquis proprement dit, elle est composée de nombreux buissons à feuilles épineuses ou persistantes, dont en majeure partie: des bruyères arborescentes, des arbousiers, des éricacées.
+Mais également de plus petits arbustes ou arbrisseaux tels: le romarin, le genévrier oxycèdre, la lavande, la clématite, l’alaterne, ainsi que différentes lianes dont la salsepareille.
+=== Dans les autres régions dites de climat méditerranéen, le maquis a son équivalent local: En Californie, on l’appelle le biome du chaparral, En Australie, il est nommé mallee, Au Chili, matorral, En Afrique du Sud, il a été baptisé fynbos.
+Généralement on peut y observer des plantes buissonneuses, épineuses, et odorantes qui se sont adaptées à la rigueur de ce climat, et l’on peut distinguer quelques exotismes localement: Au Chili, on a recensé près de à ce biome dont nombre de cactées.
+En Australie on y retrouve la flore xérique de la brousse ainsi que certaines variétés d’Eucalyptus.
+L"Origine du monde paléolithique est une gravure représentant une vulve humaine par laquelle s"écoulait de l"eau, située dans un abri sous roche du massif de Fontainebleau (Seine-et-Marne, région Île-de-France, France).
+Courbet peint en 1866, exposé au musée d"Orsay de Paris.
+On appelle parfois Origine du monde, mais plus souvent Création du monde, une peinture de Jérôme Bosch située à l"arrière du triptyque du Jardin des délices, peint en 1504 et exposé au musée du Prado, à Madrid.
+L"Origine du monde est un film français de Laurent Lafitte, sorti en 2020.
+L"Origine du monde (titre original: ) est une bande dessinée de Liv Strömquist, publiée en 2014.
+L"Origine du monde est une chanson de Françoiz Breut, créée en 2000.
+Álex de la Iglesia, né le à Bilbao, est un réalisateur, scénariste et producteur de cinéma espagnol.
+=== Diplômé d"une licence de philosophie de l"université de Deusto, il commence à dessiner de courtes histoires dans les fanzines No, el fanzine maldito et Metacrilato, ainsi que des revues comme Trokola, Burdinjaun et La Ría del Ocio.
+Il fait ses débuts au cinéma comme décorateur pour les courts-métrages Mama (1988), réalisé par Pablo Berger, et Todo por la pasta (1991), d"Enrique Urbizu.
+Tu novia está loca (1988).
+Il réalise son premier court-métrage en 1991, Mirindas asesina.
+Le film capte l"attention de Pedro Almodóvar.
+À travers sa société de production, El Deseo, ce dernier lui propose de financer son premier long-métrage, Action mutante (1993).
+Goya, dont celui de meilleur réalisateur.
+Cette comédie horrifique est devenue culte au point d"être inscrite au programme de l"agrégation d"espagnol, l"instance qui délivre les Prix Goya, équivalents des Césars français.
+En 2011, il quitte cette fonction de façon fracassante pour protester contre la récente loi Sinde, version atténuée de l"Hadopi française, et consacre son discours de clôture de la Cérémonie des Goya, le, à une défense d"Internet dans l"économie culturelle.
+En 2013, il sort Les Sorcières de Zugarramurdi un long-métrage tourné entre la France et l"Espagne avec Hugo Silva, Mario Casas et Macarena Gomez.
+En 2014, il produit Musarañas, un film noir sur l"agoraphobie avec Macarena Gomez et Nadia de Santiago En 2020, la société de production qu"il dirige aux côtés de Carolina Bang, Pokeepsie Films, s"associe avec Prime Video pour lancer The Fear Collection, une collection cinématographique de genre qui rassemblera plusieurs films d"horreur et fantastiques.
+Le premier d"entre eux, Veneciafrenia (2021), réalisé par Alex de la Iglesia, est suivi de Venus, réalisé par Jaume Balagueró et dont la sortie est annoncée pour 2022.
+El peor programa de la semana et Inocente Inocente.
+Il crée aussi la série Plutón BRB Nero (2008), avec Jorge Guerricaechevarría, Pepón Montero et Juan Maidagán, pour TVE.
+Sa série 30 Coins, écrite avec Jorge Guerricaechevarría, est diffusée sur HBO Espagne depuis le 20 novembre 2020.
+En 2022, il publie la campagne "La broma macabra" en espagnol pour le jeu de rôle L"appel de Cthulhu, traduit en français en 2023 sous le titre "Farce macabre", aux éditions Edge Studio.
+= Très porté sur l"humour noir, le fantastique ou la science-fiction décalée, Álex de la Iglesia se dit influencé par Alfred Hitchcock, "le Peter Jackson de la première époque", Jean-Pierre Jeunet et Marc Caro.
+Longs métrages ==== Álex de la Iglesia est scénariste de tous ses films.
+En 2020, il reçoit la Médaille d"or du mérite des beaux-arts, décernée par le Ministère de la Culture espagnol.
+La pêche sous-marine ou pêche en plongée, aussi appelée chasse sous-marine (CSM), est une forme de pêche, qui consiste, pour un humain en plongée, à capturer sous l"eau certains poissons et mollusques ainsi qu"à prélever des algues, oursins, crustacés, éponges et perles.
+La pratique fait l"objet, selon les pays, de réglementations plus ou moins strictes pouvant aller jusqu"à l"interdiction.
+Rarement autorisée en scaphandre, cette pêche est typiquement pratiquée en apnée (en retenant sa respiration), en bord de mer et jusqu"à des profondeurs de 30 mètres, avec une arbalète à élastique et un équipement de plongée (masque, tuba, palmes.).
+Sa pratique est donc soumise aux contraintes spécifiques à la plongée libre et met en œuvre différentes techniques propres à cette dernière.
+=== Techniques ancestrales de pêche en apnée === Depuis l"Antiquité jusqu"à notre époque, dans différentes régions du monde, des pêcheurs pratiquaient l"apnée pour récolter sous l"eau des crustacés, des éponges de mer, des coquillages ou du corail.
+Le prélèvement systématique de coquillages est attesté dans l"Ancien Empire égyptien (3000 ans avant notre ère) ou en Chine 2000 ans avant notre ère.
+ces techniques étaient encore pratiquées dans les années 1970 par les Ama (Japon) qui récoltaient ainsi des perles ou les Haenyo (Corée) qui récoltaient des ormeaux et conques.
+La pratique est néanmoins très dangereuse et les plongeurs souffrent de traumatismes et maladies dues à la pression: notamment les problèmes d"oreille, déjà mentionnés par Aristote.
+Les techniques d"équilibrage des tympans ne seront pas utilisées par les plongeurs avant le XIXe siècle.
+Des pêcheurs utilisaient des flèches (arc), des foënes ou des harpons pour attraper du poisson depuis le bord de l"eau (pêche à pied) ou depuis des bateaux.
+les pionniers ont peut-être été les Polynésiens qui développèrent quelques rares techniques en plongée.
+Durant tout le XIXe siècle, les inventions de la cloche de plongée puis du scaphandre à casque (1797) se perfectionnent et sont peu à peu utilisés par les militaires ou pour des travaux sous-marins (construction portuaire, récupération d"épave).
+Les français Benoît Rouquayrol et Auguste Denayrouze améliorent des scaphandres dès les années 1860.
+Ils inventent l"ancêtre du masque de plongée moderne, " un bonnet en caoutchouc garni de vitres " avant de préférer le casque lourd.
+Ils créent rapidement des sociétés d"exploitation sous-marine pour la récolte d"éponge de mer en Grèce, de corail rouge, d"huîtres.
+En 1869] Paul Bert annonce 30 morts sur les 300 plongeurs que compte l’archipel grec, soit 10 % de décès auquel il faut ajouter les très nombreuses paralysies et autres invalidités.
+La récolte en scaphandre à casque subsiste jusqu"aux années 1950 (par exemple en Grèce), avant la généralisation du scaphandre autonome moderne (1943).
+=== La pratique de la chasse sous-marine évolue beaucoup à partir du XXe siècle avec les progrès techniques de l"équipement du plongeur (masque, palme, combinaison, scaphandre autonome.) et des armes (pointes en métal, foëne et arbalète à sandow, fusil pneumatique.).
+Elle devient aussi une activité récréative, considérée comme un loisir ou un sport nautique et son succès est à l"origine des autres pratiques de plongée de loisir (plongée à bouteilles, snorkeling). Dans les années 1920, la chasse sous-marine pratiquée uniquement avec du matériel précaire de construction artisanale devient populaire sur la côte méditerranéenne française et italienne, en Californie et en Floride.
+Ils plongent sans masque et utilisent comme arme de simples pointes (par exemple, une aiguille à tricoter).
+Cela a conduit au développement du masque de plongée (1937-1938), des palmes (1914-1933), du tuba (1938), de la combinaison de plongée (1951), du propulseur (utilisé par des chasseurs). Durant ces années 1930 apparaissent les premiers clubs de " chasse-plongée " aux États-Unis (1933) et en France (1935).
+Les premiers modèles d"arbalète destinés à la chasse sous-marine apparaissent en France dans ces années 1930: une arbalète à ressort du niçois Kramarenko (1937), une autre à ressort de Maxime Forjot (1938), une flèche à élastique du marseillais Georges Beuchat (vers 1935) puis son arbalète à sandows.
+En 1942, Jacques-Yves Cousteau (lui-même chasseur) réalise son premier film documentaire sous-marin: Par dix-huit mètres de fond, montrant des parties de chasse sous-marine en Méditerranée et révélant peut-être pour la première fois le spectacle vivant sous-marin. Après la Seconde guerre mondiale, vers 1945, il y a vraisemblablement un millier de pratiquants loisir de chasse à travers le monde.
+Le matériel moderne est inventé, produit en masse et dorénavant distribué par des circuits commerciaux (boutiques de sport, de pêche.).
+=== À partir des années 1960 et 1970, le loisir de la plongée en scaphandre autonome se distingue progressivement de celui de la plongée libre (apnée) et du loisir de pêche sous-marine: les plongeurs en scaphandre deviennent nombreux et majoritaires, des clubs de plongée en scaphandre sont créés, la pratique en scaphandre s"institutionnalise (moniteurs, diplômes), l"encadrement se professionnalise et la plongée scaphandre devient l"enjeu d"un nouveau type de tourisme. À cette époque émerge également une prise de conscience morale et politique de l"écologie, et notamment le souci de protection du milieu marin contre les activités humaines (pêche industrielle, pollution marine).
+Des critiques très fortes se développent ainsi contre les compétitions de chasse sous-marine.
+Peu à peu, ces critiques portent sur toute la pratique de loisir dans les années 1980, accusée de dépeupler les fonds marins ou de concurrencer trop fortement la pêche professionnelle.
+La chasse de loisir est également de moins en moins médiatisée dans la presse spécialisée.
+La première compétition internationale est organisée par la Confédération internationale de pêche sportive (CIPS) en 1954.
+Un championnat concurrent est organisé par l’Union internationale des activités sous-marines (UIASM) à partir de 1956.
+En 1958, le championnat de chasse sous-marine prend son autonomie par rapport aux autres disciplines de pêche sportive du CIPS (pêche au coup, au lancer, en mer): en raison du décalage avec les autres pratiques de pêche sportive ou bien en raison d"une identification préférée avec toutes les autres pratiques de plongée.
+La Confédération mondiale des activités subaquatiques (CMAS) est ainsi créé en 1959.
+ont pris en charge le recensement des records de prise par espèces en suivant des règles. À partir des années 1990, les études scientifiques ont permis d"évaluer les risques et l"impact environnemental de la pêche sous-marine professionnelle, puis à partir des années 2000 de la pratique de loisir.
+La pratique en apnée est considérée globalement comme une technique ayant de faibles répercussions sur l"écosystème marin, à l"identique d"autres techniques de pêche sportive (pêche à la ligne), mais sa pratique nécessite un suivi de la biodiversité, un encadrement et une règlementation adéquats.
+Depuis plusieurs décennies, ce loisir est très peu pratiqué en comparaison d"autres formes de plongée ou pêche, ou en comparaison d"autres activités sportives de loisir.
+La pratique de loisir n"est pas institutionnalisée (ni formation, ni diplômes reconnus, peu d"interlocuteurs…).
+de plus elle est (dans de nombreux pays) peu médiatisée et mal connue du grand public qui s"en fait souvent une mauvaise image.
+Un autre type d"arme est le fusil pneumatique, qui propulse la flèche avec la force de l"air comprimée par le chasseur (ou une cartouche).
+L"arbalète dite " hawaïenne ", parfois utilisée en Amérique du Nord, est un simple tube muni d"un élastique (parfois d"une crosse) dans lequel glisse la flèche.
+elle est notamment utilisée dans certains pays interdisant les arbalètes (Bahamas).
+Le projectile (flèche) est un long tube ou fût muni d"une pointe métallique à son extrémité.
+" hawaïenne " ou " tahitienne ", généralement en inox ou galvanisé avec un diamètre de 6 à 7 mm, est munie d"un ardillon mobile qui se relève pour empêcher le poisson de se détacher.
+La pointe multiple (peigne) est une fourche avec trois (trident) à cinq dents, utilisée par exemple pour les poissons aux chairs fragiles ou pour éviter d"enrager la flèche (la coincer entre des roches).
+Pour les gros poissons, la flèche peut être reliée au fil d"un moulinet (fixé à l"arbalète ou à la ceinture), permettant de donner du mou (pour éviter la casse du fil) et de ramener le poisson depuis la surface. Pour la chasse de très gros poissons (thon, thon à dents de chien, marlin.), la pointe peut être détachable.
+code ISO 4217: AOA) est la monnaie officielle et l"unité de compte de l"Angola depuis l"indépendance en 1977, en remplacement de l"escudo angolais.
+Cette monnaie a connu au cours de ces dernières décennies de grandes turbulences.
+Jusqu"en 1990, le kwanza a pour code ISO AOK.
+Il est alors remplacé par le nouveau kwanza, code AON.
+Entre 1995 et 1999, le kwanza réajusté (kwanza ajustado), code AOR, est utilisé de façon transitoire parallèlement au nouveau kwanza précédemment cité.
+Depuis décembre 1999, le kwanza, code AOA, remplace le kwanza réajusté à un taux de 1 pour 1000.
+462, 13 kwanzas.
+Cette monnaie, qui tire son nom du principal fleuve du pays, le Kwanza, n"est pas échangeable sur le marché international.
+Modesto est une ville de l’État de Californie, siège du comté de Stanislaus, aux États-Unis.
+La ville comptait en 2010.
+Sa situation géographique, à une distance médiane entre la Baie de San Francisco et Sacramento, a fait changer sa zone, autrefois basée sur l"agriculture, en une ville-dortoir.
+À peu près 20 % de la main-d"œuvre a son lieu de travail en dehors de la ville et de son comté.
+Sacramento à Los Angeles, Modesto fut fondée en 1870 et devait être nommé en l"honneur de William Chapman Ralston, son fondateur et le financier de nombreux projets de la Californie de l"époque.
+Cependant celui-ci déclina la suggestion.
+Muy Modesto ", très modeste.
+C"est là l"origine du nom de la ville, Modesto.
+au départ de San Francisco, elle se trouve sur la route vers le parc national de Yosemite (Yosemite Park) et Sequoia Park, dans les contreforts de la Sierra Nevada.
+La Tuolumne River, un affluent du San Joaquin y passe.
+Une arche de de haut (25 pieds) surplombe la et la.
+Eau, Prospérité, Contentement, Santé ").
+Une statue de bronze situé dans le quartier dit " des cinq points ", au point de convergence de Downey, de la, de McHenry Avenue, J. Street et Needham Avenue.
+La statue représente un couple d"adolescents des années 1960, une fille assise sur le capot d"une chevrolet de 1957 et un garçon appuyé dessus.
+La scène rend hommage à la culture de la " drague automobile " chère aux adolescents de l"époque et retranscrite dans American Graffiti, second film de George Lucas.
+Ying Huhai (嬴胡亥), né en 229 av. J.-C. et mort en octobre 207 av. J.-C., est un empereur de la dynastie Qin en Chine de 210 av. J.-C. à octobre 207 av. J.-C. Son nom signifie littéralement Second Empereur de la Dynastie Qin.
+Huhai était le fils cadet de Qin Shi Huang, mais il n"en était pas le prince héritier.
+En -210, alors qu"il accompagnait son père lors d"une de ses tournées en Chine de l"Est, celui-ci mourut soudain le 10 septembre au palais de la préfecture de Shaqiu, à environ deux mois de route de la capitale Xianyang.
+L’empereur Qin Shi Huang désigna son fils aîné Fusu comme son successeur.
+ils rédigent en même temps une fausse lettre au nom de son père ordonnant à l"héritier Fusu de se suicider.
+Et ils mettent sur le trône Huhai, qui prend le nom de Qin Er Shi.
+Huhai fut le deuxième empereur de Qin à l"âge de 21 ans.
+Incompétent et docile, l"essentiel du pouvoir est concentré entre les mains de Li Si et Zhao Gao.
+Il exécute plusieurs ministres et princes impériaux, poursuit des projets massifs de constructions (un des plus extravagants projets est le laquage des murs de la ville), agrandit son armée, augmente les impôts et emprisonne les messagers qui lui apportent de mauvaises nouvelles.
+De ce fait, des hommes de toute la Chine se révoltent, attaquent des fonctionnaires, montent des armées et se déclarent rois des territoires saisis.
+Pendant ce temps, Li Si et Zhao Gao se déchirent: le premier est exécuté.
+Er Shi à se suicider à cause de son incompétence.
+Il fait rapidement tuer celui-ci et capitule devant les rebelles trois mois plus tard, marquant la fin de la dynastie Qin.
+comme Père de l"Église, il est commémoré le 10 janvier.
+Grégoire naît vers 335 dans une famille chrétienne d"avocats et de rhéteurs de neuf enfants, quatre garçons et cinq filles.
+Sa grand-mère, Macrine l"Ancienne, avait suivi l"enseignement de Grégoire le Thaumaturge, qu"elle transmit à ses enfants.
+Son père tenait une école de rhétorique à Néocésarée.
+Sa mère Emmélie, une fois veuve, et sa sœur, Macrine la Jeune, devinrent religieuses et la maison familiale fut transformée en monastère.
+Deux des frères de Grégoire, Basile de Césarée, son aîné de cinq ans.
+On n"a aucune indication sur ses professeurs, mais il est probable que son frère Basile fut l"un d"eux.
+Grégoire se destina à la vie religieuse, et fut ordonné lecteur, mais il ne se jugea pas pour autant lié au service de l"Église.
+Après le retrait de la loi scolaire de l"empereur Julien en 365, il devint maître de rhétorique.
+La question de savoir si Grégoire s"est marié a longtemps divisé auteurs religieux et chercheurs.
+Théosébia régulièrement évoquée à la suite de sa mention dans une lettre de consolation de Grégoire de Nazianze, rédigée à l"occasion du décès de cette dernière, Grégoire de Nazianze lui demande d"avoir une vie plus fervente.
+Grégoire de Nysse va vivre avec les moines, faisant de longs séjours au monastère de l"Iris de Basile.
+En 371, Grégoire est nommé évêque de Nysse.
+Quelques années après sa nomination, en 376, un synode d"évêques ariens, opposés à la doctrine de Nicée défendue par Grégoire et Basile de Césarée, le dépose.
+Il écrit un dialogue développant, en s"inspirant du Phédon de Platon, ses conceptions de la vie après la mort et de l"âme.
+Cet homme était la merveille de l’univers entier.
+Il était le modèle accompli de la culture (.
+En entreprenant de devenir son héritier et de continuer son œuvre, Grégoire entre véritablement dans la vie de l’Église.
+Il prononce dans le martyrium de Césarée le sermon Sur les quarante martyrs.
+La même année, en septembre ou octobre, il participe au Concile d"Antioche, afin de mettre fin au schisme qui divisait la région d"Antioche.
+Il est alors chargé par des évêques du synode d"une mission en Arabie.
+== Doctrine et méthode == La doctrine philosophique et théologique de saint Grégoire de Nysse, au confluent de multiples mouvements de pensée, s’inspire de Platon, Aristote, Origène et des stoïciens, le lien entre tous ces apports étant assuré par la pensée chrétienne de ses devanciers et en particulier de son frère Basile de Césarée.
+Les écrits de Grégoire de Nysse en grec ancien, sont nombreux et variés.
+Sa pensée est plus spéculative que celle de Basile de Césarée et de Grégoire de Nazianze.
+Même s’il dépend, dans l’ensemble, de l’enseignement de Basile, il cherche à lui donner une forme systématique et logique.
+Ceci est marqué le plus souvent dans ses écrits par les mots /, " enchaînement, lien logique ", mais aussi, " conséquent ", ou encore, " en bonne logique ",, " ordre méthodique ", expressions qui reviennent comme un leit-motiv de sa pensée.
+Il s’agit toujours de souligner la liaison logique et nécessaire entre les idées ou les faits, entre les causes et leurs conséquences.
+Dans la controverse, Grégoire emploie fréquemment la réfutation par l’absurde, et écartant les discussions dialectiques dont abusaient les ariens, il a le souci de conduire méthodiquement une recherche en partant de considérations générales pour éclairer progressivement une question replacée dans son contexte.
+Cette méthode qui procède par la réduction aux premiers principes apparaît donc comme vraiment scientifique, reconnaît le cardinal Daniélou.
+De interpretatione.
+Ce développement de la logique aristotélicienne évoque aussi Plotin que saint Grégoire a beaucoup lu.
+Enfin, cette méthode scientifique de recherche des liaisons nécessaires des phénomènes est aussi nommée akolouthia chez le médecin Galien dont nous savons que Grégoire l’a lu.
+il exprime un des points essentiels de sa théologie, à savoir la finalité progressive de toutes choses dans l’univers.
+Grégoire subit ici l’influence du stoïcisme à travers Zénon et Posidonios, chez qui la chaîne causale des événements dans la nature était désignée du nom du destin, /.
+Mais pour Grégoire, ce déploiement ordonné des phénomènes vers une finalité, à la différence des stoïciens, est l’œuvre d’une sagesse transcendante.
+Cette marche de la condition humaine vers une fin, c’est l’assimilation à Dieu: L’akolouthia est ici un processus de divinisation, écrit Jean Daniélou, puisque la création n’est pas l’effet du hasard mais répond à un plan divin.
+Toujours liée à la réalité du temps doté d’une valeur positive comme lieu d’un dessein divin, cette progression est la condition de toute créature.
+Rien ne peut échapper à cette condition d’être déployé dans une succession temporelle, hormis celui par qui tout a été fait.
+La totalité du temps a un commencement et une fin, la création poursuit son cours à partir d’un principe parfaitement reconnu vers sa propre fin à travers les espaces temporels, écrit saint Grégoire.
+Même dans l’ordre du surnaturel et dans l’histoire du salut se manifeste cette loi de succession: à la propagation du péché à travers l’humanité à partir du péché d’Adam, Grégoire, comme saint Paul, oppose celle de la grâce à partir du Christ.
+que Grégoire découvre la loi de succession non des faits mais des textes eux-mêmes: dans ses Traités sur les Psaumes, il dégage, sous l’apparent désordre chronologique des Psaumes, la route qui conduit à la béatitude L’akolouthia exprime ici l’idée centrale de la spiritualité de Grégoire, la progression de l’âme toujours plus haut, jusqu’à ce qu’elle parvienne au sommet des biens.
+autant que de la Genèse.
+dans lequel Grégoire complète l’Hexameron de Basile: " Que la gloire qui vient des disciples ne fasse pas défaut au maître ", y dit Grégoire.
+Aux chapitres VIII et X, il développe des arguments sur l’importance des mains qui ont libéré la bouche en vue de la parole chez l’homme, et sur la forme du pied humain où le pouce est plantigrade et non pas opposable, ce qui constitue la condition vraiment fondamentale et supérieure de l’homme sur l’animal: il y a là des intuitions étonnantes qui présagent les vues modernes sur la corrélation des organes et l’avènement de l’intelligence dans l’espèce humaine.
+Le paléontologue André Leroi-Gourhan a confirmé que ces vues de saint Grégoire de Nysse sont très proches de ce qu’il a dit lui-même.
+dans le plan de Dieu, cette création a atteint sa perfection.
+À cette création première de l’homme universel succède la seconde création: Dieu les fit mâle et femelle, division étrangère aux attributs divins, écrit Grégoire.
+Cette seconde création, c’est celle d’Adam, marquée par l’instinct sexuel, la maladie, la mort et les passions.
+L’ensemble de cette condition biologique animale a été surajoutée à l’homme par suite du péché, pour assurer sa conservation et son salut.
+Rejetant la théorie de la pluralité des âmes et de leur préexistence, rejetant aussi la métempsychose développée par Origène, autant que celle de Méthode d"Olympe sur le second rang de l’âme après le corps, Grégoire affirme que l’âme et le corps ont une seule et même origine, surgissent en même temps et connaissent une croissance concomitante.
+Cette âme unique existe dès le début de la vie embryonnaire.
+de la même façon, la semence humaine doit être conçue comme possédant dès les origines du composé humain la puissance naturelle qui est disséminée en elle.
+Cette thèse anthropologique est développée dans le petit traité Sur les enfants mort-nés.
+Ainsi, la nature de l’homme, réalité une, peut-elle être considérée sous un double aspect, car la constitution de l’homme est double, faite d’un mélange d’intelligible et de sensible, sans pour autant que la nature humaine soit dualiste.
+Line est une compagnie de croisière, filiale de la Walt Disney Company, née en 1995 quand la Walt Disney Company décida d"arrêter le contrat qu"elle avait avec Premier Cruises pour le segment maritime de ses offres de vacances.
+Elle fit construire deux bateaux par Fincantieri, constructeur naval en Italie: le Disney Magic et le Disney Wonder et acquit Castaway Cay, une île privée dans les Bahamas, désignée comme un port-étape exclusif pour ces navires.
+Ces deux bateaux sont les premiers conçus et construits de la poupe à la proue comme un paquebot de croisière familiale, avec le but précis de réconcilier les parents et les enfants.
+Ils sont de style transatlantique à l"image du Queen Elizabeth 2 ou du France.
+Depuis la flotte a été élargie à quatre navires avec deux nouvelles mises en circulation en 2011 puis 2012.
+En 2016, Disney annonce la construction de deux navires supplémentaires pour les années 2021 et 2023, et un troisième en 2022 lors de la D23 2017 à Anaheim en Californie pour un total de 7 navires.
+Disney est prévue sur l"atoll d"Eleuthera.
+Red Boat I, II et III de la flotte.
+Le, la Walt Disney Company achète la Wrather Company, après plusieurs années de négociations avec les ayants droit du défunt Jack Wrather (mort en 1984).
+Cette société possède entre autres le Disneyland Hotel à côté du parc Disneyland en Californie et le Queen Mary à Long Beach.
+DisneySea couplé avec un port de croisière et un port privé, baptisé World Port pour desservir les îles et ports avoisinants (Île Santa Catalina, Newport Harbor et la Marina del Rey).
+Le projet est stoppé pour des raisons budgétaires liées à la construction d"un polder.
+Le, Disney revend les propriétés de Long Beach de l"ex-Wrather Company à la municipalité de Long Beach.
+En 1993, Premier Cruise annonce qu"il va aussi proposer des croisières avec les personnages de Warner Bros.
+et d"autres couplées avec Universal Studios Florida.
+Le journal précise que le contrat avec Premier Cruises s"achève le 31 mars 1994 et qu"aucun des autres croisiéristes comme Carnival et Royal Caribbean n"a signé de contrat en raison du prix trop élevé demandé par Disney.
+En mai 1996, Disney rachète l"île de Corda Cay et la rebaptise Castaway Cay, les travaux sont lancés pour y accueillir les navires.
+Le, le premier des deux navires le Disney Magic est lancé.
+Il est mis en service le.
+Le, le second navire le Disney Wonder est lancé et est mis en service le.
+Il aura toutefois fait escale à Castaway Cay, quelques jours avant, le 2 août accompagné par le Disney Magic.
+En 2004, Disney annonce que le Disney Magic proposera en 2005 des croisières dans le Pacifique le long des côtes mexicaines.
+Une croisière à l"aller et une pour le retour par le Canal de Panama furent aussi proposées.
+La construction de nouveaux bateaux fut longtemps retardée en raison d"un mauvais rapport euro/dollar.
+mais qu"aucune date n"avait été définie tant que le cours de l"euro serait si haut par rapport au dollar.
+Le rapport annuel 2006 de la Walt Disney Company annonce ce troisième navire pour 2008.
+Ce dernier sera armé spécialement pour les croisières dans le Pacifique et pourra proposer des croisières vers Alaska comme les côtes mexicaines.
+Fin février 2007, Disney prévoit non plus un mais deux navires pour l"horizon 2011-2012.
+Ces deux nouveaux navires seront plus lourds et plus grands mais surtout plus solides pour pouvoir proposer des croisières en Alaska en plus des côtes mexicaines.
+Les deux premiers navires seront donc assignés aux Caraïbes et les deux nouveaux au Pacifique.
+Le, Disney annonce que le Disney Magic proposera en 2007 des croisières en Méditerranée.
+Le, une réplique grandeur nature du Hollandais volant, issu de la saga Pirates des Caraïbes a été installée dans le lagon de Castaway Cay.
+Le, Disney a annoncé officiellement la signature d"une lettre d"intention pour la construction de deux navires supplémentaires.
+Disney Dreams et Disney Celebrations.
+Aucune source officielle ne corrobore ces informations.
+Line annonce un itinéraire de croisière en Mer du Nord et Mer Baltique en 2010.
+Line annonce la transformation des salles de cinéma de ses deux navires pour être compatible avec le Disney Digital 3-D et diffuse Volt, star malgré lui (2008) en 3D le jour même.
+Line entame un projet de 4, 7 millions de $ pour réaménager son terminal de Port Canaveral.
+Le, la construction du premier des deux nouveaux bateaux a été annoncée à Papenbourg dans les chantiers de Meyer Werft.
+Chacun des deux navires devrait avoir les caractéristiques suivantes.
+Line, a débuté à Papenbourg avec une cérémonie de pose de la quille.
+-Q Too et 20 cabanons privés seront ajoutés, ainsi que Pelican Plunge, un ensemble de toboggans flottants.
+Le, lors du premier D23, Disney annonce que le Disney Wonder effectuera en 2011 des croisières depuis Vancouver jusqu"en Alaska.
+Le, le Disney Dream a été effectué sa mise à l"eau dans le dock des chantiers de Meyer Werft à Papenburg.
+002. jpg|Le Disney Dream en 2016 sortant de Port Canaveral.
+Disney Fantasy à Castaway Cay en 2015.
+Le, le Disney Dream rejoint son port d"attache à Port Canaveral tandis que le Disney Wonder part pour la côte ouest des États-Unis avec une escale en Colombie.
+Le, après avoir effectuée sa première escale à Mazatlán, Disney Cruise Line, à l"instar d"autres compagnies de croisière, annonce suspendre les escales du Disney Wonder dans cette ville pour des raisons de sécurité, à la suite de plusieurs vols commis en l"espace de quelques semaines à l"encontre de vacanciers en escale.
+Le, Disney annule les escales du Disney Magic prévues pour l"été 2011 en Tunisie et les remplace par Palerme à la suite des événements politiques.
+Le, avec l"arrivée d"un quatrième navire prévu en 2012, Disney annonce de nouveaux itinéraires pour le Disney Wonder et le Disney Magic, le premier reprend des itinéraires pour l"Alaska au départ de Seattle tandis que le Disney Magic alternera des itinéraires depuis New York vers la Nouvelle-Angleterre avec d"autres sur la côte du Mexique depuis Galveston au Texas.
+Le, Disney annonce un itinéraire supplémentaire pour 2012 à Hawaï.
+Line annonce que pour répondre à la demande elle prévoit deux de croisières pour Hawaï en 2012 au lieu d"une.
+Le, le Disney Fantasy est baptisé à New York avec Mariah Carey pour marraine.
+Le, le Disney Magic accoste pour la première fois dans le port de New York pour une série de 20 croisières à partir de la ville dont 9 vers la Nouvelle-Angleterre et desservant Halifax et Saint-Jean au Nouveau-Brunswick, le reste à destination des Bahamas.
+Line annonce que pour le premier semestre 2014, l"ensemble des 4 navires naviguera depuis la Floride.
+Le, Disney annonce ses itinéraires pour 2015, tous partant depuis Port Canaveral et à destination des Caraïbes et des Bahamas à l"exception du Disney Wonder partant de Miami.
+annoncent des itinéraires en Norvège pour 2015.
+Line annonce de nouveaux itinéraires vers Hawaï pour 2015 après ceux effectués en 2012.
+Le, Disney annonce ses itinéraires pour 2016 avec pour la première fois un circuit en Irlande, en Écosse et au Pays de Galles.
+Le, Disney annonce un contrat entre sa filiale Adventures by Disney et le croisiériste américain AmaWaterways pour des croisières fluviales en Europe, principalement sur le Danube sur deux nouveaux navires construits spécialement.
+Line baisse la commission des agences de voyages qui replanifient les voyages à bord des navires.
+Meyer Werft de 1250 cabines et une jauge de 135000 tonneaux pour 2021 et 2023.
+Le, Disney annonce la nomination de Catherine Powell à sa présidence d"Euro Disney à partir du 11 juillet 2016 et le retour de Tom Wolber à un poste de vice-président de Disney Cruise Line.
+Le, Disney annonce ses itinéraires pour l"automne 2017 comprenant des étapes à San Diego, New York et Galveston.
+Le, le Miami Herald se fait l"écho d"une pétition contre un projet de Disney de développer une île inhabitée de du district de Spanish Wells des Bahamas nommée Egg Island.
+Le speed dating, ou la " rencontre minute ", est une méthode de recherche d"un partenaire en vue d"une liaison sentimentale ou matrimoniale qui consiste en une série d"entretiens courts avec différents partenaires potentiels.
+La méthode a été créée par le rabbin Yaacov Deyo de Aish HaTorah aux États-Unis à la fin des années 1990.
+Deyo avait pour objectif de préserver la culture juive en poussant aux mariages intracommunautaires.
+La méthode s"est depuis propagée aux autres communautés, puis à d"autres pays.
+par effectuer un premier tri parmi les candidats qui se sont inscrits à ce type de soirée.
+Seuls les candidats retenus seront avertis du lieu et de l"heure précise de l"évènement.
+Sur place, un grand nombre de célibataires de caractéristiques proches (âges, catégories socioprofessionnelles, revenus, etc.) sont mis en rapport par deux, autour d"une table et éventuellement devant un verre selon une durée prédéterminée (typiquement sept rendez-vous de sept minutes chacun).
+en faisant sonner une cloche, ou tinter un verre.
+La conversation peut porter sur n"importe quel sujet en respectant deux règles: aucune coordonnée personnelle ne doit être échangée, et aucun participant ne doit dire à l"autre s"il souhaite le revoir.
+À l"issue de chaque rendez-vous, les célibataires sont invités, chacun de leur côté, à émettre une appréciation confidentielle sur la personne qu"ils viennent de rencontrer, et à dire s"ils souhaitent la revoir (avec, éventuellement, un classement par ordre de préférence). À l"issue de la soirée, les organisateurs mettent en rapport ceux qui souhaitent se revoir mutuellement.
+Une manière plus simple de faire fonctionner le jeu est d"asseoir tous les participants à des tables, deux par deux.
+Au bout d"un certain nombre de minutes, les hommes (par exemple) changent de place et vont à la table suivante.
+La rencontre fonctionne par un changement rapide des participants.
+Les promoteurs de cette méthode considèrent qu"elle est adaptée au mode de vie urbain contemporain: anonymat et vitesse.
+La méthode est considérée comme basée sur la première impression et mue par un souci de rapidité et d"efficacité maximales.
+=== Speed dating en ligne === Dérivé du tchat, agissant d"une manière similaire au speed dating traditionnel, les rencontres expresses en ligne sont adaptées au monde virtuel en passant par un ordinateur et en règle générale une webcam, un micro et un temps défini pour la discussion.
+Le speed dating ne se limite plus au seul monde de la rencontre amoureuse.
+Ses caractéristiques (rencontres rapides pour ne pas perdre de temps, rencontres non-engageantes mais pouvant le devenir, rencontres avec des inconnus, rencontre avec des personnes différentes.) ont conduit à des utilisations telles que se trouver des affinités politiques, professionnelles, d"affaires, etc.
+Le speed dating est par exemple devenu un outil privilégié par les organismes développant les partenariats entre entreprises et associations.
+On va également pratiquer cette méthode dans certaines réunions pour permettre à tous les participants d"intervenir.
+La méthode est également utilisée dans des agences de recherche d"emploi.
+Dans le monde des affaires, le speed dating est notamment utilisé lors de conventions d"affaires pour faciliter les échanges.
+en berbère: ), est une subdivision administrative algérienne se trouvant dans la partie nord du Sahara algérien et qui englobe la vallée du Mzab qui fait partie du patrimoine mondial de l"UNESCO.
+Elle a été formée en 1984.
+à l’ouest par la wilaya d"El Bayadh.
+la vallée du Mzab, c’est dans le creux de l’oued M’zab, que sont construites les cinq cités du Mzab.
+il se caractérise par un été torride, long et un hiver doux, court aux journées chaudes et aux nuits froides.
+La pluie est rarissime et tombe généralement en automne et en hiver.
+== Des vestiges datant de la Préhistoire ont été découverts dans la région, notamment des gravures rupestres et vestiges funéraires symboliques.
+Entre le VIIIe siècle et le Xe siècle, la vallée du Mzab avait connu la fondation des premiers ksours berbères, notamment par la tribu nomade des Béni M’Zab, dont on trouve les ruines à Talazdit et à Aoulaouel, près d"El Atteuf.
+À partir du Xe siècle, après la chute du royaume rostémide par les Fatimides, les réfugiés de Tahert s"établissent à Sedrata près d"Ouargla.
+Puis, ils atteignent la région inhospitalière de la Chebka du Mzab (" filet ").
+Deux autres villes plus récentes ont été fondées: El Guerrara en 1631 et Berriane en 1690 (ikurayan) aurait été importée par la traite orientale.
+Au XVIIe siècle, des factions dissidentes de Ghardaïa fondent au nord de la vallée deux cités, Guerrara et Berriane.
+D"autres dissidents des cités de la pentapole se sont installés dans ces villes coupées du gros de la communauté ibadite.
+Lors de la conquête coloniale française, le Mzab, qui avait en 1853 bénéficié d"une convention d"autonomie, est annexé en 1882.
+Toutefois, les particularités de gestion interne des cités mozabites sont respectées.
+En 1902, lors de la création des Territoires du Sud, Ghardaïa est incorporée au Territoire de Ghardaïa qui avait comme chef-lieu Laghouat.
+Après la départementalisation du Sahara algérien en 1957, elle est intégrée à l"arrondissement de Laghouat dans le département des Oasis.
+En 1962, le département gagne son indépendance en même temps que le reste de l"Algérie et prend le nom de wilaya des Oasis.
+Un premier découpage a lieu en 1974, l"actuelle wilaya de Ghardaïa fait alors partie de la wilaya de Laghouat.
+La wilaya de Ghardaïa nait du deuxième découpage qui a lieu en 1984, Ghardaïa est érigée en chef-lieu de wilaya.
+Un dernier découpage a lieu en 2019 et divise la wilaya en l"actuelle wilaya de Ghardaïa et la nouvelle wilaya d"El Meniaa.
+Ainsi l"actuelle wilaya de Ghardaïa comporte la vallée du Mzab et une partie des Pays Châamba au sud, tandis que la wilaya d"El Meniaa consiste en une grande partie des Pays Châamba.
+Le poste de wali de la wilaya de Ghardaïa a été occupé par plusieurs personnalités politiques nationales depuis sa création le par la loi n 84-09 qui réorganise le territoire algérien en portant le nombre de wilayas de trente et une à quarante-huit.
+La wilaya de Ghardaïa compte 8 daïras.
+La population de la wilaya est concentrée dans les grandes agglomérations, chefs lieux des communes.
+La vallée du Mzab regroupe plus de la moitié de la population.
+En 2008, la population de la wilaya de Ghardaïa était de contre 215955 en 1987.
+La ville se situe dans la plaine du Chelif appartenant au Tell occidental algérien et correspond à une vaste cuvette intra-montagneuse, ce bassin se caractérise par trois sillons séparés par des chaines montagneuses: les reliefs de Medjadja et la chaîne du Dahra au nord et les monts de l"Ouarsenis au sud.
+Implantée dans une vallée alluvionnaire augmentant ainsi le risque sismique, la ville de Chlef a été frappée à deux reprises par des séismes dévastateurs en 1954 et en 1980.
+Au sein de la ville de Chlef coulent plusieurs cours d"eau, le Chelif est le plus important d"entre eux et le plus important en Algérie avec ses 700 km de long.
+Il prend sa source près de Djebel Amour et se jette dans la mer Méditerranée à quelques kilomètres de Mostaganem.
+Autrefois la navigation était possible dans ce fleuve, un navire à vapeur y a même coulé en 1885. À Chlef, se trouve le siège de l"agence du bassin hydrographique Cheliff-Zahrez, qui a pour mission de réaliser toutes actions visant à assurer une gestion intégrée et concertée des ressources en eau à l"échelle de l"unité hydrographique naturelle qui englobe les wilayas de Wilaya de Chlef, Relizane, Aïn Defla, Tissemsilt et Djelfa.
+Le climat à Chlef est un climat tempéré chaud d"une variabilité annuelle et interannuelle on parle généralement de climat semi-aride, se caractérise par un été très chaud et d"un hiver pluvieux et froid.
+La température moyenne à Chlef est de et la Précipitation totale annuelle se mesure à 394 mm.
+sont donc enregistrées en décembre, janvier et février, avec des températures qui ne dépassent pas les.
+En revanche l"été, le mercure enregistre des températures élevées pouvant atteindre les durant les mois de juillet et d"août.
+La région a connu durant la dernière décennie des cycles de sécheresse, la plus marquée est celle qui s"étale de 1988 à 1994, où les précipitations moyennes annuelles en pluviométrie sont restées inférieures à 260 mm.
+Généralement, la pluie tombe sous forme d"averses de courte durée donc de forte intensité causant ainsi des inondations en quelques endroits de la plaine.
+Le mois de janvier est le mois le plus pluvieux et le mois d’août est le plus faible.
+La vitesse du vent jouant un rôle sur la dégradation mécanique du sol et sur l"amplitude de la température, les variations sont considérables dans la zone ou le couvert végétal est absent.
+On peut conclure que Chlef est une région à l"atmosphère peu agitée, tout au moins pas plus agitée que celle du reste de l"Algérie.
+Il existe évidemment des jours de vent assez violent, au printemps surtout, mais ils restent exceptionnels.
+Il constitue ainsi un agent d"érosion efficace dans les régions à couverture végétale faible nulle, surtout durant la période sèche où beaucoup de sols acquièrent une structure micro-polyédrique (pseudo sables) à la surface voire poudreuse dans d’autres cas.
+L’humidité relative de l’air est généralement plus élevée le matin pour tous les mois, elle est de l’ordre de 65 à 75 % en hiver et près de 35 % en été.
+Elle peut compenser en un certain degré l’absence ou la rareté des précipitations en favorisant le développement des plantes.
+Le mois le plus humide est le mois de décembre, par contre, le mois le plus sec est le mois de juillet.
+== Urbanisme == Le tissu urbain de la ville de Chlef qui est formé d"une juxtaposition d"unités distinctes, composés initialement par des anciens quartiers coloniaux, ensuite des sites préfabriqués très éclatés ont été réalisés pour le relogement des sinistrés du tremblement de terre de 1980.
+Oum Drou et d’Oued Sly.
+On compte en 2017 plus de à Chlef.
+Il existe trois types de constructions.
+Ce bâti ancien est ce bâti rescapé des secousses successives qui ont touché la région.
+Il est très réduit et le plus souvent ce sont des constructions en maçonnerie à un seul niveau.
+Le même type de construction se rencontre parfois au centre des agglomérations avec un et deux niveaux à la suite des travaux de consolidations des constructions de l"après séisme de 1954.
+L"important programme d"urgence de relogement en préfabriqué dans la zone sinistrée constitue plus de vingt ans après le plus grand parc immobilier ( uniquement pour la ville d’El-Asnam, désormais Chlef).
+=== On désigne sous ce terme les constructions édifiées après le et celles ayant fait l"objet de réparation à la suite des dommages du.
+Ce nouveau bâti obéit à une réglementation antisismique très sévère sur la base des enseignements du séisme de 1980. == Toponymie == Le nom de la ville provient du nom de Chelif, connu dans l"Antiquité sous le nom Chinalaph, et dérivant probablement du berbère asif ou acif, signifiant " oued ", " rivière " ou " fleuve ".
+Chinalaph ", qui signifie en phénicien, le déversement des torrents en grandes quantités à partir des cascades et des pentes abruptes, creusées dans les monts d’Amor.
+que la déformation du terme Chinalaph.
+On appelle la ville الشلف (Ech-lef) en arabe et Cclef ⵛⵍⴻⴼ en berbère (toutes deux prononcées [ʃləf]).
+La période romaine === Durant cette période les Romains eurent tendance à exercer leur autorité au niveau la région nord-africaine à travers des rois berbères élevés à Rome.
+L"Afrique du Nord fut divisée en deux territoires à partir de l"an 40, la Maurétanie césarienne qui réunissait les régions centrales et orientales de l"Afrique du Nord, et la Maurétanie tingitane d’où vient le nom romain de la ville de Chlef Castellum Tingitii qui s"étendait du Maroc à l"est jusqu"au sud des régions de Chlef.
+La ville est fondée au premier siècle de l"ère chrétienne, Castellum Tingitanum était un oppidum bénéficiant de défenses naturelles, constituant une forteresse construite sous forme d"un rectangle percé de portes, flanquée de tours.
+La région fut christianisée au temps de la décadence romaine.
+L"une des plus importantes Basiliques chrétiennes d"Afrique, la Basilique Saint Réparatus, édifiée à Castellum Tingitianum en 324.
+Puis vint l’invasion vandale et ensuite l’époque byzantine qui frappa la région au Ve siècle.
+Mouhajir Dinar à la tête d"une expédition des musulmans contre Byzance conquit la région du Maghreb centrale (Algérie) et vainquit les Cyziques, la région fut donc islamisée par les généraux musulmans et la première mosquée en Algérie fut érigée sur la basilique Saint-Optat de Milev (wilaya de Mila).
+Achir ou plus tard par les Abdalwadides de Tlemcen qui y traversaient.
+La ville de Chlef fut le théâtre d"une bataille dite bataille des nobles (Ghazwat El-Achraf) en 740.
+Cette tribu étant une des tribus Djouads (noblesse militaire).
+Certains historiens considèrent qu"elle appartient à la confédération des Suwayd Ibn Zoghba des beni Hillal et donc des cousins des méhals, autre noblesse militaire.
+Les Méhals ont établi, vers le XVe siècle un royaume qui s"étendait de Méiliana à l’Est jusqu"à Tlemcen à l"Ouest.
+Abd que Barberousse a chassé de Ténès, le siège de son royaume, à l"arrivée des janissaires.
+Il a été enterré à Mostaganem, au lieu-dit El Matmour.
+Le Tour de Catalogne 2005 a eu lieu du 16 au 22 mai.
+Il était inscrit au calendrier de l"UCI ProTour 2005 et s"est déroulé sur sept étapes, qui traversaient la Catalogne.
+La course est remportée par l"Ukrainien Yaroslav Popovych.
+= Cette étape s"est déroulée le 16 mai.
+=== === Cette étape s"est déroulée le 17 mai.
+=== === Cette étape s"est déroulée le 18 mai.
+=== === Cette étape s"est déroulée le 19 mai.
+=== === Cette étape s"est déroulée le 20 mai.
+=== === Cette étape s"est déroulée le 21 mai.
+=== === Cette étape s"est déroulée le 22 mai.
+Andrew Philip Mehrtens, né le à Durban (Afrique du Sud), est un joueur de rugby néo-zélandais évoluant au poste de demi d"ouverture.
+Avec les Crusaders, il remporte quatre Super 12 en 1998, 1999, 2000 et 2002.
+Il compte 70 sélections en équipe de Nouvelle-Zélande de 1995 à 2004 et gagne quatre Tri-nations en 1996, 1997, 1999, 2002.
+== Carrière == Issu d"une grande famille de joueurs de rugby (son grand-père est Équipe de Nouvelle-Zélande de rugby à XV| et son père joue avec les " juniors), il joue pour la première fois avec les " en 1995 (il devient le n° 944) et marque instantanément les esprits en inscrivant 28 points avant de signer pour le Rugby club toulonnais entraîné par Tana Umaga en 2007.
+Pour son dernier match avec les Harlequins, il inscrit un essai, cinq transformations, deux pénalités, un drop.
+Il remporte le Championnat de France Pro D2 en 2008 avec Toulon, puis rejoint le Racing Métro 92, où il gagne une nouvelle fois ce championnat.
+En quatre saisons, il gagne trois championnats de deuxième division et participe à la remontée au plus haut niveau de trois clubs différents.
+Pour la saison 2009-2010, il reste au Racing et joue en Top 14, puis signe un contrat de trois ans avec l"AS Béziers Hérault, club de Fédérale 1, lors la saison 2010-2011.
+Il devient rapidement une pièce maîtresse du club.
+Côte sud puis remporte le championnat face au Club athlétique Périgueux Dordogne (13-6).
+Pour la saison 2012-2013, il prend les rênes du club après les évictions successives de Philippe Benetton puis de Claude Saurel, qui l"avait remplacé.
+En février, il est démis de ses fonctions d"entraîneur et devient alors ambassadeur du club.
+Il retourne en Australie en pour prendre en charge l"entraînement du jeu aux pieds de la franchise des New South Wales Waratahs.
+=== De 1995 à 2004, Andrew Mehrtens compte 70 sélections avec les All-Blacks, inscrivant 967 points.
+Avec les Kiwis, il dispute deux Coupe du monde en 1995 et 1999.
+Il participe à huit éditions du Tri-nations en 1996, 1997, 1998, 1999, 2000, 2001, 2002 et 2004.
+En club === Vainqueur du Super 12: 1998, 1999, 2000, 2002 Finaliste: 2003, 2004, 2005 Nombre de matchs de Super 12: 87 avec les Crusaders Nombre de points en Super 12: 990 (record) vainqueur du Championnat d"Angleterre de D2: 2006 Champion de France de Pro D2: 2008 et 2009.
+=== 70 sélections en équipe de Nouvelle-Zélande entre 1995 et 2004 967 points marqués dont 7 essais, 169 transformations, 188 pénalités et 10 drops.
+Naas Botha (Hendrik Egnatius Botha), né le à Breyten, est un joueur de rugby à XV sud-africain, évoluant au poste de demi d"ouverture.
+Il fait partie des buteurs les plus prolifiques et les plus doués de tous les temps.
+Il a possédé une compréhension tactique exceptionnelle, qui avec son formidable jeu au pied, lui a permis de diriger les matchs.
+Il est également connu pour sa grande maîtrise du drop goal.
+Ces qualités de footballeur (il s"est servi aussi bien du pied gauche que du pied droit) lui ont valu quelques inimitiés et bien des critiques car il a eu tendance à confisquer le ballon et à oublier de le passer à ses partenaires.
+Sa réticence à aller au contact a été parfois moquée.
+Il débute en 1980 sous le maillot des Springboks avec lesquels il rencontre cette année-là les Lions.
+Il a détenu le record de points marqués par un Sud-Africain jusqu"en 2004.
+Percy Montgomery l"a alors dépassé, mais ce dernier a disputé beaucoup plus de matches pour y parvenir.
+Son petit nombre de sélections, 28 tout de même, s"explique par le boycott des autres nations en raison de l"apartheid.
+Après le retour des Boks sur la scène internationale, il termine sa carrière à Twickenham contre les Anglais en 1992.
+En parallèle, il joue avec la province du Northern Transvaal, dont il sera capitaine à 128 reprises, et gagnera 6 fois la Currie Cup sous ses couleurs ciel et marine.
+Il joue en Italie, à Rovigo pendant cinq saisons.
+Il y reste jusqu"à la fin du printemps, avant de rentrer jouer avec les Blue Bulls la fin de saison.
+Le, il est invité avec les Barbarians français pour jouer contre les Fidji à Bordeaux.
+-Baas s"inclinent 16 à 32.
+Il fera également une tentative sans réussite dans le football américain en 1983 en tant que botteur, mais n"est pas retenu par les Dallas Cowboys.
+Il a cependant remporté le Men"s D1 Championship avec les Dallas Harlequins en 1984 en inscrivant lors de la finale.
+Il est le mari de l"athlète Karen Botha.
+Henri Fernand Lapébie dit Roger Lapébie, né le à Bayonne et mort le à Pessac, est un coureur cycliste français.
+Vainqueur du Tour de France 1937, le premier disputé avec dérailleur, il est également monté sur le podium de l"épreuve en 1934, à la troisième place.
+Il remporte au total neuf victoires d"étapes lors de ses différentes participations à la Grande Boucle, dont la première en 1932, dès sa première saison professionnelle.
+Il compte également à son palmarès un titre de champion de France en 1933, deux succès sur le Critérium national et le classement général de Paris-Nice en 1937.
+En 1934, il franchit la ligne d"arrivée de Paris-Roubaix en première position, avant d"être disqualifié pour un changement de vélo non autorisé.
+Grièvement blessé au genou lors d"une chute à l"arrivée de la classique Bordeaux-Paris en 1939, il met un terme à sa carrière professionnelle.
+Surnommé " le Pétardier " ou " le Placide ", il est un coureur complet, rouleur efficace, excellent descendeur et doté d"une bonne pointe de vitesse.
+Sa victoire sur le Tour en 1937 est marquée par deux coups de théâtre: l"abandon sur chute du maillot jaune italien Gino Bartali dans les Alpes, et le retrait de l"ensemble de l"équipe belge à Bordeaux, après la pénalité de 15 secondes infligée à son leader Sylvère Maes et principal concurrent du Français pour la victoire finale.
+Roger Lapébie est le frère aîné de Guy Lapébie, du Tour de France 1938.
+Son fils Christian et son neveu Serge, le fils de Guy, ont également effectué une carrière professionnelle.
+Roger Lapébie naît le à Bayonne, où vivent ses parents Lucien Lapébie, cheminot à la Compagnie du Midi, et Marie Larretgère.
+Roger Lapébie est le deuxième d"une famille de trois enfants: Clovis, de cinq ans son aîné, effectuera une carrière militaire au de zouaves à Tunis, tandis que Guy, de cinq ans son cadet, deviendra cycliste professionnel comme lui.
+En 1917, son père obtient une mutation dans la banlieue bordelaise et la famille s"installe à Talence.
+Quelques années plus tard, Roger Lapébie entre en apprentissage dans une miroiterie.
+Patronage du Midi, puis l"Union athlétique bordelaise où il côtoie notamment Jules Ladoumègue.
+En 1925, sur les conseils de son ami René Galley, apprenti comme lui dans la même entreprise et amateur de cyclisme, Roger Lapébie prend le départ d"une course de vitesse sur piste organisée par la Pédale Talençaise, qu"il remporte.
+L"année suivante, il décide de se consacrer entièrement au cyclisme et remporte La Médaille, sa première compétition régionale, toujours sur piste, avant d"être disqualifié: l"âge requis pour participer à la course est de 16 ans et Roger Lapébie a menti sur son état-civil en se vieillissant d"une année pour y prendre part.
+Il signe ensuite une licence à l"Union vélocipédique de France et se classe du championnat de vitesse de la Gironde.
+En 1927, il commence à s"entraîner sur route et gagne le championnat de fond de la Gironde, une épreuve de 100 km.
+Il obtient également des succès sur la piste, dont un titre de champion du sud-ouest de la vitesse.
+Le champion olympique Lucien Michard et le champion de France de vitesse Lucien Faucheux le recommandent auprès de Paul Ruinart, directeur du Vélo Club de Levallois, le meilleur club amateur français de l"époque.
+Il connaît plusieurs abandons lors de ses premières courses avant de remporter en solitaire le championnat de Paris, disputé sur le circuit de Montlhéry.
+Roger Lapébie passe professionnel en 1932 au sein de l"équipe La Française.
+Il fait ses débuts au GP Wolber qui se déroule cette année-là en six étapes.
+L"épreuve, réservée aux jeunes coureurs français, rassemble 82 participants.
+Échappé avec André Vanderdonckt et Jean Driancourt sur la première étape entre Paris-Nemours et retour, il chute à l"entrée du vélodrome Buffalo où est jugée l"arrivée et doit se contenter de la place.
+Grâce à ses victoires dans la cinquième puis dans la sixième étape, Roger Lapébie se classe finalement de l"épreuve remportée par Maurice Archambaud.
+Cette performance lui vaut d"être sélectionné au sein de l"équipe de France, dont le leader est André Leducq, pour disputer le Tour de France.
+Il joue parfaitement son rôle d"équipier pour Leducq, en tête du classement général à partir de la troisième étape, et se distingue dans la douzième étape entre Gap et Grenoble.
+Après la descente de la rampe de Laffrey, seize coureurs se regroupent pour se disputer la victoire au sprint.
+Roger Lapébie se montre le plus rapide et remporte sa première victoire d"étape dans le Tour de France, devant son coéquipier Georges Speicher et le Belge Frans Bonduel.
+Lors des dernières étapes, il prend part à plusieurs échappées et travaille pour assurer la victoire finale d"André Leducq.
+Il achève sa première Grande Boucle à la place du classement général.
+==== Roger Lapébie, qui rejoint la formation Alcyon, se montre en forme dès le début de la: il s"impose sur le Grand Prix de l"Écho d"Alger devant André Godinat, en remportant les deux étapes.
+Il connaît ensuite quelques mésaventures.
+Malade dès le premier jour sur Paris-Nice, dont c"est la première édition, il ne peut jouer un rôle majeur et achève l"épreuve au.
+Au Critérium national de la route, il abandonne après une chute sur une route gravillonnée, puis subit deux nouvelles chutes sur Paris-Roubaix en voulant franchir des trottoirs, se classant finalement.
+Toutefois, sa sur Paris-Tours lui permet d"obtenir sa qualification pour le championnat de France.
+Il renoue avec le succès au mois de mai en gagnant le Circuit du Morbihan, après avoir largement distancé ses adversaires dans la première étape à Quimper.
+En forme ascendante, il remporte les deux premières étapes du GP Wolber, mais perd sa tunique de leader après une crevaison dans la troisième étape.
+Roger Lapébie enchaîne les succès et remporte même le titre de champion de France sur le circuit de Montlhéry.
+Dans le deuxième tour, il s"échappe en compagnie d"Antonin Magne et Charles Pélissier.
+Les crevaisons et le rythme effréné mené par les coureurs provoquent tour à tour l"élimination de nombreux concurrents, si bien que la physionomie de la course se résume à une poursuite: à l"avant, Lapébie et Magne, désormais seuls, tentent de résister au retour d"un groupe de trois coureurs composé de Georges Speicher, André Leducq et René Bernard.
+Alors qu"ils sont en passe d"être rejoints, Roger Lapébie se détache et franchit la ligne d"arrivée en solitaire.
+Au terme d"une course éprouvante, seulement huit coureurs sont classés.
+Dans les jours suivants, il remporte le classement général de Paris-Saint-Étienne, bien que devancé au sprint dans la première étape par le Belge Romain Gijssels, puis par un autre Belge dans la seconde, Alfons Schepers.
+Il est logiquement sélectionné au sein de l"équipe de France, grande favorite du Tour 1933.
+Il se distingue en prenant la de l"étape Belfort-Évian, mais se montre plutôt discret tout au long de l"épreuve, remplissant le rôle d"équipier d"abord pour Maurice Archambaud, maillot jaune dès le premier jour, puis pour Georges Speicher, vainqueur final.
+==== Paris-Nice constitue le premier objectif de la saison pour Roger Lapébie.
+Dans la première étape, il se glisse dans un groupe d"échappés qui arrive avec 11 minutes d"avance sur le peloton.
+La victoire d"étape à Nevers revient à Jules Merviel, tandis que Lapébie est.
+Dans la deuxième étape, en direction de Lyon, il est à l"initiative d"une échappée qui prend forme entre Roanne et Tarare.
+Il gagne au sprint au vélodrome de la Tête d"or et prend la tête du classement général.
+Dans la quatrième étape entre Avignon et Marseille, le Belge Gaston Rebry, pourtant équipier de Lapébie, lance une attaque à plus de 100 kilomètres de l"arrivée, en compagnie de trois autres coureurs.
+Deuxième à l"arrivée, il prend la tête de l"épreuve avec 8 minutes d"avance sur Lapébie.
+Dans la dernière étape, le coureur français, soutenu par Maurice Archambaud, met en difficulté son rival belge dans la montée de La Turbie, mais celui-ci parvient à limiter l"écart et concède moins de à l"arrivée à Nice.
+Roger Lapébie remporte cette dernière étape et prend la du classement général final.
+Il s"impose ensuite sur le Critérium national, en réglant au sprint un groupe de treize coureurs qui s"étaient détachés dans la dernière côte du parcours.
+Cette nouvelle victoire, à seulement 22 ans, renforce sa popularité.
+Raymond Huttier, journaliste au Miroir des sports, le considère alors comme le meilleur routier français.
+Cette déception n"entame pas sa motivation: tenant du titre de Paris-Saint-Étienne, il s"assure une nouvelle fois le gain de la course grâce à sa victoire dans la première étape, au sprint devant ses compagnons d"échappée Charles Pélissier et Antonin Magne.
+Sa pointe de vitesse lui permet également de remporter Paris-Vichy en prenant le dessus sur Raymond Louviot dans la dernière ligne droite.
+À l"inverse, il se montre incapable de suivre le rythme lors du championnat de France à Montlhéry et ne parvient pas à suivre les différentes attaques.
+Irrémédiablement distancé, il abandonne et perd son maillot tricolore.
+Roger Lapébie se montre optimiste avant le départ du Tour de France, pour lequel il est encore sélectionné en équipe de France: J"ai accompli, je crois, beaucoup de progrès comme grimpeur, j"espère bénéficier de quelques bonifications au sprint et, sincèrement, je pense que j"ai ma petite chance de gagner le Tour de France.
+Retardé par un problème mécanique dans la première étape, il doit se contenter de la.
+En musique, le degré est une hauteur caractéristique au sein d"une échelle musicale.
+En typographie, le degré est le symbole °.
+En géographie un degré désigne un arc de latitude ou de longitude.
+En algèbre, le degré d"un polynôme est son exposant le plus élevé.
+En géométrie, le degré est une unité de mesure d"un angle.
+En géométrie différentielle et en topologie algébrique, le degré désigne un invariant homologique pour les fonctions continues.
+En théorie des graphes, le degré d"un sommet est le nombre d"arcs sortants et entrants de celui-ci.
+En physique et en chimie: Pour mesurer la température: degré centigrade, degré Celsius, degré Fahrenheit, kelvin, degré Rømer, degré Réaumur, degré Rankine, degré Leyden, degré Newton.
+Le degré jour unifié, expression de la sévérité d"un climat.
+Le degré français correspond à la dureté d’une solution contenant 10 mg/L de carbonate de calcium.
+Le degré d"alcool est une unité permettant de quantifier la présence d"éthanol dans les boissons alcoolisées.
+Le degré Brix est une mesure de la fraction de sucre dans un liquide.
+Le degré Balling et le degré Plato, sont une mesure en masse d"extrait sec du moût de raisin avant fermentation.
+Le degré Baumé est une mesure indirecte de la concentration via la densité.
+Le degré Dornic est une mesure de l"acidité du lait.
+En biologie le Degré jour de croissance est utilisé pour évaluer un temps de développement en fonction de la température.
+Le décrit, en sciences, les possibilités (directions) d"évolution d"un système.
+Un degré est une petite ruelle en escalier En sciences humaines, les six degrés de séparation, théorie sur les relations individuelles.
+En généalogie, le degré de parenté est utilisé pour calculer la parenté de deux individus dans un arbre généalogique En médecine médiévale, la théorie des degrés décrit l"intensité des qualités d"un médicament.
+== Toponyme == Degré est une commune française située dans le département de la Sarthe.
+Degré et Dugré sont aussi des noms de famille rares en France (quelques personnes par million, majoritairement Degré) et au Québec (plus que 35 par million, très majoritairement Dugré).
+Maurice Archambaud, né le dans le 14e arrondissement de Paris| de Paris et mort le au Raincy, est un coureur cycliste français, dont la carrière se déroule dans les années 1930 et 1940.
+en raison de sa taille 1, 54 m - a battu le record de l"heure en 1937.
+Ce record tient 5 ans, jusqu"à ce qu"il soit battu par Fausto Coppi.
+Membre de l"équipe de France du Tour de France entre les deux guerres, il a remporté dix victoires d"étapes, endossant plusieurs fois le maillot jaune.
+Il fut le premier vainqueur du Grand Prix des Nations, classique contre la montre fondée en 1932.
+En 1948, il est directeur technique de l"équipe de France sur le Tour de France.
+De 1947 à 1952, il est le directeur sportif du Lutèce Sportif.
+= Déjà vainqueur de Paris-Caen et des Six jours de Paris en 1935, Maurice Archambaud s"attaque le au record de l"heure détenu par le Néerlandais Frans Slaats depuis un mois.
+Au vélodrome Vigorelli de Milan en Italie, où les trois précédents records du monde se sont déroulés, il attend dix-huit jours à scruter le temps pour tenter ce record.
+Il prend l"avantage sur le record de Slaats après 22, 661 km au de piste pour s"imposer avec 282 mètres de plus soit 45, 817 kilomètres.
+Son record tient cinq années avant que Fausto Coppi le batte le le repoussant de 31 mètres.
+Un paraphimosis est un état physiologique et médical de situation de blocage d"un prépuce enflé, sur le pénis, derrière le gland.
+et le prépuce est œdémateux, rétracté derrière le gland où il forme une bande de constriction circonférentielle et anormalement rougeâtre.
+La partie du pénis située près de l"anneau de constriction est généralement molle.
+Le paraphimosis a souvent une cause iatrogène (survenant souvent à la suite d"un oubli par le personnel médical de repositionner le prépuce après instrumentation ou cathétérisme de l"urètre.
+== Si le paraphimosis persiste plusieurs heures, il devient une urgence médicale.
+Remettre le prépuce de force en place ne donne pas de résultat car le gland reste gonflé et l"oedème du prépuce tend à le faire remonter en arrière du gland.
+Une premier geste simple est de verser de l’eau fraîche (non glacée) sur le pénis pour en réduire le volume.
+Le gland peut alors généralement être comprimé entre le pouce et les doigts, et le prépuce remis en place sur le gland.
+Un lubrifiant anatomique médical peut faciliter l"opération.
+Plusieurs études médicales ont montré en 1998, puis en 2001 et en 2009, que placer le pénis une à deux heures dans du sucre en poudre fin peut réduire l"œdème local (par osmose), permettant de réduire le paraphimosis de manière peu stressante, peu coûteuse et sans effets secondaires.
+=== Traitement chirurgical === En dernier ressort (si les étape ci-dessus ont échoué ou si le paraphimosis est sévère), il y a urgence médicale.
+Le traitement curatif sera en première intention une tentative de réduction manuelle sous anesthésie locale.
+En cas d"échec, une posthectomie en urgence (circoncision) est nécessaire.
+L"Edda poétique est un ensemble de poèmes en vieux norrois rassemblés dans un manuscrit islandais du XIIIe siècle, le Codex Regius.
+C"est aujourd"hui la plus importante source de connaissances sur la mythologie scandinave.
+On l"appelle aussi ancienne Edda ou Edda Sæmundar, en référence à Sæmundr Sigfússon dit Saemund le sage, à qui fut attribuée la rédaction du codex.
+= L"Edda poétique tombe dans l"oubli puis est redécouverte en Islande par l"évêque luthérien Brynjólfur Sveinsson en 1639.
+En 1662, il offre le manuscrit (baptisé Codex Regius) au roi du Danemark Frédéric III.
+C"est à cette époque que l"on attribue la paternité de ce recueil à Sæmundr le sage.
+Conservé à la librairie royale de Copenhague, le manuscrit est restitué à l"Islande en 1971.
+= À l’heure actuelle, on ne sait pas à qui attribuer le travail de collecte des poèmes renfermés dans le manuscrit.
+Il s’agit d’un recueil anonyme d’une trentaine de chants et de poèmes qui ont été composés entre le VIIIe siècle et le XIIIe siècle.
+Les poèmes les plus anciens furent vraisemblablement composés par les scaldes, qui se les transmirent par tradition orale.
+Aucun poème n’est attribué à un auteur particulier même si cela n’empêche pas les universitaires de spéculer parfois sur les auteurs de certains poèmes.
+Le nombre des poèmes qui composent l"Edda est variable suivant les éditions qui publient le recueil.
+Certains poèmes ne font pas partie du Codex Regius, mais sont supposés faire partie de l"Edda.
+Dans la liste qui suit, les poèmes contenus dans le Codex Regius seront identifiés par l"abréviation " cr ".
+Ce livre concentre des extraits de textes et l"ensemble des poèmes de l"ancienne Edda et livre une étude sur le sacré chez les anciens scandinaves ainsi que certaines particularités poétiques.
+Le peuple Viking est présenté ainsi que son rapport à la magie au travers des textes qu"ils nous ont légués.
+Traduction intégrale des deux Eddas rédigées: celle de Sæmund-le-Sage, et celle attribuée à Snorri Sturluson.
+Salma Hayek (1966-), actrice mexicaine et libanaise.
+appelé couramment Domenico Bigordi dit Domenico Ghirlandaio, né le à Florence et mort de la peste le à Florence, est un peintre de l"école florentine.
+Il travaille principalement dans sa ville natale, où il est l"un des protagonistes de la Renaissance à l"époque de Laurent le Magnifique.
+Vers 1480 notamment, il devient de facto le portraitiste officiel de la haute société florentine grâce à son style précis, agréable et rapide.
+À la tête d"un important atelier, dans lequel Michel-Ange, âgé de 13 ans, fait ses premiers pas dans le domaine de l"art, il marque son époque par ses grands cycles de fresques, notamment à la chapelle Sassetti et la chapelle Tornabuoni à Florence, et par certaines scènes de la chapelle Sixtine à Rome.
+Cette hypothèse a été étendue par le Danois Hermann Møller (1906) et ensuite le Français Albert Cuny (1912), qui ont proposé de voir dans ces coefficients des consonnes " laryngales ".
+Cette théorie permet d’expliquer de nombreux phénomènes comme la longueur vocalique, la vocalisation de sonantes et l’accentuation balto-slave.
+les deux " coefficients sonantiques " réinterprétés plus tard comme les laryngales *h₂ et *h₃. Jerzy Kuryłowicz utilisa les notations *ə₁, *ə₂, *ə₃. Actuellement, selon le choix des auteurs, la même laryngale peut être notée *Ha, *H₂, *h₂ ou avec un symbole désignant sa prononciation supposée.
+== La théorie == Voici les principaux effets des laryngales sur les langues indo-européennes. Dans les langues anatoliennes elles se conservent souvent, en particulier sous la forme ḫ en hittite.
+Elles persistent quelquefois en arménien et en albanais à l"initiale des mots en tant que h-.
+Elles disparaissent dans les autres langues, avec certains effets à leur contact.
+des voyelles === Selon toutes ces hypothèses, les voyelles /e/, /a/ et /o/ pourraient donc être issues d"une combinaison de la voyelle élémentaire saussurienne /e/ avec trois phonèmes aspirés idoines (les laryngales), notés h₁, h₂, h₃, qui auraient modifié le timbre du /e/ initial, pour donner les trois voyelles e, a et o selon le schéma décrit dans le tableau ci-dessous.
+Les voyelles de la première ligne sont apparemment brèves, celles de la deuxième, longues, mais les hypothèses sous-jacentes résultent toutes de l"explication donnée en 1878 par Saussure des alternances vocaliques, explication limitée à la fin de radical.
+Or, cette partie représente la jonction entre le radical proprement dit et la désinence apparente qui suit.
+Selon Saussure, cette désinence apparente ne pouvait être que la désinence réelle.
+Mais la structure désinentielle réelle peut toutefois être différente et expliquer l"alternance vocalique constatée, sans faire intervenir de laryngale. Par exemple, l"indo-européen *peh₂-(s)- " protéger " devient paḫs en hittite, pā́ti en sanscrit, pāscō en latin, etc.
+=== Avant l"acceptation de cette théorie, les néogrammairiens leur attribuaient la valeur *ə entre consonnes, le schwa.
+En général, elles ont produit dans cette position la voyelle i en indo-iranien, ε (e), α (a), ou o (o) en grec selon l"effet de coloration, enfin a dans les autres langues indo-européennes d"Europe.
+Toutefois, elles peuvent aussi disparaître, ce qui confirme leur caractère consonantique, ainsi dans le gāthique ptā " père " de l"indo-européen *pHtē.
+= Situées après une occlusive dentale, c"est-à-dire un t, elles donnent th en sanscrit et disparaissant dans d"autres langues.
+S"il y a un relatif consensus sur le nombre des laryngales en indo-européen, il n"y en a aucun sur la valeur phonétique.
+= h₁ pourrait avoir été prononcé soit */ʔ/, soit */h/.
+P. Lehmann propose que ces deux formes ont existé, la première disparaissant en hittite, la seconde se conservant en hittite.
+L"effet de coloration des voyelles en a permet de supposer que *h₂ se prononçait */ħ/ ou */ʕ/ si l"on compare au même effet que produisent ces sons dans les langues sémitiques.
+Toutefois, */χ/ peut également produire cet effet.
+Rasmussen a suggéré une prononciation */x/.
+Les prononciations proposées sont très variables: */ʕ/, */ʕʷ/, */ɣʷ/, */xʷ/. == Histoire == Après sa formulation initiale, il faut attendre 1927 pour que le linguiste polonais Jerzy Kuryłowicz annonce que le hittite, déchiffré en 1915 par un linguiste tchèque, Bedřich Hrozný, avait gardé ḫ comme trace des phonèmes h₂ et h₃, bien que h₁ se fut amuï dans cette langue.
+Il s"agit là d"un phénomène unique, aucune autre langue indo-européenne n"ayant gardé trace des laryngales, sinon sous le timbre ou la longueur des voyelles résultantes ou son contour accentuel.
+Cette découverte fut donc considérée comme une preuve a posteriori de la validité de la théorie laryngaliste dans ses principes.
+Le système orthodoxe à trois laryngales reste dominant, mais à partir des années 1950 et en appuyant sur l’anatolien, d’autres linguistes ont tenté d’élargir la gamme.
+F. O. Lindeman propose six laryngales.
+Une quatrième laryngale a été conjecturée pour le lycien et le lydien q (d’un anatolien commun *xʷ) par Jens Rasmussen, mais il l’a abandonnée plus tard.
+Jaan Puhvel a considéré qu’il convenait d’attribuer jusqu’à trois " formes " aux laryngales (sourde, sonore, vélaires), créant ainsi la bagatelle de neuf sons laryngaux.
+André Martinet a formulé un système de 13 laryngales, avec des formes palatales et uvulaires.
+Toutefois, les interprétations plus récentes des réflexes anatoliens, comme celle d’Eichner, ont éliminé tout besoin de recourir à de tels systèmes. Si le formalisme laryngaliste a été adopté aujourd"hui par la majorité des indo-européanistes, dont Émile Benveniste, Françoise Bader, Elmar Seebold, James Mallory et Robert Beekes entre autres, elle a également été critiquée, notamment par Oswald Szemerényi, pour qui la seule laryngale vraiment attestée est le simple /h/, le proto-indo-européen possédant le même système vocalique à six grades (/a, e, i, o, u/ brefs et long et le schwa /ə/) que l"indo-européen pré-laryngaliste (néogrammairienne).
+Toutefois, les théories à moins de trois laryngales sont incompatibles avec les faits, comme l’a prouvé Beekes à plusieurs reprises.
+Le Groupe de sécurité de la présidence de la République (GSPR) assure la protection personnelle et immédiate du président de la République française et met en œuvre les mesures nécessaires à sa sécurité, notamment à l"organisation matérielle et à la sécurité de ses déplacements.
+=== Historiquement, avant la date de création d"un service de sécurité spécialement destiné à la protection du président de la République, le GSP (Groupe spécial de Protection) est créé en 1943 et affecté à la sécurité de Pierre Laval.
+Avant et après cette date, la protection du président est confiée au Service de protection des hautes personnalités.
+Le Groupe de sécurité de la présidence de la République (GSPR) est créé en 1983 et mis en place par le chef d"escadron de gendarmerie Christian Prouteau, des failles dans le service de sécurité du Président de la République François Mitterrand ayant été mises en évidence.
+Une autre mission du GSPR est la protection de la fille cachée du président (Mazarine Pingeot).
+La sécurité du président passe ainsi aux mains des gendarmes.
+L"unité, composée majoritairement de gendarmes de l"ancien GSIGN à sa création, devient totalement mixte à partir de 1995, le groupe comptant alors de la gendarmerie nationale et de la Police nationale.
+La première femme intègre le GSPR en 1998.
+La direction du GSPR est alors également conduite sous l"égide de la parité, par une alternance tous les deux ans entre un lieutenant-colonel de la gendarmerie nationale et un commissaire de la police nationale.
+=== À compter du, date de l"investiture du président Nicolas Sarkozy, il est mis fin, de fait, à la mixité police-gendarmerie au sein de l"unité.
+Les 30 gendarmes qui composaient le détachement gendarmerie du GSPR quittent l"Élysée et sont remplacés par 90 policiers, sélectionnés au sein du Service de protection des hautes personnalités (SPHP) ou du RAID.
+En, une partie des membres de l"ancien détachement gendarmerie du GSPR intègre le nouveau GIGN en cours de création.
+Fin 2008, le GSP est intégré au service de protection des hautes personnalités.
+=== À la suite de l"élection de François Hollande, les effectifs sont abaissés à 66, les gendarmes font leur retour au sein de l"unité et la commissaire de police Sophie Hatt, prend le commandement du groupe.
+Macron === À la suite de l"élection d"Emmanuel Macron, les effectifs du GSPR atteignent les 70 agents.
+Un an plus tard, la commission des Lois du Sénat rapporte qu’Alexandre Benalla, membre du cabinet du président, " s’était attribué un rôle actif dans l’organisation et la gestion de la sécurité de la présidence de la République sans que sa hiérarchie y ait fait obstacle ".
+Le poste de directeur de la sécurité de la présidence de la République est créé en, il supervise le GSPR et le Commandement militaire du palais de l"Élysée pour pallier les difficultés d’organisation soulevées par la Cour des comptes.
+Contrairement à ce qui a pu être envisagé, il n"y a pas eu de fusion, ni d’autonomie de ces services par rapport au ministère de l’Intérieur.
+Le GSPR est une entité du Service de la protection de la direction générale de la Police nationale.
+Les fonctionnaires actifs de la Police nationale composant le Groupe de sécurité de la présidence de la République sont désignés par le chef de service de la protection.
+mettre en œuvre l"ensemble des mesures nécessaires à l"organisation matérielle et à la sécurité des déplacements des personnes citées ci-dessus (mission conjointe avec l"Escadron de transport 60 lorsque le transport a lieu en avion ou en hélicoptère).
+Lors des voyages à bord de Cotam Unité, le personnel de sécurité entourant le président se compose à la fois d"agents du GSPR et de fusilliers-commandos de l"armée de l"air.
+73 en versions canon de 3 pouces, cinq pouces un quart et 8 pouces (cette dernier version était équipée d"une lunette de marque Bushnell), ainsi que d"autres modèles comme le Smith & Wesson modèle 60.
+Dans les années 1990, ces revolvers commencent à être remplacés par des pistolets comme le SIG Sauer P226/228/229, le Glock 17, et le Glock 26 (pour sa taille réduite).
+Depuis les années 2000, les revolvers ont été totalement remplacés par des pistolets.
+Le pistolet-mitrailleur suisse B&T MP9 est aussi utilisé par le GSPR pour sa compacité.
+Des armes de plus gros calibre (Benelli M3 ou M4, Mossberg 500, Remington 870, Molot Vepr), sont également emportées, ainsi que du matériel de protection (valise blindée, mallette en kevlar).
+Tannay (Tannè en nivernais) est une commune française située dans le département de la Nièvre, en région Bourgogne-Franche-Comté.
+Ses habitants sont appelés les Tannaysiens.
+Le village est implanté sur un coteau à flanc de colline, dominant la vallée de l"Yonne.
+=== L"Yonne, qui est doublée par le canal du Nivernais, navigable.
+=== En 2010, le climat de la commune est de type climat océanique dégradé des plaines du Centre et du Nord, selon une étude du Centre national de la recherche scientifique s"appuyant sur une série de données couvrant la période 1971-2000.
+En 2020, Météo-France publie une typologie des climats de la France métropolitaine dans laquelle la commune est exposée à un climat océanique altéré et est dans la région climatique Centre et contreforts nord du Massif Central, caractérisée par un air sec en été et un bon ensoleillement. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Les paramètres climatiques de la commune ont été estimés pour le milieu du siècle (2041-2070) selon différents scénarios d"émission de gaz à effet de serre à partir des nouvelles projections climatiques de référence DRIAS-2020.
+Ils sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+== Au, Tannay est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l"Insee en 2022.
+Elle est située hors unité urbaine.
+Par ailleurs la commune fait partie de l"aire d"attraction de Clamecy, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (70 % en 2018), en diminution par rapport à 1990 (71 %).
+La répartition détaillée en 2018 est la suivante: prairies (41, 3 %), terres arables (28, 7 %), forêts (25, 1 %), zones urbanisées (4, 9 %).
+L"évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+== Toponymie == Le village est cité dès 1121, sous la forme latinisée Tanneio.
+chêne rouvre ") auquel est accolé le suffixe -ay (ancienne forme de -aie: chênaie, issu du bas latin -etu(m)) et qui désigne un ensemble d"arbres appartenant à la même espèce.
+La signification est donc celle de " chênaie ".
+Homonymie étymologique avec,, Thenney, Tanis, etc.
+Le site est occupé depuis la période celtique de Hallstatt. À l"issue du haut Moyen Âge dont subsistent quelques sarcophages (qui étaient encore exposés à côté de la mairie avant les derniers travaux de réfection), la paroisse est créée au IXe siècle et un collège de chanoines y est fondé en 1201.
+La commune est affranchie en 1352 par une charte octroyée par les seigneurs, et approuvée par Marguerite de France (1309-1382), comtesse de Flandre, de Nevers et de Rethel par son mariage avec le comte Louis, et de son propre chef comtesse de Bourgogne et d"Artois.
+La ville est ravagée en 1356 par les troupes de Charles le Mauvais.
+Elle est donc fortifiée vers 1410, mais un siècle plus tard les murailles sont déjà délabrées.
+En 1530, seigneurs et habitants s"engagent à construire des remparts de 2 m d"épaisseur, flanqués d"un fossé de 12 m de large et 4 à 5 m de profondeur.
+4 portes à pont-levis et 11 tours défendaient la ville.
+Mais Richelieu ordonna le démantèlement des places fortes, qui fut terminé à Tannay en 1652.
+La dernière porte ne fut rasée qu"en 1842, mais le pentagone ceinturant le bourg est toujours bien visible sur le plan: c"est la rue des Fossés, qui fait tout le tour du village!
+En 1791, les immeubles du chapitre des Chanoines, déclarés biens nationaux, furent vendus à Limanton de Jaugy, avocat, maire de Tannay!
+En 1793, les "chaumes communes" furent partagées entre 1010 ayants-droit.
+En 1815, Tannay dut subir l"occupation de nombreuses troupes étrangères.
+En 1821, André-Jacques-Jean-Népomucène Debèze, émigré de 1794 à 1803, fut nommé par la Restauration maire de Tannay.
+Il démissionna en 1830 pour ne pas servir Louis-Philippe.
+L"hôtel de ville fut construit de 1832 à 1836, et agrandi en 1869.
+En 1854 on établit un champ de foire sur la place de l"église. Pendant la guerre de 1914-1918, un hôpital auxiliaire fut installé dans l"ancienne "école des sœurs".
+L"adduction d"eau est implantée en 1932. Lors de la Seconde Guerre mondiale, Tannay fut un lieu de repos pour les armées allemandes.
+Pendant ce temps, le "maquis du Loup" s"organisait dans les bois proches, pour mener la lutte armée contre l"occupant.
+= Lors du Sacre de Napoléon Ier, le maire de Tannay Mr. Delavene des Bordes assista à cette cérémonie.
+L"activité est essentiellement agricole, centrée sur l"élevage bovin et le vin (IGP Coteaux-de-tannay).
+une concession de matériel agricole est implantée à l"entrée du village depuis 2014.
+un vestiaire de la Croix-rouge.
+Enfin, une dizaine d"artisans proposent leurs services.
+L"ancienne collégiale Saint-Léger: classée Monument historique en 1840.
+Belle et imposante église, nef à trois vaisseaux, transept non saillant et chevet plat.
+Au XIe siècle, Tannay avait déjà son église, probablement près de la place de la mairie, là où des caves font penser à une crypte.
+Érigée en paroisse en 1130, elle appartenait au chapitre de Nevers.
+Les "chapelains" demandèrent à l"évêque de transformer cette paroisse en collégiale, et de se constituer, avec plusieurs clercs de la ville, en un chapitre de chanoines, auquel ils apporteraient leurs biens.
+La charte de fondation de la collégiale de Tannay fut signée par l"évêque Gauthier en (très beau parchemin conservé aux Archives départementales).
+Ce chapitre devait durer jusqu"en 1791.
+Les chanoines firent élever une nouvelle église au cours du XIIIe siècle.
+Elle fut consacrée et placée sous le patronage de saint Léger, évêque d"Autun au VIIe siècle, le.
+Pendant la guerre de Cent Ans, des bandes de pillards, puis les soldats navarrais de Charles le Mauvais, mirent à sac le bourg et les hameaux.
+De l"église, il ne restait plus que l"abside et le chœur.
+Le retour à la paix permit la reconstruction de l"église, telle que nous la voyons aujourd"hui, ou presque: le chevet du XIIIe et les murs attenants furent conservés, la nef fut rebâtie sur un plan plus vaste, mais les travaux s"échelonnèrent pendant tout le XVe siècle et même au-delà.
+Les fenêtres gothiques de trois types, de l"arc brisé simple jusqu"aux dentelles de pierre du style flamboyant, en passant par les arcs lancéolés, indiquent, par leur diversité, la longue durée des travaux et les modifications successives du projet.
+La maçonnerie des murs, les diverses provenances des matériaux employés, montrent bien le manque d"unité dans la conception architecturale.
+Détail amusant: on peut découvrir à l"extérieur, côté nord du chevet, juste sous la toiture, une sculpture assez primitive représentant une chouette.
+Il s"agit de toute évidence d"un réemploi, de plus l"endroit choisi est très bizarre, ce qui confirme le manque d"unité architecturale.
+Cet oiseau est très souvent représenté sur les églises bourguignonnes.
+La plus célèbre est celle de Dijon, mais il en existe une très près de Tannay, à Metz-le-Comte, cette fois à l"intérieur de l"édifice.
+On remarquera à l"intérieur les piliers sans chapiteaux, s"élançant tels des palmiers vers les croisées d"ogives, ainsi que les nefs latérales de même hauteur que la nef centrale.
+bas-relief représentant la légende de saint Hubert, fin XVI.
+Chapelle Saint-Charles, fin XIXe siècle.
+=== Le village garde un certain nombre de maisons des, dont une ayant appartenu à Théodore de Bèze.
+À noter au 14, rue d"Enfer, sur le mur gouttereau, une maxime pleine de sens gravée dans une pierre calcaire moulurée: "Quoy que tu face pense a ce que tu faics et regarde la fin" 1568.
+Le château de Pignol: témoignage de l"architecture privée de la première moitié du XVIIe siècle.
+Claude Meunier, né le à Montréal au Québec, est un acteur, dramaturge, humoriste et réalisateur québécois.
+= Après des études en droit à l"Université de Montréal, Claude Meunier obtient en 1973 son premier rôle, un des " Frères Brothers ".
+En 1974, il participe au sein du groupe Les 6 Bols à l"écriture des textes de la télésérie pour enfants La Fricassée et de la pièce à sketches Les Nerfs à l"air.
+Le fonds d"archives de Claude Meunier est conservé au centre d"archives de Montréal de Bibliothèque et Archives nationales du Québec.
+La capnographie est le tracé de la concentration de dioxyde de carbone| dans l"air expiré par un patient.
+La présence de dans l"air expiré sur plusieurs respirations par un patient venant d"être intubé est une preuve fiable de la présence du tube endotrachéal dans la trachée.
+pour atteindre un plateau à environ 40 mmHg de dioxyde de carbone|. Au début de l"inspiration, le niveau de dioxyde de carbone| chute rapidement à 0 mmHg puisque l"inspiration fait passer du gaz frais dans le capteur.
+Raymond Impanis est un coureur cycliste belge, né le à Berg et mort le à Vilvorde.
+Professionnel de 1946 à 1963, il a notamment remporté Paris-Roubaix en 1954, le Tour des Flandres la même année, la Flèche wallonne en 1957, Gand-Wevelgem en 1952 et 1953, et Paris-Nice en 1954 et 1960.
+Il s"est également classé trois fois parmi les dix premiers du Tour de France, dont il a remporté trois étapes, et a fini troisième du Tour d"Espagne 1956.
+Impanis devient coureur professionnel le dans l"équipe Alcyon.
+Dès 1947, il se classe deuxième de Liège-Bastogne-Liège et quatrième de Paris-Roubaix.
+Il participe en juillet à son premier Tour de France, avec l"équipe de Belgique.
+Il y remporte la plus longue étape contre-la-montre de l"histoire du Tour, disputée entre Vannes et Saint-Brieuc, avec près de cinq minutes d"avance sur le deuxième, Jean Robic.
+Il finit sixième au classement général.
+L"année suivante, il remporte deux nouvelles étapes du Tour, et termine dixième.
+Il remporte Gand-Wevelgem en 1952 et 1953.
+En 1954, Raymond Impanis rejoint l"équipe Mercier dirigée par Antonin Magne.
+Il y connait sa meilleure année.
+En mars, il gagne Paris-Nice, après avoir pris la tête du classement général lors de la deuxième étape qu"il remporte à Saint-Étienne.
+Au début du mois d"avril, il s"impose au Tour des Flandres.
+La semaine suivante, il ajoute Paris-Roubaix à son palmarès.
+Présent dans un groupe de 22 coureurs en tête de la course, il attaque à 1500 m de la ligne l"arrivée, qu"il franchit avec une centaine de mètres d"avance sur le deuxième, Stan Ockers.
+C"est un avion.
+Il n"y avait rien à faire contre lui, il s"est envolé. ".
+Raymond Impanis se classe troisième du Tour d"Espagne 1956, et remporte la Flèche wallonne en 1957.
+En 1960, il s"impose pour la deuxième fois sur Paris-Nice.
+Il court sa dernière saison en 1963.
+Il dispute cette année-là son seizième Paris-Roubaix.
+Ce record est égalé en 2010 par le Néerlandais Servais Knaven puis en 2011 par l"Américain George Hincapie et le Français Frédéric Guesdon avant que ces deux derniers ne portent, en 2012, à dix-sept le record du nombre de participations à l"Enfer du Nord.
+est un joueur de rugby international anglais né le à Solihull.
+Il évolue au poste de deuxième ligne tant en sélection nationale qu"avec les Leicester Tigers| avec qui il effectue la majeure partie de sa carrière en club.
+Nommé manager du XV de la Rose le, il possède le plus grand palmarès du rugby européen en tant que joueur.
+Capitaine du XV anglais de 1999 à 2003, il conduit l"équipe qui réussit le Grand Chelem dans le Tournoi des Six Nations 2003, son second après celui remporté en 1995.
+Mais le point culminant de sa carrière est la victoire lors de la Coupe du monde 2003 en Australie devant les tenants du titre australiens.
+Il est aussi le seul joueur à avoir été deux fois capitaine des Lions lors des tournées 1997 en Afrique du Sud et en 2001 en Australie.
+Il annonce sa retraite internationale en janvier 2004, tout en continuant à jouer pour son club des avec lesquels il gagne notamment deux coupes d"Europe en 2001 et 2002 et quatre titres consécutifs de champion d"Angleterre de 1999 à 2002.
+Il met un terme définitif à sa carrière de joueur en mai 2005 après la finale du championnat d"Angleterre perdue contre les London Wasps. Joueur au physique puissant et à l"aspect intimidant, il possède également des qualités de meneur d"hommes qui le conduisent d"abord à être un capitaine d"équipe indiscutable tant en club qu"en sélections nationales, puis à devenir le sélectionneur du XV de la rose de 2008 à 2011.
+En raison de ses qualités de joueur et de son palmarès unique, Johnson est récompensé à plusieurs reprises, intégrant notamment le Temple international de la renommée du rugby en 2005.
+=== Jeunesse et premiers pas === Martin Johnson naît à Solihull dans le comté des Midlands de l"Ouest.
+Il est le cadet de trois enfants, dont le dernier, Will, joue également au rugby à XV au plus haut niveau en club avec son frère sous les couleurs de Leicester Tigers|. À l"âge de sept ans, sa famille part à Market Harborough, dans le Leicestershire, où Martin est scolarisé successivement à ", " et ".
+Il joue alors aux côtés de Va"aiga Tuigamala, John Timu et Blair Larsen.
+En, il fait son retour en Angleterre où il retrouve les " et le championnat anglais.
+Il obtient sa première cape en équipe d"Angleterre des moins de lors d"un match remporté 94-0 contre la Belgique.
+La saison suivante est plus réussie même si le club anglais ne termine que troisième derrière les London Wasps et Bath qui remporte son troisième titre consécutif.
+En effet, Leicester remporte son premier trophée depuis 1988 en s"adjugeant la coupe d"Angleterre après avoir battu les Harlequins 23-16 lors de la finale à Twickenham au mois de mai.
+Martin Johnson marque le second essai de son équipe, celui de la victoire puisque les sont menés jusque-là.
+Outre l"obtention de son premier titre en club, cette année 1993 marque un tournant dans la vie du joueur puisqu"il entame sa carrière internationale.
+Il est retenu en sélection nationale pour la première fois afin de disputer le match du Tournoi des Cinq Nations contre la France à Twickenham au mois de janvier.
+Il est appelé au tout dernier moment pour remplacer Wade Dooley, blessé, et ne bénéficie d"aucune préparation.
+Le jeune deuxième ligne anglais est sélectionné pour la tournée des Lions britanniques et irlandais 1993 au mois de juillet en Nouvelle-Zélande.
+Pour la seconde fois de l"année, Johnson est appelé pour remplacer Dooley de nouveau blessé en début de tournée, avant de s"incliner 30 à 13 à l"Eden Park d"Auckland une semaine plus tard contre les coéquipiers de Sean Fitzpatrick.
+L"année suivante est plus décevante pour Johnson et Leicester qui échouent par deux fois devant Bath.
+Le club termine second du championnat derrière l"équipe du Somerset, et perd son titre en finale de la coupe en s"inclinant 21 à 9 devant le club de Bath qui réalise le doublé coupe-championnat.
+Sur le plan international, le joueur effectue son premier Tournoi des Cinq Nations complet disputant les quatre matchs de la compétition.
+L"Angleterre termine à la deuxième place derrière le pays de Galles.
+En juin, Johnson est également appelé pour disputer la tournée d"été en Afrique du Sud.
+Johnson et ses coéquipiers sont couronnés champions d"Angleterre en 1995 pour la première fois depuis le titre du club lors de la saison inaugurale.
+Ils mettent ainsi fin à la série de quatre titres consécutifs de Bath.
+En janvier, le joueur anglais retrouve le XV de la rose pour le Tournoi qu"il dispute intégralement.
+L"Angleterre réalise le Grand Chelem et Johnson remporte son premier titre international.
+En juin, il dispute la Coupe du monde qui a lieu en Afrique du Sud.
+Les Anglais sortent premiers de leur poule et éliminent les équipe d"Australie de rugby à XV| en quart de finale.
+Johnson et ses coéquipiers sont défaits largement 45-29 par les en demi-finale.
+Ils encaissent six essais dont quatre inscrits par Jonah Lomu.
+Ils sont à nouveau battus lors de la petite finale par les Français.
+Johnson termine la compétition à la quatrième place en ayant disputé les six rencontres de son équipe.
+Le XV de la rose reste sur une bonne dynamique la saison suivante en conservant son titre dans le Tournoi mais sans toutefois réaliser le Grand Chelem car les Anglais perdent le match d"ouverture contre la France.
+Johnson dispute une nouvelle fois tous les matchs de la compétition et marque son premier essai sous le maillot national contre l"Italie.
+Ils terminent seconds du championnat également derrière Bath qui réalise une nouvelle fois le doublé.
+Néanmoins cette deuxième place les qualifie pour la coupe d"Europe que les clubs anglais disputent pour la première fois la saison suivante.
+Dans la compétition européenne, Leicester est versé dans la poule B avec la Section paloise, le Leinster, le Llanelli RFC et les Scottish Borders.
+Les se qualifient pour les quarts de finale après avoir remporté les quatre matchs de poule.
+Le quart de finale est un duel anglais où Johnson et ses coéquipiers l"emportent 23-13 contre les Harlequins.
+En demi-finale, les Anglais sont impressionnants contre le Stade toulousain, champion en titre, qu"ils défont largement sur le score de 37-11.
+Mais l"aventure européenne s"arrête en finale où l"équipe est battue par le CA Brive 28-9.
+Martin Johnson glane néanmoins un titre de vice-champion d"Europe en ayant disputé les sept matchs de son équipe.
+En mai, Leicester ne termine qu"à la quatrième place du championnat mais conclut sa belle saison par un titre dans la Coupe d"Angleterre de rugby à XV| que le club remporte en battant les Sale Sharks 9 à 3.
+Martin Johnson est retenu en sélection nationale pour le début du Tournoi des Cinq Nations 1997 contre l"Écosse, le au stade de Twickenham.
+Les Anglais l"emportent 41 à 13 avec quatre essais de Will Carling, Phil de Glanville, Andy Gomarsall et un essai collectif.
+Lors du match suivant contre les Irlandais, le 15 février, l"Angleterre inflige à l"Irlande la plus grosse défaite de son histoire du Tournoi sur le score de 46 à 6.
+Le XV de la rose reçoit ensuite les Français à Twickenham.
+Il mène 20 à 6 à vingt minutes de la fin avant que les Bleus ne remportent le match 23-20 en inscrivant deux essais transformés par Laurent Leflamand et Christophe Lamaison et une pénalité de ce dernier.
+Malgré une victoire contre les Gallois lors de la dernière journée, les Anglais terminent à la seconde place derrière la France qui réalise le Grand Chelem.
+Au mois de juin, Johnson participe à la tournée des Lions en Afrique du Sud et est nommé capitaine de la sélection.
+Il dispute les trois test matchs contre les équipe d"Afrique du Sud de rugby à XV|, série remportée par deux victoires à une par les Lions, abandonnant d"un rien le gain du Tournoi aux Écossais.
+En effet, lors la dernière rencontre du Tournoi, Scott Gibbs échappe à six placages anglais pour inscrire un essai à la dernière minute.
+L"Angleterre est vaincue et le titre revient aux Écossais pour une meilleure différence de point d"une unité.
+En revanche, Johnson réalise une bonne saison avec les " en remportant un second titre en championnat.
+Leicester profite du boycott de la coupe d"Europe par les clubs anglais en signe de protestation contre son organisation pour se concentrer sur le championnat national et termine largement en tête avec vingt-deux victoires pour seulement quatre défaites.
+Ce titre sous l"ère de Dean Richards en tant que directeur du rugby, est le premier d"une longue série pour le club.
+La saison 1999 se termine avec la Coupe du monde qui a lieu au Royaume-Uni.
+Johnson est nommé capitaine du XV anglais pour la première fois, prenant la place de Lawrence Dallaglio qui a avoué au tabloïd News of the World avoir consommé de la drogue.
+Durant l"été, Johnson dispute les trois matchs de préparation contre l"Australie, les États-Unis et le Canada.
+Une commande vocale est une interface d"entrée d"un système informatique permettant de passer des ordres à l"aide de messages vocaux.
+L"utilisateur parle dans un microphone, et un ordinateur, couplé à un logiciel de reconnaissance vocale, analyse ses paroles (les traduit ou les interprète éventuellement, via l"intelligence artificielle), et détermine la commande à exécuter.
+De nombreuses implémentations existent dans le monde informatique.
+Notamment, Windows (depuis Windows Vista) ou Mac OSX intègrent par défaut un moteur de reconnaissance vocale.
+Des Smartphones peuvent également actionner des recherches ou des actions par la parole, par exemple la rédaction et l"envoi de sms.
+Certains disposent d"un assistant vocal encore plus complet, tournant sous l"OS Android, iOS (Siri) ou encore Windows Phone (Cortana).
+Electronics incorpore S Voice dans son Samsung Galaxy S III.
+Il s"agit d"un service similaire utilisant la reconnaissance vocale plus évoluée que celle proposée depuis Android Gingerbread, sous la forme d"une application.
+Quick Voice (devenu ).
+Now qui dispose de contenus enrichis depuis la mise à jour vers Android Jelly Bean.
+Motion (RIM), la société canadienne qui développe la technologie et les smartphones BlackBerry, a annoncé la création prochaine d"un " assistant vocal " destiné à ses propres appareils.
+Le nanisme létal type Greenberg est un nanisme rare en rapport avec une anomalie de la synthèse du cholestérol.
+situé sur le locus q42. 1 du 1 codant le récepteur de la lamine B qui est un stérol delta(14) réductase.
+Ce défaut entraine une diminution de l"activité de la 3-beta-hydroxysterol delta(14)-réductase.
+La plupart des manifestations commencent in utero par un hydramnios avec hydrops fœtal.
+Souvent le fœtus décède in utero.
+Le visage montre une dépression du nez, une hypoplasie de la face et des arcs orbitaires marqués.
+D"autres anomalies sont parfois retrouvées: omphalocèle, polydactylie.
+La radiographie montre un aspect des os longs comme " mangé par les mites ", des points d"ossification aberrants et des vertèbres plates.
+L"aspect histologique de l"os montre une structure osseuse totalement désorganisée.
+Comme les mères de ces fœtus ont des anomalies de Pelger-Huet, cette anomalie serait la forme hétérozygote du déficit en 3-beta-hydroxysterol delta(14)-réductase.
+Santiago Botero Echeverry est un coureur cycliste colombien né le à Medellín.
+Passé professionnel en 1996, il reste au sein des pelotons jusqu"au.
+Il a notamment remporté le championnat du monde du contre-la-montre en 2002, deux championnats de Colombie du contre-la-montre, le Tour de Romandie 2005 ainsi que le classement de la montagne du Tour de France en 2000.
+Il a été mêlé à l"affaire Puerto, ce qui l"écarte de son équipe en 2006.
+Juan Darío Uribe, est un médecin du sport qui l"a découvert et l"a amené au cyclisme sur route.
+Uribe dit qu"il a fait subir à Botero un test d"effort comme celui qu"il a fait avec ses coureurs (parmi eux Oscar de Jesús Vargas, Carlos Mario Jaramillo et Juan Diego Ramírez) sur un vélo stationnaire.
+Les résultats avec Botero ont été surprenants.
+Au moment du test, les cyclistes professionnels atteignaient généralement 600 watts de puissance et étaient sur le point de s"évanouir.
+Santiago ressemblait à un robot à ce stade du test et haletait à peine.
+"J"ai réalisé que j"avais des conditions de surdoué.
+Antioquia que j"ai étudiés n"a présenté un tel niveau de force", a déclaré le Dr Uribe.
+Uribe a insisté à l"époque pour que Botero soit formé en Europe et non en Colombie, après quoi Santiago a fait ses débuts professionnels en 1996 avec l"équipe espagnole de Kelme, mais en 2003, il a rejoint T-Mobile.
+dans ce dernier, Botero a été accusé d"avoir un manque de discipline pour s"adapter à la formation de l"équipe, mais selon lui, sa mauvaise performance était due à des problèmes de santé.
+Landis, de Discovery Channel-Berry Floor.
+Il participe, pour la première fois, en 2000.
+Il s"illustre, lors de la, en passant en tête du col de l"Izoard et s"imposant à Briançon.
+A Paris, il termine du classement général et meilleur grimpeur.
+En 2001, il termine, à nouveau dans le Top 10 () sans toutefois d"étape.
+En 2002, il remporte le chrono de Lorient et l"étape des Deux Alpes.
+Le lendemain, il passe en tête du col du Galibier mais il est distancé dans la montée finale vers La Plagne.
+Il termine du général et du classement de la montagne à Paris.
+En 2003, il est non-partant lors de la sans avoir pesé sur la course.
+En 2004, il termine en se contentant d"un rôle d"équipier pour Jan Ullrich et Andreas Klöden.
+En 2005, il est échappé sur la route de Briançon, passe en tête du col de la Madeleine et du col du Télégraphe mais il est battu au sprint par Alexandre Vinokourov.
+À Paris, il termine du général et du classement de la montagne.
+En 2006, il est écarté de l"équipe pour son implication dans l"Affaire Puerto.
+=== Santiago Botero a été contrôlé positif à la testostérone en 1999.
+Pour ce premier contrôle, il écope d"une suspension de six mois par l"UCI, bien qu"il ait invoqué un taux naturel élevé pour son cas.
+Il est de nouveau contrôlé positif à cette substance en 2002.
+Pour celui-ci, il a échappé aux sanctions en produisant une justification thérapeutique.
+À la suite de l"affaire Puerto, il a également été écarté de son équipe pour le Tour de France 2006.
+Il vit actuellement en Colombie et à Madrid, en Espagne, avec sa femme.
+Botero a rejoint l"équipe nationale américaine, Rock Racing, pour la saison 2008.
+En juillet 2010, il a annoncé sa retraite définitive du cyclisme professionnel.
+En août de cette année-là, Botero a participé avec succès au Tour de Colombie, sa dernière grande compétition avant de prendre sa retraite.
+Avant de mettre fin à sa carrière professionnelle, il a également réussi à obtenir deux médailles d"or aux Jeux sud-américains de 2010.
+Le cycliste colombien avait 38 ans au moment de sa retraite, travaillant comme professionnel pendant 15 ans, ce qui a fait de lui l"un des meilleurs athlètes de son pays.
+= 6 participations 2000: du classement général, vainqueur du classement de la montagne et de la.
+2002: du classement général et vainqueur des (contre-la-montre) et.
+2003: non partant ().
+=== 6 participations 1997: du classement général.
+2001: du classement général, vainqueur des (contre-la-montre) et (contre-la-montre) étapes, et porteur du maillot or de leader pendant 2 jours.
+2004: abandon (). 2005: abandon ().
+==== Tour d"Italie ==== 1 participation 1998: du classement général.
+===== 3 participations.
+===== 2 participations.
+===== 2 participations.
+===== 2 participations.
+===== 1 participation.
+2007: Vainqueur de l"épreuve.
+===== 1 participation.
+2010: Vainqueur de l"épreuve.
+===== 1 participation.
+2010: Vainqueur de l"épreuve.
+Le Triangle de Weimar définit la coopération trilatérale entre la France, l"Allemagne et la Pologne.
+Il est, pour reprendre la formule de l"historien Bronisław Geremek un instrument politique intelligent.
+Concrètement, c"est un forum de rencontre, de dialogue et d"échange informel entre ces trois pays, et non un accord formel de coopération.
+Il est instauré officiellement en, deux ans après la chute du mur de Berlin, un an après la réunification allemande et l"année même de la dissolution de l’URSS.
+L"initiative de cette coopération étroite entre la Pologne, l"Allemagne et la France, revient au ministre des Affaires étrangères allemand Hans-Dietrich Genscher.
+le, entre chefs d"État le, ou plus récemment le pour discuter d"éventuelles sanctions économiques qui seraient prises dans le cas où la Russie envahissait l"Ukraine, et du moyen de maintenir la paix.
+Hitler en 1933.
+Weimar se situe par ailleurs à une dizaine de kilomètres du camp de concentration nazi de Buchenwald.
+Le Triangle de Weimar est donc fortement rattaché à l"histoire récente européenne, au devoir de mémoire quant au génocide nazi, à l"humanisme, à la démocratie et aux droits de l"homme.
+La création du Triangle de Weimar exprime tout d"abord la volonté d"associer la France à la réconciliation germano-polonaise, en s"inspirant de l"expérience exemplaire de réconciliation franco-allemande.
+Il s"agissait de ne pas laisser l"Allemagne et la Pologne dans un face à face conflictuel stérile et d"orienter au mieux leur démarche de bon voisinage.
+Le Triangle devait permettre de soutenir activement le rapprochement de la Pologne au système de sécurité transatlantique de l"OTAN et de préparer au mieux sa future adhésion à l"Union européenne.
+Ces deux objectifs furent couronnés de succès: la Pologne intègre l"OTAN en 1999 et adhère à l"UE le.
+Depuis l"entrée de la Pologne dans l"Union européenne, le Triangle de Weimar est devenu un cadre privilégié de concertation et de renforcement du dialogue politique et de la coopération entre les trois États.
+Le Triangle de Weimar se concrétise par des rencontres fréquentes au niveau étatique (chefs d"État et de gouvernement), ministériel (Affaires étrangères, Affaires sociales, Défense, Europe.) et parlementaire.
+Une coopération régionale et communale dans le cadre du Triangle de Weimar est instaurée, avec de nombreux jumelages de villes, de lycées, et d"universités.
+Weimar, les 28 et == Sommets et rencontres officielles == Les sommets du Triangle de Weimar sont les rencontres entre les chefs d"État et de gouvernement des trois pays.
+Les rencontres concernent les ministres des Affaires étrangères.
+Attention, cette liste n"est pas exhaustive et tend à être complétée et détaillée.
+avril 1992: première rencontre à Bergerac.: sommet informel à Gdańsk, en Pologne, entre François Mitterrand, Richard von Weizsäcker et Lech Wałęsa, à l"occasion de la remise de diplômes honoris causa à François Mitterrand et Lech Wałęsa.: rencontre à Varsovie.: rencontre à Bamberg.: rencontre à Paris.
+rencontre à Francfort sur Oder.: sommet des chefs d"État et de gouvernement à Poznań en Pologne.: sommet des chefs d"État et de gouvernement à Nancy en France.: rencontre des ministres des Affaires étrangères Bronisław Geremek, Hubert Védrine et Joschka Fischer, à Weimar.: sommet des chefs d"État et de gouvernement à Hambach en Allemagne.: sommet des chefs d"État et de gouvernement à Wrocław en Pologne.
+Il s"est tenu environ un mois avant le référendum sur l"entrée de la Pologne dans l"Union européenne.: sommet des chefs d"État et de gouvernement à Nancy en France.: sommet des chefs d"État et de gouvernement à Weimar en Allemagne.
+rencontre des ministres des Affaires étrangères Bernard Kouchner, Radosław Sikorski, et Frank-Walter Steinmeier à Paris.: rencontre des secrétaires d"État et ministres délégués aux Affaires européennes Jean-Pierre Jouyet, Günter Gloser et Mikołaj Dowgielewicz à Paris.: rencontre des secrétaires d"État et ministres délégués aux Affaires européennes Pierre Lellouche, Werner Hoyer et Mikołaj Dowgielewicz à Varsovie.
+Marque la relance officielle du Triangle.
+rencontre à Bonn entre Guido Westerwelle, Bernard Kouchner, et Radosław Sikorski.
+rencontre à Paris pour évoquer notamment la situation en Biélorussie.
+10 septembre 2021: rencontre à Weimar (Allemagne) des ministres des Affaires étrangères à l"occasion du 30e anniversaire de la création du Triangle de Weimar.
+rencontre entre le président Emmanuel Macron, le président Andrzej Duda et le chancelier Olaf Scholz a porté sur la menace que la Russie fait peser sur la souveraineté et l"intégrité territoriale de l"Ukraine.
+12 juin 2023: Olaf Scholz, Emmanuel Macron et Andrzej Duda se retrouvent pour la première fois depuis le début de la guerre en Ukraine, afin de s"accorder sur l"aide militaire à apporter.
+Cette rencontre se fait notablement peu de temps après la destruction du barrage de Kakhovka.
+12 février 2024: rencontre des ministres des Affaires étrangères Stéphane Séjourné, Annalena Baerbock et Radosław Sikorski à La Celle-Saint Cloud.
+Le loris grêle (Loris tardigradus) est une espèce de mammifères primates de la famille des Loridae.
+Ce strepsirrhinien se cache dans la forêt tropicale humide, au Sri Lanka.
+Il est l"un des rares mammifères à sécréter une toxine.
+L"espèce est menacée à cause de la déforestation de son habitat naturel.
+-roux, s"éclaircissant sur le ventre et le pourtour de la face.
+Il est principalement identifiable grâce à ses très grands yeux, cerclés d"une tache noire.
+La face est plate avec un fin museau allongé et des oreilles rondes tournées vers l"avant.
+Le corps mesure de 18 et 25 cm et un adulte pèse de 85 à 369 g. Il n"a aucune queue visible.
+Les quatre membres sont grêles avec des antérieurs un peu plus courts et des doigts préhensiles dotés de petits ongles.
+C"est le seul parmi les primates et l"un des rares mammifères à sécréter une toxine, comme le font aussi certaines espèces de musaraignes, également insectivores.
+Il chasse des insectes lents et son sens du goût peu développé lui permet de consommer des proies à l"odeur et au goût repoussants pour la plupart des animaux, comme certaines espèces de punaises.
+Il est ainsi adapté à une niche écologique pour laquelle les concurrents sont peu nombreux.
+Cette espèce est endémique du Sri Lanka.
+La sous-espèce Loris tardigradus tardigradus est présente dans le sud-ouest du pays.
+Elle vit dans les forêts tropicales humides de plaine et les forêts marécageuses côtières en dessous de 470 m d"altitude.
+La sous espèce Loris tardigradus nycticeboides est présente dans le centre de l"île.
+Elle vit dans les forêts tropicales humides de montagne et les forêts de nuages entre 1650 et 2000 m d"altitude.
+" en danger " (EN) depuis 2004.
+Il était déjà vulnérable (VU) depuis 1996.
+La sous-espèce Loris tardigradus nicticeboides (loris grêle des plaines d"Horton) n"a été vu que cinq fois depuis 1937.
+La quatrième fois avait été en 2002 et depuis on craignait sa disparition totale.
+Il a été vu de nouveau (et cette fois photographié, il s"agit d"un mâle adulte) à la fin de l"année 2009 dans le massif montagneux du centre du Sri Lanka.
+Le loris tardigradus nicticeboides est une des vingt-et-une espèces de primates d"Asie incluse entre 2000 et 2020 dans la liste des 25 espèces de primates les plus menacées au monde (inclus dans cette liste en 2004 et 2006). Pour empêcher son extinction et celle d"autres espèces ayant peu de cousins proches, la Zoological Society of London a lancé un programme d"identification et d"aide à destination des créatures uniques les plus vulnérables de la planète.
+Évolutionnairement distinctes et internationalement menacées), ce projet de collecte de fonds a dressé une liste des 100 premiers mammifères possédant des caractéristiques inhabituelles et étant menacés d"extinction.
+Au cours des prochaines années, EGDE espère engager des campagnes en faveur de ces espèces.
+= Braconnés, les loris peuvent être vendus à des touristes ou à des particuliers à travers le monde comme animaux de compagnie exotiques.
+On estime que 30% à 90% des loris braconnés, et placés dans des cages, meurent durant leur transport.
+Une fois adopté, l"animal peut faire l"objet de vidéos présentées comme "attendrissantes", largement diffusées sur internet, dans lesquelles l"animal est mis en situation de détresse sans que son propriétaire en ait parfois conscience.
+En effet, plusieurs vidéos de loris caressés sur le ventre par leurs propriétaires montre un épisode de souffrance pour l"animal: le fait de lever les bras ne constitue pas un signe de plaisir pour le loris, mais un signe de peur.
+En outre, l"animal est souvent placé dans un espace trop petit pour lui et en pleine lumière, alors qu"il est nocturne.
+Ses propriétaires peuvent également lui arracher ses canines à la pince, sans anesthésie, afin de se prévenir de la toxine.
+Les nycticèbes (Nycticebus) forment un genre de primates comprenant plusieurs espèces de loris.
+Ils sont menacés d"extinction et nommés sur la Liste rouge de l"UICN comme vulnérable ou en danger.
+Depuis 2007 ils sont enregistrés dans Annexe I de la CITES.
+La vente des nycticèbes est alors internationalement interdite, mais elle continue.
+Il est le seul primate à être venimeux.
+Lorsqu"il se sent menacé ou qu"il veut attaquer une proie, des glandes situées sur ses coudes sécrètent un poison redoutable qu"il lèche et mélange à sa salive.
+Il inocule ensuite ce poison grâce à ses dents.
+Nycticebus, en référence à son comportement nocturne.
+nuit ", et signifiant " singe ".
+Les pottos forment un genre (Perodicticus) de primates strepsirrhiniens de la famille des Lorisidae.
+Ces deux dernières espèces sont parfois considérées comme des sous-espèces (Perodicticus potto edwardsi et Perodicticus potto ibeanus) de l"unique espèce Perodicticus potto, avec une autre sous-espèce nommée Perodicticus potto stockleyi.
+La création du genre Pseudopotto a été proposée en 1996 à partir de deux squelettes, précédemment identifiés comme Perodicticus, en raison de leurs caractéristiques morphologiques très différentes.
+La place de ce " Faux Potto " fait débat, mais il semblerait qu"une meilleure compréhension des variations au sein des pottos soit nécessaire avant de cautionner la création d"un nouveau genre.
+Les Avahis (Avahi) forment un genre de primates lemuriformes au sein de la famille des Indriidae.
+Comme tous les lémuriens, ils sont endémiques de Madagascar.
+Le genre Avahi était anciennement monotypique avec une seule espèce (Avahi laniger), comprenant une variété orientale et une variété occidentale.
+Celles-ci ont été élevées au rang d"espèces à part entière en 1990 (Avahi laniger et Avahi occidentalis).
+En 2000, une troisième espèce (Avahi unicolor) est décrite à partir d"individus découverts dans la région de la péninsule d"Ampasindava.
+Récemment, plusieurs nouvelles espèces ont été proposées et le statut du genre est actuellement sujet à de nombreuses controverses taxinomiques: 2005: Avahi de Cleese (Avahi cleesei), baptisée en l"honneur de John Cleese, acteur des Monty Python qui a joué un gardien de zoo amoureux des lémuriens dans Créatures féroces en 1997 puis consacré un documentaire à ces animaux l"année suivante.
+Ce taxon pourrait n"être qu"un synonyme de A. occidentalis.
+Avahi de Peyriéras (Avahi peyrierasi) et Avahi méridional (Avahi meridionalis).
+Avahi de Manombo (Avahi ramanantsoavanai), d"abord considéré comme une sous-espèce de A. meridionalis, et Avahi du Betsileo (Avahi betsileo).
+L"autonomie ouvrière est un concept qui postule que pour s"émanciper, le prolétariat doit développer son autonomie par rapport à la sphère du capital.
+Pour les anarcho-syndicalistes et les syndicalistes-révolutionnaires, cette autonomie s"incarne dans le syndicat: c"est l"autonomie par rapport aux partis politiques.
+Pour certains courants léninistes (maoïstes), cette autonomie s"incarne dans le parti: c"est l"autonomie par rapport aux syndicats.
+Pour les conseillistes, cette autonomie s"incarne dans les assemblées ouvrières (appelées aussi " conseils ouvriers "): le prolétariat doit être autonome à la fois par rapport aux partis politiques, mais également par rapport aux syndicats.
+En pratique, l"autonomie ouvrière s"appuie sur l"action directe qui élimine toute instance intermédiaire dans la lutte des classes. À la fin du XIXe siècle, ce courant est incarné par le syndicalisme révolutionnaire de Fernand Pelloutier.
+L’autonomie ouvrière connaît une résurgence, en France et en Italie, après les événements de Mai 68, notamment à travers le courant de l"opéraïsme italien, inspiré par Toni Negri et Asor Rosa et Mario Tronti, et représenté par les organisations Potere Operaio, Lotta continua et Autonomia operaia.
+==Concept== Pour la revue Dissidences: " La notion d’autonomie est une notion récurrente dans la pensée de gauche et dans l’histoire du mouvement ouvrier.
+Déjà au XIXe siècle, l’Autonomie ouvrière pose deux impératifs, seuls moyens de faire naître une volonté révolutionnaire au sein de la classe ouvrière.
+C’est tout d’abord l’autonomie de cette classe par rapport à la sphère du capital, et c"est aussi l’autonomie vis-à-vis des syndicats et des partis politiques.
+Le premier de ces impératifs a pour conséquence la volonté de créer une sphère autonome de la classe ouvrière non régie par les lois du marché, en développant par exemple de nouvelles formes de sociabilités et de solidarité.
+L’application de ces principes donne naissance à une pratique nouvelle: l’action directe.
+Elle élimine toute instance intermédiaire dans la lutte des classes sans emprunter "les voies normales de la démocratie, en faisant appel au parlementarisme, mais à une action qui aura recours à la violence".
+Dans l’histoire du syndicalisme, l’autonomie n’est pas seulement un moment daté du mouvement ouvrier mais aussi un trait culturel qui lui est propre.
+Elle se distingue des formes de la représentation politique et se manifeste à travers " l’auto-organisation des ouvriers ".
+Ses moyens sont des actions spectaculaires comme les manifestations, les grèves, les sabotages et les boycottages ".
+autonomie ouvrière en acte ".
+action directe: le lien paradigmatique est clairement établi ".
+Parlant de l"engagement politique de Simone Weil, l"historien Charles Jacquier précise: " […] l’action directe et l’autonomie ouvrière s’inscrivent dans le meilleur de la tradition ouvrière depuis le début de la révolution industrielle.
+Derrière le concept d’autonomie, que redécouvrent d’une façon ou d’une autre les meilleurs militants ouvriers, il y a l’autonomie comme principe d’action, mais également comme visée du mouvement social.
+L’émancipation des travailleurs devant être l’œuvre des travailleurs eux-mêmes, cela implique que les moyens d’action du mouvement ouvrier soient déterminés en toute indépendance, et que celui-ci ait la capacité politique de jouer son propre jeu sans servir de force d’appoint à d’autres courants dont les visées n’ont rien à voir avec le socialisme ouvrier, y compris et surtout quand ils se réclament abusivement d’une quelconque forme de socialisme.
+…] si l"ensemble du dossier historique relatif à l"autonomie ouvrière est encore mince, comparé à celui rassemblé sur d"autres thèmes, il est sans conteste prometteur, et tend à confirmer qu"il s"est opéré graduellement un mouvement de mûrissement, une véritable autoformation du prolétariat, une prise de conscience de son potentiel de subversion, de sa puissance.
+Ce qui convainc celui-ci, au moins à certaines occasions, que sa situation objective lui permet de concevoir et de mettre sur pied un projet social qui ne soit pas un retour à la situation antérieure, ou à une autre forme de système d"exploitation: un projet qui vise moins à regarder vers le passé qu"à prendre en compte les acquis et possibilités ouverts par l"impressionnant développement de la société industrielle.
+À cet égard, l"autonomie ouvrière est la forme la plus haute de la lutte des classes, sa vérité même: le lieu social où cette lutte n"est plus seulement un instrument de protection des opprimés, ou un moyen de faire avancer le capitalisme, mais le refus en acte de la société de classe ".
+En 1848, dans le Manifeste du Parti communiste, Karl Marx définit le mouvement ouvrier comme " le mouvement autonome de l"immense majorité dans l"intérêt de l’immense majorité ".
+qu’il " ait conscience de lui-même, de sa dignité, de sa valeur, de la place qu’il occupe dans la société, du rôle qu’il remplit, des fonctions auxquelles il a droit de prétendre, des intérêts qu’il représente ou personnifie ", que par conséquent il " affirme son idée, c’est-à-dire qu’il sache se représenter par l’entendement, traduire par la parole, expliquer par la raison, dans son principe et ses conséquences, la loi de son être " et " que de cette idée, enfin, posée comme profession de foi, il puisse, selon le besoin et la diversité des circonstances, déduire toujours des conclusions pratiques ". Aussi bien Marx que Proudhon ont été les témoins de l’influence de la bourgeoisie radicale dans les rangs ouvriers et essayent de faire en sorte que le prolétariat se sépare d’elle politiquement.
+De 1873 à 1906, les partis politiques, en France, n’eurent pour unique préoccupation, que de placer sous leur tutelle les syndicats, tandis que ceux-ci surtout sous l’influence de Pelloutier, de Merrheim, de Griffuelhes, mirent tout en œuvre pour affirmer leur indépendance et la conserver.
+à la suite de la déclaration de la Première Guerre mondiale, différents courants se réclament de l"autonomie ouvrière dont les anarcho-syndicalistes.
+Au début des années 1970, des militants issus de courants marxistes ouvriéristes italiens (opéraïsme) s"en revendiquent à nouveau, ainsi que certains secteurs du Mouvement autonome en France.
+Des courants se rattachant à la tradition du communisme de conseils (souvent désignés par le terme " ultra-gauche ") s"en réclament également dans les années 1970-80. Durant cette période, l"autonomie ouvrière se manifeste notamment par la constitution de groupes de travailleurs organisés en France.
+Cette première prise de positions conduit à un autre texte signé par 7 délégués du personnel solidaires de l"attitude de cette militante.
+Autonomie ouvrière ", d"abord en tant que " fraction " à l"intérieur de la section CFDT de la SG à l"occasion d"une Assemblée générale de la section syndicale.
+Le genre Microcebus, les microcèbes, regroupe des primates lémuriformes parmi les plus petites espèces de lémuriens.
+Certaines des espèces du genre portent également ce nom vernaculaire.
+== Ils sont les plus petits des lémuriens au monde: ils mesurent 12 cm sans la queue, qui elle mesure 15 cm.
+Ils pèsent au maximum 90 grammes.
+Leurs gros yeux possèdent une rétine hypersensible et leur ouïe est excellente.
+Ils chassent généralement seuls la nuit et se nourrissent d"insectes (scarabées etc.), de fruits, de miel et de nectar qu"ils trouvent dans les arbres ou au sol.
+Durant la journée, les femelles de certaines espèces comme le microcèbe mignon restent en petits groupes dans des arbres creux ou des nids de feuilles mais elles fourragent en solitaire.
+Le microcèbe produit probablement de 3 à 6 jeunes pendant l"année qui suit sa naissance, et continue à se reproduire à ce rythme pendant les quelque quinze années que dure sa vie.
+Ces animaux sont les plus petits primates connus.
+Les naturalistes ont d"abord pensé qu"ils étaient la forme survivante la plus archaïques de tous les primates.
+Cette évolution pourrait dans le monde des mammifères être récente (relativement aux temps géologiques et à l"histoire du vivant.
+Cheirogaleus, le Lémur nain, est un genre de primates.
+Jusqu"en 2000 on distinguait deux espèces.
+D"après une étude se basant sur des analyses génétiques publiée en 2014 le genre serait en réalité composé de dix-huit espèces.
+La valeur d"usage, dans un contexte économique, est la valeur des avantages économiques futurs attendus de l"utilisation d"un actif.
+Plus généralement, il s"agit de la valeur attribuée à l"utilisation réelle ou potentielle d"un bien, d"un service ou d"une ressource (ressource naturelle, ressource humaine).
+== Historique == La notion de valeur économique a évolué au cours du temps, au fur et à mesure qu"on a précisé les différents aspects de cette notion: gratuité ou coût des intrants, prix sur un marché, rentabilité, profit, besoin, utilité et utilité marginale, valeur travail, valeur d"échange, etc.
+Cette notion, évoquée par Aristote, est construite par opposition à la notion de valeur d"échange.
+La valeur d"usage est caractéristique d"un individu ou d"un groupe technique comme une entreprise, tandis que la valeur d"échange dépend des autres et de la valeur d"usage (différente) ou intrinsèque qu"ils peuvent accorder à la même chose.
+tandis que l"usage peut aussi impliquer un échange, en amont (achat de farine) ou en aval (vente de pain).
+Adam Smith illustre cette opposition au travers du Paradoxe de l"eau et du diamant.
+Condillac parallèlement montre le côté subjectif de la valeur.
+La valeur d"usage dépend de l"utilisateur et des circonstances, en fonction de ses capacités physiques, de ses connaissances, de son souhait présent, de ses anticipations futures, de sa situation, de son organisation (dans le cas d"un groupe), du temps dont il dispose ou disposera pour utiliser un bien ou un service La valeur d"usage tient également compte des usages productifs que l"utilisateur doit, veut ou peut faire: cela met en place, en fonction des processus disponibles, des " chaînes de valeur d"usage " (la valeur d"usage du pain détermine celle de la farine et des autres facteurs de production, puis celle du moulin).
+dans la mesure où les processus de production sont caractéristiques de la société (capacités techniques, connaissances, état des ressources et des besoins, etc.), on pourrait imaginer qu"il existe une valeur d"usage objective, et qu"il serait possible de la déterminer scientifiquement.
+Même si chaque individu a, au départ, sa propre valeur d"usage, il pourrait être ainsi possible de construire une valeur d"usage collective. Karl Marx assimile les deux notions d"utilité et de valeur d"usage: Par utilité, il faut donc tout simplement comprendre usage.
+Par exemple, une pomme et un stylo n"ont pas le même usage.
+L"une permet de se nourrir alors que l"autre permet d"écrire.
+La valeur d"usage est l"un de ces aspects de la valeur, historiquement important, même si la notion a perdu de son lustre avec le développement des autres aspects et spécialement depuis le marginalisme.
+Les biens et services fournis par le marché ont une valeur d’échange déterminée par le marché.
+Cette valeur d’échange présuppose que le produit possède une valeur d’usage (non mesurable) pour l’acheteur.
+Les biens et services fournis par le marché ne sont pas les seuls à avoir pour les individus une valeur d’usage.
+Des productions non monétaires comme les productions domestiques ont une valeur d’usage.
+Des productions socialement utiles fournies par le bénévolat l’ont également.
+Il en est de même pour les biens et services créés par une décision collective tels que l’éducation ou les services publics non marchands.
+Une controverse existe concernant les biens et services naturels qui ont une valeur d’usage.
+Les économistes néoclassiques pensent qu’ils ont une valeur économique intrinsèque et qu’il suffit de créer un marché pour la révéler dès lors que des droits de propriété sur la nature seraient instaurés.
+Pour les tenants de l’écologie profonde, les biens et services naturels appartiennent à un autre registre que l’économie.
+Ils contribuent à la préservation des équilibres des écosystèmes.
+Marie de Nicolaÿ, marquis de Goussainville, est un magistrat français né le à Paris où il est mort guillotiné le.
+Il est conseiller du roi en tous ses conseils et premier président de la Chambre des comptes.
+= Issu de la famille de Nicolaÿ, il est le fils de Aymar Jean de Nicolaÿ, marquis de Goussainville, seigneur d"Osny, premier président de la Chambre des comptes de Paris, et de Madeleine de Vintimille du Luc.
+Il commence sa carrière de magistrat en 1766, à dix-neuf ans, comme conseiller au Parlement de Paris.
+Il est reçu le 25 avril 1768 comme premier président de la Chambre des comptes de Paris en survivance de son père.
+Lorsque ce dernier démissionne, en 1773, il lui succède dans sa charge.
+Sa prise de fonctions coïncide avec la suppression des parlements.
+Pour ne pas imiter l"exemple des parlementaires, il s"efforce d"éviter les tensions entre sa juridiction et le pouvoir royal en restreignant, en particulier, la pratique du droit de remontrance.
+Le 18 décembre 1788, il est élu au deuxième fauteuil de l"Académie Française, où il succède au marquis de Chastellux.
+Il est reçu le 12 mars 1789 par Claude-Carloman de Rulhière.
+Dans son discours de réception, l"éloge qu"il fait de Louis XVI suscite les murmures du public.
+Réputé pour son talent d"orateur, il est élu en 1789 député de la Noblesse de Paris aux Etats-généraux, mais refuse son élection.
+Le 30 mai 1789, il est nommé par Louis XVI chancelier-garde des sceaux des Ordres du Roi, jusqu"à la suppression de l"Ordre du Saint-Esprit, en 1791.
+A l"automne 1789, il intervient auprès de l"Assemblée constituante pour obtenir que les prérogatives de sa juridiction soient maintenues, voire accrues, mais ne peut empêcher qu"elle soit supprimée, comme les autres cours souveraines de la Monarchie.
+Il la préside jusqu"à sa dernière session, le 19 septembre 1791.
+Il est le dernier à occuper cette charge de premier président, que sa famille tenait depuis deux siècles.
+Il se retire alors dans son château de Courances, où sa proximité avec la famille royale l"expose à la surveillance et aux vexations de l"administration révolutionnaire.
+Arrêté, il est condamné à mort comme " ennemi du peuple " et guillotiné pendant la Terreur, en 1794.
+Nicolaÿ convaincu de s"être rendu l"ennemi du peuple en conspirant contre sa liberté et sa sûreté, en provoquant, par la révolte des prisons l"assassinat et la dissolution de la représentation nationale, etc. a été condamné à mort (19 messidor).
+Il est guillotiné quelques jours après son frère Aymar Charles François de Nicolaÿ, premier président du Grand-Conseil, et quelques jours aussi après l"aîné de ses fils.
+Franc-maçon, il fut présent comme visiteur à l"allumage des feux de la loge parisienne "La Candeur" le 22 octobre 1775.
+Il habitait le château de Courances et, à Paris, l"ancien hôtel de Chaulnes, place royale, aujourd"hui place des Vosges.
+Elle lui apporte le domaine de Courances, où ils font faire quelques aménagements.
+Ce domaine passe après eux au plus jeune de leurs fils, Théodore.
+Elle est inhumée à Courances.
+Galagoides est un genre de primates lorisiformes qui ne fait pas encore consensus parmi les primatologues.
+== D"après Bearder et al.
+(1995), ce genre contient les espèces de galagos du Galago demidovii, Galago thomasi, Galagoides orinus et Galagoides zanzibaricus.
+Toutefois, Groves (2001) puis Delpero et al.
+(2000) considérèrent que la modification taxinomique était prématurée, et que la position systématique de ces espèces n"était pas résolue de manière satisfaisante.
+Otolemur est un genre de primates vivant en Afrique.
+Ce sont des mammifères de petite taille.
+Leurs pattes postérieures sont plus longues que les pattes antérieures.
+Leurs oreilles sont larges et mobiles.
+Leur queue est très longue.
+Ils se déplacent rapidement de branche en branche.
+le dans le, est un poète, romancier et dramaturge français.
+== Biographie == Né le en Algérie où son père est chirurgien militaire à la garnison de Médéa, Jean Richepin part vivre en Picardie en 1852 à l"âge de trois ans, à Ohis en Thiérache, dans l"Aisne, département dont son père est originaire.
+Dans sa jeunesse, ce poète turbulent a une réputation de " fort en thème.
+" qui lui permet de faire de brillantes études secondaires d"abord au lycée de Douai, puis au lycée Charlemagne à Paris. Par la suite, en 1875, il fonde avec Raoul Ponchon et Maurice Bouchor le Groupe des Vivants, petit cénacle poétique qui se réunissait au Quartier latin et auquel viendra se rallier, plus tard, le poète Tancrède Martel.
+Fortement inspiré par les œuvres de Petrus Borel, Baudelaire et Jules Vallès, qu"il considérait comme le réfractaire par excellence, il se décide à rejeter le joug des conventions sociales et culturelles, à célébrer l’instinct.
+Vantant, non sans humour, sa force physique, sa virilité, sa prétendue hérédité bohémienne, il se crée une biographie imaginaire et riche en couleurs.
+Jean Richepin avec La Chanson des gueux, parue fin mai-début juin et qui vaut immédiatement (juillet-août) à son auteur un procès pour outrage aux bonnes mœurs: le recueil poétique est saisi, des passages et des poèmes sont censurés et le poète est condamné à une amende, à la privation de ses droits civils et politiques et même à un mois de prison à Sainte-Pélagie, ce qui va contribuer à sa notoriété.
+Le recueil est republié en 1881 sous une forme très différente dite "définitive" chez Dreyfous, mais il y aura bien d"autres éditions jusqu"à aujourd"hui, dont une "nouvelle édition" à partir de 1890-1891 à la Bibliothèque-Charpentier et une édition d"art dite " intégrale " en 1910 chez Édouard Pelletan (illustrations de Steinlen).
+"Mais faut croir" que ça doit pas s"dire, / Puisque, pour s"êt" fait mon écho, / On l"a fourré dans la tir"lire / Avec les pègres d" Pélago" dans le poème "Voyou".
+L"apparition du naturalisme lui fait découvrir, après sa libération, de nouveaux horizons, mais si, dans ses Caresses (1877), il emploie un langage cru, argotique, populaire, l"étalage de sensualité affectée, souvent grotesque ou vulgaire, laisse trop facilement transparaître son désir de scandaliser la bourgeoisie, ce qui vaut au recueil d"être considéré comme manquant de sincérité poétique.
+Le matérialisme grandiloquent et le nihilisme fanfaron des Blasphèmes (1884) lui valent le surnom de " Lucrèce de foire ".
+En 1890 il se rend en Savoie à Aix-les-Bains et au belvédère de la Chambotte.
+=== L"infatigable === Dès 1873, il avait fait avec L"Étoile des débuts simultanés d"acteur et de dramaturge.
+Il paraît encore en 1883 aux côtés de Sarah Bernhardt dans le premier rôle de son drame, Nana-Sahib, qui se heurte à une semi-indifférence du public.
+Mais, à force de persévérance, il connaît un véritable succès théâtral avec Le Chemineau en 1897.
+Il collabore de plus activement au Gil Blas et publie plusieurs romans très populaires, tels La Glu (1881) et Miarka, la fille à l"ourse (1883).
+Voyageur invétéré, on le voit souvent à Londres, ou parcourant des contrées plus ou moins éloignées, l"Italie, l"Espagne, l"Allemagne, la Scandinavie, l"Afrique du Nord, où il ne cherche pas plus à rencontrer des personnalités littéraires que des espaces " exotiques ", le grand air, le nouveau enfin.
+Le, son élection, en remplacement d’André Theuriet, à l"Académie française.
+Jean Richepin écrit jusqu"à la fin de sa vie.
+Il collabore à La Bonne Chanson, revue du foyer, littéraire et musicale, dirigée par Théodore Botrel, et on voit paraître en 1922 et 1923 encore deux recueils de vers, Les Glas et Interludes.
+Il s"était tout d"abord imposé par une remarquable truculence verbale.
+Il était d"un caractère violent, exalté et romantique, d"un romantisme dont il ne retint que la " parure ", le pittoresque et surtout la recherche de mots nouveaux.
+C"était là ce que l"on pourrait appeler le " domaine " de Richepin, maître incontestable de son métier poétique et fort de sa culture de normalien lettré.
+Mais, victime de sa prodigieuse facilité à trouver des mots et des images, ce révolté est surtout considéré de nos jours comme un " très grand rhétoricien ".
+le, mais ne sera pas réélu le.
+Lors des élections législatives de 1914, Richepin est le candidat de l"Alliance démocratique et de la Fédération des gauches dans la première circonscription de Vervins.
+Au terme d"une campagne très rude, il obtient mais ne parvient pas à mettre en ballotage le député radical-socialiste sortant, Pascal Ceccaldi, réélu au premier tour de scrutin avec.
+Jean Richepin est enterré à Pléneuf-Val-André, où il venait souvent passer des vacances dites " bretonnes " avec Raoul Ponchon, qui reposera à ses côtés en 1937.
+Jacques Richepin (1880-1946), poète, auteur de chansons et directeur de théâtre, époux de la comédienne Cora Laparcerie, François-Denis Richepin, dit Tiarko Richepin (1884-1973), compositeur d"opérettes.
+Sacha Richepin (née en 1892, et morte le à Paris, à 14 ans) Divorcé, il a épousé en secondes noces, le à la mairie du arrondissement de Paris, Marianne Emanuele Justine Stempowska (née le à Lamberg, en Autriche et morte en 1953).
+== Distinctions ==.
+Une rue de Paris porte son nom, non loin de l"immeuble où il est mort.
+Des rues de Châteauroux, de Dinard et de Rennes, Noisy-le-Grand, d"Ermont portent son nom.
+Une avenue de Nice porte son nom.
+Un boulevard de Douarnenez porte son nom.
+Des places à Caudéran et à Sevran portent son nom.
+Des impasses à Quimper et à Niort portent son nom.
+Une école porte son nom au Nouvion-en-Thiérache.
+Une rue et un collège portent son nom à Pléneuf-Val-André.
+Un Institut Médico-Educatif Jean Richepin à Noisy-le-Grand.
+Les poèmes Chanson des cloches de baptême (Les Philistins) et Les oiseaux de passage ont été interprétés par Georges Brassens.
+Une rue et une maison des associations de Clermont-Ferrand portent son nom.
+= De La Chanson des Gueux (première édition de mai 1876 avant la censure de juillet-août): Selon la formule du même Léon Bloy, Richepin était la chrysalide du bourgeois vertueux.
+=== Le Calepin d"Amour de la Brinvilliers, de Paul Olivier, Paris Librairie Molière.
+=== Le roman La Glu a été adapté au cinéma en par Albert Capellani, en par Henri Fescourt et en par Jean Choux.
+film muet de Louis Mercanton (1920).
+Miarka, la fille à l"ourse film de Jean Choux (1937), musique de Arthur Honegger.
+Dans le film des Quatre Cents Coups (1959) de François Truffaut, le héros doit apprendre le poème Épitaphe pour un lièvre de Richepin.
+a composé trois mélodies (dans son premier cahier) sur des poèmes de Richepin: En ramant, Larmes, Nuageries.
+César Cui a composé un recueil (op.
+et une adaptation lyrique du Flibustier créée à Paris à l"Opéra-Comique en 1894.
+La Sulamite, scène lyrique pour mezzo-soprano et chœur de femmes en 1885, texte de Jean Richepin.
+Charles Gounod a mis en musique la Chanson de la Glu en 1883 chantée par Yvette Guilbert.
+Xavier Leroux a tiré un drame lyrique du Chemineau créé à l"Opéra-Comique en 1907.
+Gabriel Dupont a composé une adaptation lyrique de La Glu créée à Nice en 1910.
+Gabriel Fauré a composé deux mélodies (op.
+Alfred Bruneau a composé la mélodie Soirée sur un poème de Richepin.
+sur un poème de Richepin Louis Vierne a composé le recueil Le Poème de l"amour op.
+48 sur 15 poèmes extraits du livre Les Caresses.
+Marie Jaëll a composé le cycle La Mer, 6 poèmes de Jean Richepin.
+Élégie ", la première de ses 8 Études pour Salon pour flûte seule de 1891.
+Georges Hüe, Paul & Lucien Hillemacher, Alexandre Georges,, Frederick Delius, Florent Schmitt, Ernest Cabaner, Gabriel Dupont, Ernest Chausson, Gabriel Pierné, Ange Flégier, Camille Erlanger, Auguste Chapuis, André Messager, Nikolai Sokolov ont tous écrit des mélodies sur des poèmes de Jean Richepin.
+a mis en musique et interprété deux textes de Richepin: Les Oiseaux de passage et Les Philistins (titre original: Chanson des cloches de baptême).
+Jean-Michel Piton a mis en musique 24 titres de La Chanson des gueux en 1991, présentés dans un tour de chant, De l"hiver à l"hiver.
+il a aussi produit pour FR3 une dramatique de 52 min sur le sujet, avec Jean-Marie Koltès, Nicole Mouton, Pierre Blondé et lui-même.
+Marc Madiot, né le à Renazé (Mayenne), est un coureur cycliste et dirigeant d"équipe cycliste français.
+Coureur professionnel de 1980 à 1994, il a notamment remporté deux fois Paris-Roubaix, en 1985 et 1991.
+La Française des jeux devenue par la suite FDJ. fr, puis Groupama-FDJ, qu"il dirige.
+Son frère cadet, Yvon Madiot, a également été coureur cycliste professionnel et est directeur sportif au sein de l"équipe Groupama-FDJ.
+De 2008 à 2020, il est président de la Ligue nationale de cyclisme (LNC).
+=== Durant sa carrière de cycliste amateur, Marc Madiot remporte notamment le Paris-Roubaix amateurs en 1979.
+En 1980, il participe à la course en ligne des Jeux olympiques, à Moscou, et en prend la neuvième place.
+Il devient coureur professionnel peu après ces Jeux olympiques, à la fin du mois d"août 1980, au sein de l"équipe Renault.
+Cette dernière est dirigée par Cyrille Guimard et a pour leader Bernard Hinault.
+Il obtient ses premières victoires professionnelles l"année suivante, en remportant une étape et le classement général du Tour du Limousin.
+En 1982, il est champion de France de cyclo-cross et est équipier de Bernard Hinault lors de son doublé Tour d"Italie-Tour de France.
+Il se classe et de ces deux courses.
+En 1983, Hinault déclare forfait pour le Tour de France à cause d"une tendinite au genou droit.
+En son absence, Laurent Fignon est désigné leader de l"équipe Renault.
+Il remporte la course et Marc Madiot termine huitième, son meilleur classement sur un Tour de France.
+En 1984, il est équipier de Fignon lors de sa deuxième victoire sur le Tour de France.
+Bernard Hinault, qui a quitté Renault pour l"équipe La Vie claire, est deuxième.
+Madiot remporte la deuxième étape à Louvroil.
+En avril 1985, Marc Madiot remporte son premier Paris-Roubaix.
+Il arrive seul au vélodrome de Roubaix, avec près de deux minutes d"avance sur son coéquipier Bruno Wojtinek, deuxième. À la fin de l"année 1985, la régie Renault met fin à son engagement dans le cyclisme.
+Cyrille Guimard et Laurent Fignon créent leur propre société qui salarie les coureurs et est financée par Système U, qui donne son nom à l"équipe en 1986.
+Marc Madiot en est membre.
+Il se fracture le col du fémur cette année-là.
+En 1987, il remporte le championnat de France sur route et le Tour de la Communauté européenne.
+En 1988, Marc et Yvon Madiot sont recrutés par l"équipe Toshiba, son manager général Bernard Tapie ayant réussi à les convaincre de rompre leur contrat, ce qui entraîne une procédure aux prud"hommes.
+Il ne remporte pas de course durant cette saison et se classe deuxième du championnat de France.
+En 1989, la Fédération internationale de cyclisme professionnel crée la Coupe du monde de cyclisme sur route, calendrier de douze classiques donnant lieu à un classement aux points.
+Marc Madiot se classe dixième de cette première édition en se classant parmi les dix premiers de quatre courses: sixième de Paris-Roubaix, septième de l"Amstel Gold Race, huitième du Grand Prix des Amériques et du Championnat de Zurich.
+Il connaît une année 1990 difficile, marquée par une tendinite, un deuil familial.
+Souffrant d"un virus, il doit renoncer au Tour de France.
+En 1991, Marc Madiot rejoint avec son frère l"équipe RMO.
+Il remporte cette année-là son deuxième Paris-Roubaix.
+Alors qu"il se trouve dans un groupe en tête de course avec quatre autres coureurs, il attaque seul au carrefour de l"Arbre à une quinzaine de kilomètres de l"arrivée.
+Il arrive seul au vélodrome de Roubaix avec plus d"une minute d"avance sur ses poursuivants.
+Il se fracture le coccyx en avril lors des Trois Jours de La Panne et manque les classiques Gand-Wevelgem et Paris-Roubaix.
+En juillet, l"équipe Subaru ne participe pas au Tour de France, après avoir décliné la proposition de l"organisation de convier une équipe mixte, formée de cinq coureurs de l"équipe française Chazal et de quatre coureurs de Subaru.
+En 1994, les frères Madiot rejoignent l"" équipe promotionnelle " Catavana-AS Corbeil-Essonnes.
+Ils apportent à l"AS Corbeil-Essonnes son principal sponsor, Catavana, qui lui permet de devenir une équipe professionnelle.
+L"Irlandais Sean Kelly les rejoint en mars.
+L"équipe obtient cependant de maigres résultats: au moment des sélections pour le Tour de France, elle ne compte que trois victoires dans des courses open, et est à la du classement des équipes professionnelles.
+Elle n"est par conséquent pas retenue par la Société du Tour de France pour participer à sa course.
+À la suite de cette annonce, le sponsor Catavana décide de mettre fin à son financement dès la fin du mois de juin, avant de se raviser.
+Les frères Madiot mettent fin à leur carrière cycliste à la fin de cette saison, comme Sean Kelly.
+La Française des jeux, qu"il dirige.
+Entre 2008 et 2020, il est président de la Ligue nationale de cyclisme (LNC).
+Il quitte cette fonction le, après douze années de présidence.
+Son frère cadet, Yvon Madiot, a également été coureur cycliste professionnel et est directeur sportif au sein de l"équipe La Française de Jeux.
+=== En 1987, Marc Madiot débat avec Jeannie Longo sur le plateau de l"émission À chacun son tour.
+Il y a des sports qui sont masculins, il y a des sports qui sont féminins.
+Voir une femme danser pour moi c"est très joli, voir une femme jouer au football, c"est moche, et je le dis.
+Voir une femme sur un vélo c"est moche.
+Non mais c"est vrai, si elles veulent faire du vélo, c"est leur problème, c"est pas le mien.
+Je regarderai le cyclisme féminin le jour où elles mettront des maillots un peu plus jolis, des cuissards un peu plus jolis.
+Vous, vous êtes moche je suis désolé!
+Interrogé en 2015 sur ces propos, il répond: le cyclisme féminin a su évoluer, dans le bon sens.
+== Coureur, Marc Madiot dit avoir connu " la fin des amphétamines, époque beaucoup moins dangereuse que les années 1990 et 2000 ".
+Comme nombre de coureurs, il a reconnu avoir fait usage d"amphétamines lors des critériums mais n’a jamais été contrôlé positif.
+Il reconnaît au sujet des corticoïdes qu"on en prend tous à un moment donné dans sa vie pour se soigner.
+Et n"oublions pas qu"à l"époque, ils n"étaient ni contrôlés, ni interdits non plus.
+Il reconnaît également qu"il n"avait pas l"impression de se doper car on respectait les règles de l"époque.
+Directeur sportif de l"équipe FDJ depuis 20 ans, son attitude sur le dopage a été ambivalente: il déclare aux enquêteurs de l"affaire Festina: Je ne voulais pas savoir si mes coureurs utilisaient ou non l"EPO, l"essentiel était qu"ils ne se fassent pas prendre. Après l"affaire Festina en 1998, Marc Madiot s’est engagé pour un cyclisme sans dopage (1998, création de la Charte des Sponsors).
+Son équipe est membre actif de la première heure du Mouvement pour un cyclisme crédible (MPCC).
+Son engagement antidopage s’est aussi matérialisé par les recrutements en 1999 du docteur Gérard Guillaume et de Frédéric Grappe dont la mission est de rationaliser les méthodes d’entrainement.
+Pour lever les doutes sur les suspicions de dopage dont font l"objet beaucoup des stars cyclistes actuelles, il est l"un de ceux qui réclament davantage de contrôles contre le dopage et même la suspension à vie des tricheurs.

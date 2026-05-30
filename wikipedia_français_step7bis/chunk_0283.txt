@@ -1,0 +1,988 @@
+\times H^1(\Omega), et b(.
+) est une forme linéaire sur \displaystyle H^1(\Omega).
+Il y a diverses méthodes pour la résolution numérique.
+La méthode de relaxation, un algorithme itératif, est un exemple.
+Les méthodes basées sur les transformées de Fourier sont presque toujours utilisées en gravitation universelle.
+En 1812, Poisson découvrit que cette équation n’est valide que hors d’un solide.
+Les deux équations ont leurs équivalents en analyse vectorielle.
+est une fonction prescrite sur une ligne circulaire, qui définit les conditions aux limites de la fonction requise φ de l’équation de Laplace.
+L’accent aigu est un diacritique de l’alphabet latin, de l"alphabet grec, de l’alphabet cyrillique ou d’autres alphabets, hérité de l"accent aigu grec ou de l"apex latin.
+En français, l’accent aigu est placé sur la lettre e (" é ") pour distinguer le phonème au timbre fermé du phonème.
+On le rencontre exceptionnellement sur e ouvert () dans les verbes à sujet inversé (aimé-je), dans quelques formes verbales (je protégerai) et dans certains mots comme allégement, événement, piétement (prononcés allègement, évènement, piètement).
+Ou pour le son à retrouver à côté d"une voyelle considérée donc comme muette.
+L’arrêté du et les rectifications de 1990 autorisent en revanche l’accent grave au lieu de l’accent aigu dans les cas où la prononciation fait entendre un e ouvert: évènement, je protègerai, aimè-je. L’accent aigu fait ses premières apparitions en français au XVIe siècle, proposé par Geoffroy Tory dans Champ fleury en 1529.
+On trouve en espagnol l’accent aigu sur ses 5 voyelles:,,,,.
+Il indique les accents toniques " irréguliers " par rapport à la structure accentuelle courante.
+explication "), típico (" typique ").
+Il permet en outre de distinguer des homophones, notamment les pronoms interrogatif et exclamatif (accentués) du pronom relatif (non accentué).
+usage diacritique.
+Par exemple: ¿Qué dice?: " Que dit-il?
+Ce qu"il dit ". Parmi les autres cas se nombrent te (pronom réflexif " te ") et té (" thé "), se (pronom réflexif " se ") et sé (" sois " ou " je sais "), et mas (" mais ") et más (" plus ").
+On trouve en portugais l’accent aigu sur ses cinq voyelles:,,,, (cágado, égua, fístula, óculos, músculo).
+En italien, normalement une forme d"accent est obligatoire si la voyelle accentuée est la dernière lettre du mot, sinon on ne l"utilise pratiquement pas.
+sur a on ne peut avoir que l"accent grave.
+cependant, il n’est habituellement pas marqué à l’écrit.
+L’accent aigu sert à indiquer l’accent tonique, principalement dans les dictionnaires et les manuels de russe pour les étrangers, et exceptionnellement pour marquer l"accent lorsque le contexte ne permet pas de trancher (бо́льшие " plus grands " face à больши́е " grands ").
+Ce caractère n"est pas présent sur les claviers informatiques.
+==== L’accent tonique en néerlandais est lexical mais n’est pas habituellement marqué à l’écrit.
+lorsqu’il doit être distinguer de l’article indéfini " (prononcé, " un ").
+Avant 1996, l’accent tonique pouvait être marqué avec l’accent aigu sur les voyelles longues et l’accent grave sur les voyelles courtes, deux fois sur les lettres doublées mais parfois aussi sur les deux premières lettres de voyelles composées de plusieurs lettres.
+Dans les règles d’orthographe de l’Union de la langue néerlandaise de 1996 et de 2005, adoptées officiellement en Belgique et aux Pays-Bas, l’accent aigu est le signe de l’accent tonique et s’utilise aussi bien sur les voyelles longues que les voyelles courtes, sur les deux premières lettres des voyelles écritent avec plus de deux lettres (excepté souvent pour le digramme ij pour des raisons techniques).
+Placé sur et, il prend la forme d’un double accent aigu (, ).
+En tchèque et en slovaque, l’accent aigu apparaît sur les voyelles,,,, et pour indiquer que ces voyelles sont longues.
+= Dans l’écriture vietnamienne quôc ngu, l’accent aigu est appelé " sắc " et indique une intonation montante.
+En hanyu pinyin, l’accent aigu indique un ton montant:,,,,,. Dans le bopomofo, l’accent aigu est utilisé pour indiquer le second ton.
+Il est placé à la droite de la lettre, par exemple ㄇㄚˊ, transcrit má en hanyu pinyin.
+= Sur tout symbole de voyelle (ou de consonne vocalisée), il indique un tonème de registre haut. Avant la convention de Kiel de 1989, l’accent aigu avait d’autre fonctions dans l’alphabet phonétique internationale.
+La lettre accent aigu était utilisée pour indiquer le ton haut montant (usage emprunté à la dialectologie suédoise), elle précédait la syllabe, par exemple [], comme alternative à l’accent aigu au-dessus de la voyelle, par exemple [].
+La lettre accent aigu en indice était utilisée pour indiquer le ton bas montant, par exemple [], comme alternative à l’accent aigu sous la voyelle, par exemple [].
+Ces notations sont obsolètes.
+Le ton haut montant est indiqué à l’aide des barres de ton ou, par exemple [], ou du diacritique macron-aigu, par exemple [].
+En biélorusse lacinka, l"accent aigu sert, tout comme pour le polonais, à indiquer une palatalisation: ń correspond à ć correspond à en cyrillique, ś correspond à en cyrillique et ź correspond à.
+==== Same skolt ==== La lettre modificative accent aigu, ou alternativement la lettre modificative prime ou le symbole ASCII accent aigu, est utilisé dans l’écriture du same skolt pour indiquer la palatalisation d’une voyelle et est placée après la lettre de cette voyelle.
+= Dans l’écriture latine du serbo-croate, la lettre Ć représente le son.
+pour écrire un Ć majuscule.
+ASCII ne contient pas de lettre accentuée.
+Lorsque c"est le seul codage disponible, certains simulent l"accent aigu en plaçant une apostrophe derrière la lettre: par exemple en écrivant " e"te" " pour " été ".
+C"est d"ailleurs cette solution qui a été retenue pour le VIQR (codage vietnamien).
+Les Jeux olympiques d"hiver de 1928, officiellement connus comme les Jeux olympiques d"hiver, ont lieu à Saint-Moritz en Suisse, du 11 au.
+Ce sont les seuls Jeux olympiques d"hiver avant la Seconde Guerre mondiale à ne pas être organisés dans le même pays que les Jeux olympiques d"été, qui se déroulent la même année à Amsterdam, aux Pays-Bas.
+Ces Jeux sont marqués par des températures exceptionnellement chaudes pour la saison, qui atteignent 25 degrés.
+Cela perturbe beaucoup d"épreuves.
+Le, la course de patinage de vitesse de 10000 mètres est annulée à cause des mauvaises conditions de la glace.
+Aucune compétition ne peut être disputée le lendemain à cause de la pluie et de la température qui est de 10 degrés.
+Cela entraîne de nombreux changements au programme des jours suivants.
+Les Jeux rassemblent 464 athlètes de 25 pays, dont 9 participent pour la première fois aux Jeux olympiques d"hiver.
+En plus des quatre sports et des quatorze épreuves officiels, deux sports de démonstration sont disputés: la patrouille militaire, devenue plus tard le biathlon, et le ski jöring, dont c"est la seule apparition aux Jeux olympiques à ce jour.
+Les athlètes les plus médaillés de ces Jeux sont, avec deux médailles d"or chacun, le fondeur norvégien Johan Grøttumsbråten et le patineur finlandais Clas Thunberg, ainsi que le patineur norvégien Bernt Evensen, qui obtient une médaille de chaque métal.
+Les athlètes féminines, au nombre de 26, ne participent qu"à la compétition de patinage artistique.
+Les Jeux olympiques d"hiver se déroulent une seconde fois à Saint-Moritz en 1948.
+= D"après les règles en vigueur, le pays hôte des Jeux d"été peut, si son territoire le permet, organiser aussi les Jeux d"hiver.
+qui accueillent les Jeux olympiques d"été de 1928, ne peuvent pas organiser les Jeux d"hiver pour des raisons géographiques: il n"y a pas de montagnes dans ce pays.
+Ils doivent avoir lieu la même année que les Jeux d"été.
+Bien que la délégation norvégienne ait été la meilleure aux Jeux de 1924, les représentants norvégiens à Prague doutent de la nécessité d"organiser de tels Jeux, puisque le Nord dispose déjà d"un évènement de sports d"hiver organisés régulièrement et ouvert à toutes les nations.
+Ils font allusion aux Jeux nordiques.
+Le président du CIO Henri de Baillet-Latour répond que les sports d"hiver ne doivent pas rester exclusivement entre les mains des Pays nordiques.
+Le CIO attribue alors les Jeux à la Suisse.
+Le COS désigne aussi un comité exécutif composé de personnalités suisses du monde du sport pour organiser les Jeux.
+Pour bien partager le travail, des commissions sont formées, par exemple des commissions techniques, qui s"occupent de chaque discipline sportive, une commission des finances et une commission administrative et des logements.
+Les présidents des commissions font partie du comité exécutif.
+Le Parlement a accepté une subvention de 100000 francs suisses au COS, à condition que 40 % de l"argent soit utilisé pour l"organisation des Jeux et que les 60 % restants soit pour la participation de l"équipe suisse aux Jeux de Saint-Moritz et d"Amsterdam.
+Le Conseil fédéral décide de ne pas éditer de timbres commémoratifs.
+Le reste des coûts est payé par la municipalité de Saint-Moritz et le canton des Grisons.
+=== Presse === Le centre de presse se trouve dans l"hôtel Victoria Palace.
+330 journalistes de 27 pays sont accrédités.
+C"est la délégation allemande qui est la plus nombreuse avec 88 journalistes.
+Il y a également 51 journalistes suisses, 30 Français et 21 Italiens.
+L"Argentine et le Mexique sont les deux seuls pays participants à ne pas avoir de représentant des médias.
+Des journalistes venant de pays non-participants sont également présents: 11 Espagnols, 2 Grecs, un Danois et un Turc.
+Toutes les nations présentes lors des Jeux précédents en Jeux olympiques d"hiver de 1924 participent à Saint-Moritz.
+C"est la première participation aux Jeux d"hiver pour les neuf pays suivants: l"Allemagne, exclue des Jeux de 1924 à la suite de la Première Guerre mondiale, l"Argentine, l"Estonie, le Japon, la Lituanie, le Luxembourg, le Mexique, les Pays-Bas et la Roumanie.
+Les participations de l"Argentine et du Japon marquent les premières pour un pays sud-américain et un pays asiatique.
+Le nombre de nations à ces Jeux est inférieur aux quarante-six pays participants des Jeux d"été de la même année, à Amsterdam.
+Le nombre indiqué entre parenthèses est le nombre d"athlètes engagés par pays.
+=== En comparaison avec les Jeux olympiques d"hiver de 1924 à Chamonix-Mont-Blanc, qui ont duré douze jours, le programme est plus concentré.
+Le concours général de patinage de vitesse et le curling ne sont plus disputés.
+Le skeleton est un nouveau sport olympique.
+À cause de l"annulation de l"épreuve de patinage de vitesse, des médailles sont remises pour seulement treize épreuves.
+| Nombre total de finales | 0 || 0 || 2 || 3 || 0 || 0 || 3 || 4 || 2 || 14 |----!
+=== Le plus gros problème des Jeux est la météo.
+Bien que la première moitié du mois de février soit habituellement la meilleure période pour la neige en Engadine, les organisateurs et les athlètes doivent faire face au début du dégel.
+Le, quatrième jour des Jeux, l"effet de foehn cause une augmentation de la température de zéro degré à 8 heures à 25 degrés une heure plus tard.
+La course de ski de fond de 50 kilomètres est aussi concernée.
+La neige est mauvaise et un tiers des participants renonce à concourir.
+Les températures atteignent 10 degrés le jour suivant et il pleut toute la journée, toutes les épreuves prévues sont donc reportées.
+Aucune compétition ne peut se dérouler le.
+Tout le programme est modifié.
+La compétition de bobsleigh est réduite de quatre à deux manches.
+La cérémonie commence avec l"arrivée du président de la Confédération suisse Edmund Schulthess, entouré des membres du CIO et du COS.
+Ensuite, 1200 athlètes et officiels défilent dans le stade devant Edmund Schulthess et le prince Consort de Hollande, qui présidera la cérémonie d"ouverture des Jeux olympiques d"été de 1928 à Amsterdam, ainsi que le conseiller fédéral Karl Scheurer.
+L"équipe canadienne, qui domine le hockey sur glace à cette époque, va directement dans le tour final, et les dix autres équipes sont réparties en trois groupes, dont les vainqueurs sont qualifiés pour le dernier tour.
+Les vainqueurs des groupes sont la Suède, la Grande-Bretagne et la Suisse.
+Alors que les Suédois tombent dans un groupe difficile avec la Pologne et la Tchécoslovaquie, les Britanniques, qui affrontent la France, la Belgique et la Hongrie, ont des adversaires beaucoup moins forts dans le premier tour et ne sont pas prétendants pas au titre européen.
+L"Allemagne et l"Autriche sont éliminées par la Suisse.
+Sans surprise, les Canadiens dominent largement le tournoi.
+Ils marquent 38 buts en trois matchs sans en encaisser un seul.
+Les Suédois et les Suisses sont en duel pour le titre européen.
+Les Scandinaves battent le pays hôte par quatre buts à zéro et remportent le titre européen et la médaille d"argent olympique.
+Les Suisses se contentent du bronze, la seule médaille du pays organisateur lors de ces Jeux.
+= Quatre courses de patinage de vitesse étaient prévues dans le stade olympique St. Moritz Olympic Ice Rink.
+Une situation unique s"est produite à la course de 10000 mètres.
+Le foehn provoque une augmentation des températures si forte que le jury décide d"arrêter la compétition peu après le départ en raison de la mauvaise qualité de la glace.
+Elle ne sera finalement ni continuée, ni reportée.
+C"est la première et la seule fois de l"histoire olympique qu"une compétition prévue n"a pas lieu.
+Un autre évènement historique a lieu lors de l"épreuve de vitesse de 500 mètres: à égalité parfaite, le Norvégien Bernt Evensen et le Finlandais Clas Thunberg remportent tous les deux une médaille d"or, fait inédit lors de Jeux olympiques d"hiver et pour couronner le tout, on attribue trois médailles de bronze, personne ne parvenant à départager les trois candidats à la troisième place.
+Clas Thunberg, triple médaillé d"or en 1924, est premier sur 500 mètres et sur 1500 mètres, tandis que l"autre vainqueur du 500 mètres Bernt Evensen prend aussi l"argent sur 1500 mètres et le bronze sur 5000 mètres.
+La médaille d"or des 5000 mètres est attribuée au Norvégien Ivar Ballangrud, qui se classe sur 1500 mètres.
+= Deux épreuves de ski de fond sont disputées: le 18 kilomètres et le 50 kilomètres.
+Le pic pétrolier (ou " " en anglais) est le sommet de la courbe de l"extraction mondiale de pétrole (calculée en millions de barils par jour), autrement dit le point où celle-ci atteint son niveau maximal avant de connaître par la suite un déclin dû à l"épuisement progressif des réserves de pétrole contenues dans le sous-sol terrestre.
+Le terme peut également être utilisé à une échelle plus locale pour désigner le pic de production d"un champ pétrolifère ou d"un pays producteur, dont la courbe d"exploitation peut également avoir tendance à suivre une forme en cloche (courbe de Gauss).
+a été le premier géologue à formaliser en 1956 une théorie du pic pétrolier.
+L"estimation du moment où sera atteint le pic pétrolier mondial fait régulièrement l"objet de mises à jour de la part d"organismes de recherche spécialisés.
+Les résultats sont variables selon les données prises en compte dans le calcul.
+Malgré la diversité des estimations, la date du pic pétrolier est régulièrement repoussée au fur et à mesure que de nouvelles réserves sont découvertes et que de nouvelles méthodes d"extraction sont mises au point pour extraire des ressources jusqu"alors considérées comme inexploitables.
+L"Agence internationale de l"énergie (AIE) a signalé en 2010 que la production de pétrole conventionnel a atteint son pic en 2006, mais la production totale a continué d"augmenter avec l"essor des techniques d"exploitation du pétrole de schiste aux États-Unis.
+En octobre-novembre 2018, la production mondiale a atteint un nouveau record et la perspective du pic pétrolier a été repoussée par l"AIE jusqu"en 2025, suivant l"hypothèse selon laquelle le boom du pétrole de schiste américain continuera à compenser le déclin du pétrole conventionnel jusqu"à cette date. Dans son rapport annuel 2021, l"AIE prévoit quatre scénarios selon les politiques menées par les États.
+La date du pic pétrolier dépend de ces politiques: dans les années 2030 avec les politiques actuelles, en 2025 si les engagements des États sont tenus, ou encore plus tôt s"ils adoptent des politiques menant à la neutralité carbone en 2050.
+Hubbert est le premier géologue à formaliser en 1956 une théorie du pic pétrolier en se focalisant sur la production américaine (pic de Hubbert).
+Dès la fin du XXe siècle, le pic de production était prévisible à moyen terme: le rapport annuel de 1998 de l"AIE le situait ainsi au cours des années 2010 (mais les rapports suivants sont revenus à des prévisions plus optimistes, bien qu"en retrait d"une année sur l"autre).
+Un débat a lieu entre institutions officielles et plusieurs professionnels du monde du pétrole, fondateurs de l"ASPO, au cours des années 2000.
+Les seconds s"appuyaient notamment sur les travaux de Hubbert pour estimer une date de déclin de la production mondiale de pétrole et tenter d"alerter responsables politiques et pouvoirs publics sur la survenue prochaine du pic pétrolier mondial.
+La majorité des acteurs du secteur ont réfuté le phénomène en argumentant que les avancées techniques permettraient dans le futur une meilleure récupération du pétrole des gisements existants et l"exploitation de nouvelles sources d"hydrocarbures telles que les sables bitumineux ou l"offshore profond.
+Mais la production de pétrole et sa consommation ont fortement augmenté au cours des décennies passées.
+De 1997 à 2007, la consommation annuelle de pétrole a augmenté de 12 %, passant de de tonnes (soit de 72, 2 à 81, 5 millions de barils par jour).
+L"envolée du prix du pétrole en 2008, interrompue par la crise économique, a contribué à un revirement d"une fraction significative des spécialistes du secteur pétrolier.
+La date précise du pic, passée ou encore à venir, fait encore débat.
+L"Aramco, principale compagnie mondiale, a reconnu que sa production baisse régulièrement depuis quelques années.
+Des déclarations de dirigeants font écho à ces rapports, émanant par exemple du roi Abdallah d"Arabie et du commissaire européen à l"Énergie, Günther Oettinger.
+Surtout, le rapport 2009 de l"Agence internationale de l"énergie (AIE) situe le pic pétrolier en 2006: cette date dans le passé ne fait pas consensus, mais le département de l"Énergie des États-Unis a sévèrement rapproché son estimation de la date de survenue du pic: en 2004, il la prévoyait entre 2026 et 2047 (2037 en hypothèse moyenne).
+En 2009, un de ses experts fait apparaître une forte probabilité que le pic survienne entre 2011 et 2015.
+Cependant, le pic semble être remplacé par un " plateau ondulant ": la production resterait stable dans une fourchette de 4 à 5 %, sans pouvoir dépasser le maximum de production historique, pendant quelques années.
+Le débat s"est donc déplacé sur le moment où la pénurie de pétrole commencera à sévir: c"est-à-dire quand cette production bloquée à son maximum sera insuffisante pour satisfaire la demande mondiale.
+le Wall Street Journal s"est fait, en 2010, l"écho de ces nouvelles considérations.
+Le pic pétrolier d"un gisement (par exemple le gisement de la mer du Nord) est atteint lorsque la production de pétrole extrait de celui-ci commence à diminuer après avoir atteint son niveau maximum.
+Par extension le pic pétrolier mondial sera atteint lorsque la production mondiale de pétrole commencera à décliner.
+Les tenants de la théorie du pic affirment les points suivants: le pétrole est une ressource limitée, qui ne se renouvelle qu"à une échelle de temps géologique.
+l"homme a prospecté une grande partie de la planète et les découvertes de nouveaux gisements, y compris de pétrole non conventionnel, deviennent rares.
+Les dernières grandes découvertes remontent aux années 1970 (Alaska, mer du Nord).
+le pétrole non conventionnel, malgré les énormes réserves disponibles (schistes bitumineux, pétrole extra-lourds, clathrates), ne pourra pas prendre le relai du pétrole car la capacité de production même à long terme est limitée par plusieurs facteurs: investissements nécessaires, volume des entrants nécessaires (dont énergie), complexité des processus de transformation, conséquences environnementales.
+Certains professionnels du pétrole ont une vision autre de ces différents points.
+Si le pétrole est sans conteste une ressource limitée, la planète est loin d"avoir été explorée en totalité.
+le Venezuela possède à ce titre les premières réserves pétrolières mondiales, loin devant l"Arabie Saoudite et le Canada.
+il est démontrable qu"il est nécessaire que la courbe tende vers 0 en -∞ et +∞ pour que son aire soit finie.
+donc, la consommation de toute ressource naturelle non renouvelable passe par un pic et finit par être négligeable au bout d"un certain temps.
+Il admet que, suivant les ressources, le pic peut se trouver très loin dans le temps.
+Mais pour ce qui est du pétrole, il considère que nous avons atteint un plateau depuis 2005 et que la question de la date précise du pic est secondaire et ne sera tranchée que plusieurs années après l"avoir dépassé.
+Par ailleurs, il exclut de ses statistiques les gaz de pétrole (butane et propane) qui ne peuvent pas avoir les mêmes utilisations que le pétrole liquide, alors qu"ils sont pris en compte dans les chiffres généralement publiés.
+Enfin, il prévoit une baisse de la production, les investissements ayant baissé à la suite de la baisse du prix du pétrole depuis fin 2014.
+=== À l"opposé du pic de l"offre ci-dessus, les organismes spécialisés (OPEP, EIA, IEA) considèrent en 2010 que le marché se caractérise par un pic de la demande, c"est-à-dire que la consommation baisse avant que se produise une faiblesse de la production.
+En effet, l"augmentation brutale du prix du baril constatée en 2008 (), les préoccupations environnementales et la volonté d"une partie des consommateurs d"utiliser des automobiles moins consommatrices contribuent à faire chuter la demande.
+en ce qui concerne le pétrole seul, cet indice chute de 2 % par an depuis une dizaine d"années, et la demande en pétrole des pays européens stagne depuis les années 1980.
+Tony Hayward, président de BP, confirme cette approche en considérant que les pays développés ont franchi leur pic de demande pétrolière en 2007.
+en, le nouveau directeur général de BP, Bernard Looney, présente trois scénarios modélisant la consommation de pétrole de 2020 à 2050.
+Tous ces scenarios prévoient une décroissance de la consommation d"hydrocarbures.
+Celle-ci ne devrait pas se relever de la chute causée par la pandémie de Covid-19.
+Une pompe à chaleur (PAC), aussi appelée thermopompe en français canadien, est un dispositif permettant de transférer de l"énergie thermique d"un milieu à basse température (source froide) vers un milieu à haute température (source chaude).
+Ce dispositif permet donc d"inverser le sens naturel du transfert spontané de l"énergie thermique. Selon le sens de fonctionnement du dispositif de pompage, une pompe à chaleur peut être considérée comme un système de chauffage, si l"on souhaite augmenter la température de la source chaude, ou de réfrigération, si l"on souhaite abaisser la température de la source froide.
+Pour la production de froid, le procédé est à la base de la quasi-totalité des climatiseurs et réfrigérateurs.
+Pour la production de chaleur, le procédé diffère du chauffage classique, dans lequel un corps est chauffé (par effet Joule, par combustion, ou par tout autre procédé).
+Lorsque le dispositif de pompage fournit simultanément chauffage et réfrigération, le système est une thermofrigopompe.
+Les pompes à chaleur sont considérées par divers experts comme l"une des solutions à court terme pour réduire les émissions de gaz à effet de serre provenant de la consommation des logements domestiques. Selon une étude parue en 2020, même à supposer que le contenu en carbone de l"électricité ne présente pas d"amélioration, il y aurait quand même intérêt à passer aux voitures électriques pour les transports, et aux pompes à chaleur pour les bâtiments.
+pompe à chaleur " regroupe de nombreux dispositifs réalisant des transferts thermiques d"une source froide à bas niveau de température vers un autre milieu à un niveau de température plus élevé à l"aide d"un système thermodynamique.
+Les pompes à chaleur peuvent fonctionner selon différents phénomènes physiques, qui sont usuellement regroupés en deux grandes catégories.
+Les pompes à chaleur équipent également certaines voitures électriques.
+Ces dernières ne disposent en effet quasiment pas, au contraire des véhicules thermiques, d"énergie thermique fatale issue du moteur, leur efficacité énergétique (thermodynamique) étant élevée.
+Les pompes à chaleur utilisent un cycle thermodynamique de changement de phase.
+Ce procédé fait tourner un cycle frigorifique pour transférer de la chaleur de la partie à refroidir (dite " source froide ") vers la partie qui sera réchauffée (dite " source chaude ").
+Le compresseur est la pompe du circuit qui permet de faire circuler le fluide réfrigérant.
+Condensation: la vapeur très chaude et comprimée passe dans un condenseur (ou échangeur de chaleur), où elle cède de la chaleur au milieu ambiant (l"air de la pièce), ce qui a pour effet de la liquéfier, c"est-à-dire de la passer de l"état vapeur (gazeux) à l"état liquide.
+Détente: à la sortie du condenseur le liquide sous haute pression est détendu en faisant baisser rapidement la pression dans un détendeur (en faisant circuler le fluide au travers d"un orifice).
+Cette subite baisse de pression a pour effet de vaporiser une partie du fluide.
+Évaporation: le fluide réfrigérant à présent froid et partiellement vaporisé circule dans un échangeur de chaleur (évaporateur) qui se trouve dans l"ambiance à refroidir.
+Il soustrait de la chaleur au médium (air) pour refroidir celui-ci.
+En absorbant de la chaleur, le réfrigérant s"évapore complètement (passage de l"état liquide à l"état gazeux).
+Une PAC est dite réversible lorsqu"elle peut au choix rafraîchir un volume (air froid pour une climatisation, ou plancher) ou le chauffer.
+Dans un tel dispositif, le circuit du fluide caloporteur comprend une vanne à trois voies permettant d"inverser les fonctions du condenseur et de l"évaporateur.
+=== Pour assurer le transfert de chaleur, les pompes à chaleur consomment de l’énergie.
+Celle-ci est très majoritairement sous forme électrique (elle représente plus de 95 % des cas en France).
+Les pompes à chaleur aérothermique puisent l"énergie thermique dans l"air ambiant, tandis que celles à chaleur géothermique la puisent dans le sol.
+À titre d"exemple, un ETAS de 100 % correspondrait à l"efficacité maximum d"un chauffage par énergie primaire directe, comme le gaz ou le fuel.
+ETAS supérieure à 38, 8 %, c"est-à-dire 1 par rapport au coefficient de conversion d"énergie thermique en électricité, par définition puisqu"il faut d"énergie primaire pour produire électrique (), selon la norme européenne en vigueur.
+= Bien choisir et dimensionner une installation sont indispensables pour assurer une bonne performance: tous les types de pompe à chaleur ne sont pas forcément adaptés au projet.
+Des dysfonctionnements dans le dimensionnement, la mise en œuvre et l’entretien peuvent être les causes de détérioration et de réduction de la performance des installations.
+les corbeilles géothermiques.
+Le captage horizontal au sol est constitué d"un réseau de plusieurs tubes en parallèle, dans lesquels circule un fluide caloporteur.
+Ces tubes sont enterrés à environ 20 cm sous le point de gelée des sols de la région (c"est-à-dire à une profondeur d"au moins 80 cm en France hexagonale), sous une pelouse non arborée, est constitué de deux forages d’eau.
+L"un est utilisé pour la production de chaleur et l’autre pour rejeter l’eau dans la nappe phréatique.
+Cette précaution est parfois négligée par les fabricants de PAC eux-mêmes.
+=== Circuit de chauffage === Trois types d"émetteurs de chauffage sont principalement utilisés: le plancher chauffant, les ventilo-convecteurs et les radiateurs à basse température.
+Les pompes à chaleur n"offrent une efficacité intéressante qu"à la condition d"être reliées à des émetteurs dimensionnés pour des températures basses.
+ce peut être le cas pour des installations anciennes dimensionnées pour un fonctionnement en thermosiphon: les dimensions de canalisations et de radiateurs peuvent permettre de chauffer avec de l"eau à basse température ayant un débit très supérieur à celui du thermosiphon grâce aux accélérateurs modernes.
+Si les radiateurs ne sont pas adaptés, une autre source d"énergie est nécessaire pour augmenter la température du circuit et assurer leur fonctionnement.
+Le chauffage au sol dans l"habitat (plancher chauffant), alternative aux radiateurs traditionnels, permet une performance optimale car il ne nécessite pas une température élevée.
+Il est également possible de redimensionner certains radiateurs en fonction du besoin propre au local concerné afin de compenser la baisse de température par une surface d"émission supérieure.
+C"est la solution retenue le plus couramment en cas de rénovation d"une installation existante.
+Les plus anciennes fonctionnent encore avec des gaz qui sont maintenant interdits dans les nouveaux équipements, comme le R22 qui n"est plus commercialisé en Europe depuis 2015.
+Ces fluides sont soumis à une récupération obligatoire du gaz dans une bouteille de transfert pour être traité.
+Ces gaz sont nocifs pour la couche d"ozone.
+Il existe également des PAC utilisant du supercritique comme fluide frigorigène, commercialisées sous le nom générique EcoCute.
+Encore peu diffusées en Europe, elles le sont de manière beaucoup plus large au Japon.
+Une pompe à chaleur peut être optimisée et même renforcée en la combinant à une autre source d"énergie (par exemple photovoltaïque), permettant une amélioration des rendements respectifs, comme l"a montré une expérimentation (+20 % de rendement à Chambéry en Savoie).
+d"atteindre la " basse consommation " voire le bâtiment à énergie positive.
+La chaleur emmagasinée par les panneaux photovoltaïques peut être récupérée pour améliorer le rendement d"une pompe à chaleur, elle-même alimentée par l"électricité produite.
+De plus le module photovoltaïque produit plus d"électricité quand il est ainsi refroidi.
+Un stockage intermédiaire d"énergie thermique (" calories ") dans un ballon d"eau chaude est nécessaire, car les pompes à chaleur classiques s"arrêtent (par sécurité) au-dessus de, alors que l"air chauffé par le soleil peut atteindre.
+est apparu après le deuxième choc pétrolier, lorsque le coût du pétrole a remis en question les politiques de chauffage.
+Selon l"Agence internationale de l"énergie (AIE), les ventes mondiales de pompes à chaleur ont progressé de près de 15 % en 2021, soit le double du taux moyen de la décennie écoulée.
+L"AIE estime le potentiel de réduction des émissions de par les pompes à chaleur à au moins d"ici 2030.
+Les Jeux olympiques d"hiver de 1932, officiellement connus comme les olympiques d"hiver, ont lieu à Lake Placid dans l"État de New York aux États-Unis du 4 au.
+Ce sont les premiers Jeux olympiques d"hiver organisés à l"extérieur de l"Europe.
+Selon une règle non officielle du Comité international olympique, le pays hôte des Jeux d"été peut également organiser les Jeux d"hiver la même année et, après l"attribution des Jeux olympiques d"été de 1932 à Los Angeles, Lake Placid est choisie parmi sept villes américaines pour accueillir les Jeux d"hiver.
+Ces Jeux se déroulent pendant la Grande Dépression, ce qui complique l"organisation et provoque une faible participation des nations européennes qui ont des difficultés à financer le voyage jusqu"aux États-Unis.
+Les compétitions sont perturbées par des conditions météorologiques inhabituelles.
+les courses de bob à quatre sont repoussées et doivent être disputées après la cérémonie de clôture.
+De plus, les épreuves de ski de fond et de saut à ski sont affectées par les fortes pluies et par un enneigement insuffisant malgré les importantes quantités de neige transportées depuis le Canada voisin.
+C"est lors de ces Jeux d"hiver 1932 que pour la première fois, les médaillés d"or, d"argent et de bronze d"une compétition montent sur un podium constitué de trois marches.
+Les Jeux rassemblent de, soit beaucoup moins que quatre ans plus tôt.
+En plus des quatorze épreuves officielles réparties en quatre sports, plusieurs compétitions sont au programme en tant que démonstrations: le patinage de vitesse féminin et le curling, qui ne feront respectivement partie du programme officiel qu"en 1960 et 1998, ainsi que les courses de chiens de traîneaux dont c"est la seule apparition aux Jeux olympiques.
+Les athlètes les plus médaillés de ces Jeux sont les patineurs de vitesse américains Irving Jaffee et Jack Shea qui remportent deux titres chacun.
+La délégation américaine est première au tableau des médailles des nations avec douze récompenses dont six en or, devant la Norvège et la Suède.
+Les Jeux olympiques d"hiver se dérouleront une seconde fois à Lake Placid en 1980.
+La localité de Lake Placid, située dans la réserve forestière des monts Adirondacks dans l"État de New York, est connue dès 1895 pour son centre de sports d"été qui accueille des vacanciers new-yorkais.
+À partir de 1905, le centre sportif reste ouvert pour la saison hivernale et les équipements de sports d"hiver se développent.
+Lake Placid devient rapidement l"une des stations de sports d"hiver les plus connues des États-Unis.
+En 1923, les Jeux olympiques d"été de 1932 sont attribués à la ville californienne de Los Angeles.
+Selon une règle non officielle fixée par le Comité international olympique (CIO), le pays hôte des Jeux d"été peut également organiser les Jeux d"hiver la même année.
+En 1927, un membre du Comité olympique américain propose aux autorités de Lake Placid d"organiser les Jeux.
+Godfrey Dewey, fils du fondateur du club sportif de Lake Placid, est le principal intéressé et convainc les officiels de la ville et de l"état de soutenir le projet.
+En 1928, Dewey visite les plus célèbres stations des Alpes afin de s"informer et la ville forme un comité pour préparer la candidature.
+Déjà présente aux États-Unis, la crise économique atteint peu à peu l"Europe.
+Durant les mois précédant les Jeux, de plus en plus de pays surtout européens se retirent de la compétition ou réduisent fortement leurs effectifs car ils n"arrivent pas à financer le voyage de leurs athlètes.
+La Suède ainsi que d"autres nations proposent de reporter les Jeux jusqu"à ce que le contexte économique s"améliore.
+Le comité olympique américain coopère avec les gouvernements de l"état de New York et des États-Unis pour aider les Européens: le fait des réductions atteignant 20 % sur les tarifs des voyages en bateaux pour les athlètes et les participants n"ont pas besoin de payer les taxes concernant les passeports et les visas.
+Le gouvernement fédéral finance le voyage de l"équipe allemande de hockey sur glace.
+Finalement, dix-sept pays participent aux Jeux soit huit de moins que lors des Jeux olympiques d"hiver de 1928 organisés à Saint-Moritz en Suisse.
+Le nombre d"athlètes est de 252, contre 464 quatre ans plus tôt, et seules quatre équipes de hockey sont présentes alors qu"elles étaient onze à Saint-Moritz, il ne tombe pratiquement plus aucun flocon sur la station.
+Elles augmentent cependant à nouveau et, la veille de l"ouverture, les organisateurs font venir de grandes quantités de neige de la frontière canadienne par train.
+Celsius et de fortes pluies tombent.
+Des comités responsables des différents aspects des Jeux sont mis en place.
+Ils s"occupent du logement, des transports, de la santé, de la sécurité, des finances et de la publicité ainsi que de chaque sport.
+Roosevelt convainc la législature d"État de fournir des fonds qui atteignent 500000 dollars destinés aux différents sites sportifs.
+En 1931, la ville accepte une seconde obligation de 150000 dollars dont le déficit est pris en charge par l"état à hauteur de 100000 dollars.
+De plus, le Comté d"Essex subventionne les Jeux pour 50000 dollars.
+Les coûts totaux des Jeux sont finalement de de dollars américains et les recettes de la billetterie atteignent 93416 dollars.
+Elba termine avec un déficit de 235000 dollars, soit 110000 de plus qu"attendu.
+L" est le site le plus cher avec un coût de 294083 dollars.
+La piste de bob coûte 243684 dollars et le stade olympique 155880 dollars alors que le tremplin de saut à ski nécessite un investissement de 37721 dollars.
+L"entretien de ces sites entre 1930 et 1932 a un coût de 88640 dollars.
+79395 dollars de frais d"administration et 35377 pour les transports et divertissements.
+En plus des journalistes présents sur place, deux compagnies de télégraphe, la Postal Union et la Western Union, diffusent les informations concernant les Jeux tout autour du monde.
+De plus, des émissions de radio sont émises dans tous les États-Unis par la National Broadcasting Company et la Columbia Broadcasting System alors que le bob à deux est ajouté au calendrier!
+scope="col"|10!
+scope="col"|11!
+scope="col"|12!
+scope="col"|13!
+scope="col"|14!
+scope="col"|15!
+scope=row align="left"| Combiné nordique | || || || || || || bgcolor="#3399ff"|● || bgcolor="#ffcc00"|1 || || || || || 1 |- style="text-align: center;"!
+scope=row align="left"| Patinage artistique | || || || || bgcolor="#3399ff"|● || bgcolor="#ffcc00"|1 || bgcolor="#ffcc00"|1 || || bgcolor="#ffcc00"|1 || || || || 3 |- style="text-align: center;"!
+scope=row align="left" | Saut à ski | || || || || || || || || bgcolor="#ffcc00"|1 || || || || 1 |- style="text-align: center;"!
+scope=row align="left"| Curling (‡) | bgcolor="#3399ff"|● || bgcolor="#3399ff"|● || || || || || || || || || || || - |- style="text-align: center;"!
+scope=row |Nombre total de finales |align="center"|2 |align="center"|1 |align="center"|1 |align="center"|0 |align="center"|0 |align="center"|1 |align="center"|3 |align="center"|1 |align="center"|2 |align="center"|2 |align="center"|0 |align="center"|1 |align="center"|14 |-!
+Ces compétitions sont des démonstrations.
+=== Cérémonie d"ouverture === La cérémonie d"ouverture a lieu le dans le stade olympique par un temps ensoleillé et dure un peu plus d"une demi-heure.
+Un champ scalaire est une fonction de plusieurs variables qui associe un seul nombre (ou scalaire) à chaque point de l"espace.
+Les champs scalaires sont utilisés en physique pour représenter les variations spatiales de grandeurs scalaires.
+\mathbb{R}^n \rightarrow \Complex où x est un vecteur de Rn.
+Le champ scalaire peut être visualisé comme un espace à n dimensions avec un nombre complexe ou réel attaché à chaque point de l"espace.
+La dérivée d"un champ scalaire résulte en un champ vectoriel appelé le gradient.
+En physique, un champ est appelé champ scalaire quand la grandeur physique mesurable est caractérisée par une valeur numérique généralement suivie d"une unité.
+Le point en rouge est un point critique de la fonction, point où le gradient s"annule.
+Il s"agit ici en particulier d"un point-selle: il représente un maximum selon une direction et un minimum selon l"autre.
+== Usages en physique == En physique classique, la température, le potentiel électrique, la pression, le potentiel chimique et plus généralement toutes les grandeurs scalaires intensives, sont des champs scalaires.
+En physique quantique, la fonction d"onde est un champ scalaire, à valeurs complexes.
+En physique théorique et en cosmologie, le champ d"inflaton, le champ de Higgs de grande unification et le champ de Higgs électrofaible sont des champs scalaires encore hypothétiques, invoqués pour expliquer plusieurs étapes cruciales des premiers instants de l"histoire de l"Univers.
+Les champs vectoriels associent un vecteur à chaque point de l"espace.
+C"est notamment le cas du champ électromagnétique et du champ gravitationnel newtonien.
+Les champs tensoriels associent un tenseur à chaque point de l"espace.
+dans diverses théories des cordes il est étendu à 10 dimensions.
+Les Jeux olympiques d"hiver de 1936, officiellement connus comme les olympiques d"hiver, ont lieu à Garmisch-Partenkirchen en Allemagne du 6 au.
+Selon une règle non officielle du Comité international olympique, le pays hôte des Jeux d"été peut également organiser les Jeux d"hiver la même année et, en 1931, après l"attribution à la ville de Berlin des Jeux olympiques d"été de 1936, Garmisch-Partenkirchen est choisi parmi trois villes allemandes pour accueillir les Jeux d"hiver.
+Après leur accession au pouvoir en 1933, le chancelier Adolf Hitler et le Parti nazi décident d"utiliser les Jeux olympiques comme outil de propagande à la gloire du Troisième Reich et pour montrer la grandeur de la nation allemande.
+Il s"agit d"une répétition générale avant les Jeux d"été, encore plus marqués par les aspects politiques.
+Des fonds sont débloqués pour organiser les Jeux d"hiver les plus grandioses de l"histoire.
+Un mouvement demandant le boycott des Jeux se développe aux États-Unis et en Europe du fait de la politique intérieure répressive et des mesures antisémites mises en place par les Nazis, mais peu de personnalités s"y montrent sensibles.
+Les Jeux rassemblent de, ce qui constitue un record à l"époque pour les Jeux d"hiver.
+Six pays participent pour la première fois: l"Australie, la Bulgarie, l"Espagne, la Grèce, le Liechtenstein et la Turquie.
+Dix-sept épreuves officielles réparties en quatre sports sont disputées, dont trois apparaissent pour la première fois aux Jeux olympiques: le combiné chez les hommes et chez les femmes en ski alpin et le relais masculin en ski de fond.
+De plus, deux compétitions sont au programme en tant que sports de démonstration: la patrouille militaire, ancêtre du biathlon, et l"eisstock, qui est proche du curling.
+L"athlète le plus médaillé de ces Jeux est le Norvégien Ivar Ballangrud, qui remporte trois médailles d"or et une d"argent en quatre courses de patinage de vitesse.
+Sa compatriote Sonja Henie devient la seule athlète de l"histoire à gagner un troisième titre olympique en patinage artistique.
+La délégation norvégienne est également première au tableau des médailles des nations avec quinze récompenses dont sept en or, devant l"Allemagne et la Suède.
+En 1931, le Comité international olympique (CIO) attribue les Jeux olympiques d"été de 1936 à la ville de Berlin.
+Selon une règle non officielle du CIO, le pays hôte des Jeux d"été peut également organiser les Jeux d"hiver la même année.
+Les Allemands prennent trois sites en considération: Garmisch et Partenkirchen, Schreiberhau (actuellement Szklarska Poręba en Pologne) ainsi que Braunlage et Schierke.
+Ils choisissent finalement Garmisch et Partenkirchen, qui possèdent des infrastructures et suffisamment de personnel qualifié pour accueillir un événement de cette importance.
+Ces deux localités sont proches du plus haut sommet d"Allemagne, la Zugspitze, ce qui garantit un enneigement suffisant qui a manqué aux Jeux olympiques d"hiver de 1932 organisés à Lake Placid aux États-Unis.
+Le fait que le site soit situé en Bavière, dans laquelle se situe le quartier général du Parti national-socialiste des travailleurs allemands, se révèle sans doute déterminant dans ce choix.
+Le CIO se réunit pour sa à Vienne en Autriche pour désigner la ville hôte des Jeux d"hiver de 1936.
+Saint-Moritz en Suisse et Montréal au Canada sont également candidates, mais les membres du CIO ne votent pas pour elles car la candidature allemande fait valoir son droit officieux d"organiser les Jeux d"hiver en plus des Jeux d"été.
+Aucun pays ne boycotte les Jeux mais deux personnalités, Philippe de Rothschild et Jean Rheims, refusent d"y participer.
+Les organisateurs allemands prennent conscience qu"un seul incident pourrait accentuer les mouvements de boycott et mettre en danger les Jeux d"été de Berlin.
+sont soustraits à la vue du public à la demande du président du CIO.
+Les démonstrations publiques d"antisémitisme sont contenues pour garder un climat hospitalier et donner une image positive du pays.
+Le, soit un mois après la cérémonie d"ouverture et les messages de paix et de fraternité diffusés pendant les Jeux, Hitler ordonne à l"armée allemande d"envahir et de réoccuper la Rhénanie, violant les traités internationaux.
+Les persécutions contre les Juifs reprennent également après les Jeux.
+Les Jeux d"été auront donc lieu, sans boycott des nations malgré les protestations, et à nouveau à la gloire du Troisième Reich.
+Les Jeux d"été sont plus marqués par la politique que les Jeux d"hiver.
+Un secrétariat général dirige le comité des finances et les bureaux responsables des conseils légaux, des relations avec les médias, de la vente des tickets et de publicité, et de la coordination du trafic.
+Des comités s"occupant des différents sports sont également constitués.
+Les dépenses pour la construction des sites et de l"organisation atteignent au total de Reichsmarks.
+plus tard, pour l"affiche officielle des Jeux d"été, il prit une thématique empruntée à la Rome antique.
+Les Jeux sont couverts par de la presse écrite venant de différents, dont 193 Allemands.
+De plus, s"occupent de la diffusion d"émissions de radio vers.
+autorise un partenariat privé avec la société suisse Ovomaltine qui devient sponsor officiel.
+émaillent les sites olympiques.
+Vingt-huit nations envoient une délégation à Garmisch-Partenkirchen, pour un total de dont et.
+Avec onze pays et 394 athlètes de plus que lors des Jeux d"hiver de 1932 affectés par la Grande Dépression, cela constitue un record de participation à l"époque pour les Jeux d"hiver.
+Le nombre indiqué entre parenthèses est le nombre d"athlètes engagés dans les épreuves officielles pour chaque pays, et un relais est disputé en ski de fond.
+Un total de assiste aux Jeux, soit plus que lors de n"importe quelle autre édition des Jeux d"hiver entre 1924 et 1968.
+Ces compétitions sont des démonstrations.
+=== Pour la première fois aux Jeux olympiques, la cérémonie d"ouverture prend la forme d"une fête grandiose, le chancelier Adolf Hitler, habillé en tenue militaire, arrive accompagné du président du CIO, le comte belge Henri de Baillet-Latour, et de membres du parti nazi.
+Sa sécurité est assurée par plus de de la Schutzstaffel et de la Sturmabteilung et il est accueilli par les saluts nazi de la foule, qui lance des Heil Hitler.
+Ensuite, le chancelier Adolf Hitler déclare officiellement les Jeux olympiques d"hiver ouverts.
+La flamme olympique est allumée.
+Le drapeau olympique est hissé au son de l"hymne olympique et le skieur allemand Willy Bogner prononce le serment olympique.
+==== La compétition de bob à quatre, prévue les 8 et, est reportée de trois jours à cause de la neige et de la pluie.
+Lors de la première manche, trois des dix-huit équipes n"atteignent pas l"arrivée à cause d"accidents.
+Le pilote allemand Hanns Kilian établit le meilleur temps.
+La deuxième manche est interrompue à cause des mauvaises conditions.
+L"équipe du Suisse Pierre Musy, fils de l"ancien président de la Confédération Jean-Marie Musy, prend la tête du classement en étant avantagée car elle passe après l"arrêt.
+Le lendemain, les deux dernières manches se déroulent par des conditions bien meilleures.
+Musy remporte la troisième manche.
+L"autre équipe suisse, pilotée par Reto Capadrutt, remporte la dernière manche en battant le record de la piste.
+Les Suisses réalisent un doublé puisque Musy est champion olympique devant Capadrutt.
+Brown est un bobeur superstitieux et est le seul à concourir sans lunettes qui, selon lui, réduisent sa vue et baissent l"aérodynamisme.
+Feierabend est sixième de la première manche, mais devient médaillé d"argent en étant le plus rapide lors des trois dernières courses.
+L"Américain Gilbert Colgate, petit-fils du fondateur de l"entreprise Colgate, obtient la médaille de bronze.
+devance ses compatriotes Olaf Hoffsbakken et Sverre Brodahl.
+Malgré des sauts modestes auxquels ils sont respectivement seizième, treizième et vingt-huitième, ils restent aux trois premières places.
+C"est la quatrième fois depuis les premiers Jeux d"hiver que les Norvégiens s"adjugent les trois médailles du combiné nordique.
+Le Finlandais Lauri Valonen est en ski de fond, mais termine quatrième grâce à la première place en saut.
+Les matches de hockey sur glace se déroulent sur deux sites: le Rießersee et l"Olympia-Kunsteisstadion.
+Les quinze équipes sont séparées en quatre groupes dans lesquels chaque équipe affronte toutes les autres.
+Les deux meilleures équipes de chaque groupe se qualifient pour les demi-finales, où deux groupes de quatre sont formés.
+Le tour final regroupe les deux meilleures équipes de chaque groupe de demi-finale.
+Dans les deux dernières phases, les résultats des matches ayant déjà été joués précédemment sont repris.
+Les Jeux olympiques d"hiver de 1948, officiellement connus comme les Jeux olympiques d"hiver, ont lieu à Saint-Moritz en Suisse, du 30 janvier au.
+Ces Jeux sont les premiers célébrés après la Seconde Guerre mondiale.
+Douze ans ont passé depuis les derniers Jeux d"hiver en 1936.
+De la sélection d"un pays hôte neutre à l"exclusion du Japon et de l"Allemagne, l"atmosphère politique de l"après-guerre est très présente pendant les Jeux.
+Le comité d"organisation fait face à plusieurs défis en raison du manque de ressources financières et humaines.
+Vingt-huit nations défilent à la cérémonie d"ouverture le.
+669 athlètes participent à vingt-deux épreuves, réparties en quatre sports.
+Il y a aussi deux sports de démonstration: la patrouille militaire, devenue plus tard le biathlon, et le pentathlon d"hiver, dont c"est la seule apparition aux Jeux olympiques à ce jour.
+Le skieur français Henri Oreiller remporte deux médailles d"or et une de bronze en ski alpin ce qui fait de lui l"athlète le plus médaillé de ces Jeux.
+La plupart des sites olympiques date de la première organisation des Jeux à Saint-Moritz en 1928.
+Tous les sites sont à l"extérieur, ce qui rend les Jeux fortement dépendants des conditions météorologiques.
+Cette compétition marque la première participation aux Jeux olympiques d"hiver pour les cinq pays suivants: le Chili, le Danemark, l"Islande, la Corée du Sud et le Liban.
+Trois pays, la Norvège, la Suède et la Suisse, se partagent le record du plus grand nombre de médailles, avec dix médailles chacun.
+C"est en partie grâce à ces Jeux que Saint-Moritz est aujourd"hui une des stations de sports d"hiver et de villégiature les plus connues des Alpes.
+=== Comme ces Jeux sont les premiers depuis la fin de la Seconde Guerre mondiale, ils sont surnommés les " Jeux du Renouveau ".
+L"Allemagne et le Japon ne sont pas admis, étant encore exclus de la communauté internationale pour leur rôle dans le conflit qui vient de s"achever.
+Leur absence sera de courte durée, puisqu"ils participent aux Jeux de 1952.
+L"Union soviétique n"envoie pas d"athlètes aux Jeux de 1948, mais envoie dix délégués en observateurs pour déterminer le succès qu"auraient leurs athlètes s"ils participaient.
+La ville de Sapporo, au Japon, est choisie en pour être la ville hôte des Jeux olympiques d"hiver de 1940.
+En 1938, les Japonais décident de ne pas organiser les Jeux, affirmant que l"organisation des Jeux épuiserait les ressources du pays.
+La ville de Saint-Moritz est choisie parce qu"elle se situe en Suisse, un pays neutre qui n"a pas participé au conflit, afin d"éviter d"éventuelles manœuvres politiques de la part des anciens belligérants.
+Les effets de la Seconde Guerre mondiale sont encore ressentis en 1948.
+Les faibles ressources financières et humaines rendent l"organisation difficile.
+Les athlètes sont aussi affectés par ce manque de ressources.
+Beaucoup de concurrents arrivent avec un équipement réduit ou inexistant: ainsi, les skieurs norvégiens doivent emprunter des paires de skis à l"équipe des États-Unis.
+Le Comité olympique est composé de personnalités de Saint-Moritz, des autorités fédérales et de membres du Comité olympique suisse.
+Il décide de mettre en place plusieurs comités responsables des différents aspects des Jeux.
+Ces comités s"occupent notamment du logement et de l"entretien, de la construction des sites, des finances et des médias et de la publicité.
+Les comités locaux travaillent en étroite collaboration avec le gouvernement fédéral suisse et le CIO pour s"assurer que les Jeux se déroulent sans problème.
+Comme aucun village olympique n"avait été construit lors des Jeux précédents, les athlètes et les officiels sont logés dans des hôtels des environs.
+s"occupent de la diffusion des informations des Jeux.
+Le comité d"organisation fournit des équipements technologiques, comme des lignes de téléphone longue distance et un service de télégraphie, pour permettre aux journalistes de communiquer avec leur pays d"origine.
+Plus de personnes sont nécessaires pour fournir les services à la presse, aux officiels et aux athlètes.
+Ces services sont par exemple les installations sanitaires, la sécurité et l"entretien des bâtiments, pour un nombre total de 669 athlètes.
+Cinq pays participent pour la première fois: le Chili, le Danemark, l"Islande, la Corée du Sud et le Liban.
+C"est la cinquième médaille d"or olympique pour le Canada en hockey.
+La seule équipe à avoir battu le Canada aux Jeux olympiques depuis ses débuts aux Jeux d"été de 1920 est la Grande-Bretagne, en 1936.
+Le hockey sur glace est au centre d"une polémique qui manque de mettre en péril l"existence même des Jeux olympiques d"hiver.
+Accusé clairement de professionnalisme et de mercantilisme, le hockey sur glace nord-américain est montré du doigt par le CIO en 1946.
+L"organisation internationale envisage même l"exclusion du hockey sur glace du programme olympique.
+Les choses se tassent plus ou moins entre 1946 et 1948, mais lors des Jeux olympiques, deux équipes des États-Unis se présentent.
+Association soutenue par la Fédération internationale de hockey sur glace.
+sont disputés aux Jeux d"hiver de 1948, le premier étant le bobsleigh.
+Une controverse éclate quand il est prouvé que les roues de direction des bobs de l"équipe des États-Unis sont sabotées.
+Un chauffeur de camion admet ensuite avoir accidentellement reculé dans le bâtiment qui abrite les bobs.
+Cependant, cet accident ne gêne pas les équipes des États-Unis, qui gagnent une médaille de bronze en bob à deux et une médaille d"or et une médaille de bronze en bob à quatre, dans les épreuves masculines.
+Les équipes suisses masculines de bob à deux obtiennent l"or et l"argent, ce qui est le meilleur résultat possible, puisque deux équipes par pays sont autorisées à participer.
+Le Suédois Martin Lundström est le second athlète à remporter deux médailles d"or.
+Il gagne la course de 18 kilomètres et le relais 4 × 10 kilomètres avec son équipe.
+Les pays nordiques dominent les épreuves de ski de fond.
+L"équipe suédoise rafle 6 médailles sur 9.
+Les autres médailles sont obtenues par la Finlande et la Norvège.
+L"équipe de la Norvège, pays traditionnel du combiné nordique, est battue par le Finlandais Heikki Hasu, qui devient le premier athlète non-norvégien à gagner la compétition.
+Il n"y a même aucun athlète norvégien sur le podium.
+Le coéquipier de Hasu, Martti Huhtala, remporte l"argent et le Suédois Sven Israelsson prend le bronze.
+= La compétition de patinage de vitesse a lieu dans la même patinoire qu"en 1928: le St. Moritz Olympic Ice Rink.
+seule celle de Squaw Valley en 1960 est plus haute.
+La compétition est dominée par la Norvège et la Suède qui remportent neuf des douze médailles mises en jeu.
+Les athlètes scandinaves ne font pas de bons résultats en patinage de vitesse avant les Jeux de 1948.
+La raison de leur succès s"explique par le fait que le patinage de vitesse ne se développe pas beaucoup en Europe pendant la Seconde Guerre mondiale.
+Seuls les pays qui ne sont pas directement impliqués dans le conflit ont les ressources nécessaires pour garder leurs programmes de patinage de vitesse intacts.
+Ann Scott devient la première et la seule femme canadienne à gagner une médaille d"or en patinage artistique.
+Elle remporte l"épreuve malgré la distraction causée par un avion volant à basse altitude et le fait que la glace a été usée le soir précédent par deux matchs de hockey sur glace (la surfaceuse n"est pas encore inventée).
+L"Américain Dick Button, âgé de 18 ans, complète le succès inédit des Nord-Américains dans les deux épreuves de patinage artistique.
+Il obtient l"or après être devenu le premier à réussir un double axel en compétition.
+Plus tard, aux Jeux de 1952, Dick Button triomphe une seconde fois.
+Hans Gerschwiler, qui tombe pendant le programme libre.
+Malgré son incident, Gerschwiler remporte la médaille d"argent.
+Le ski alpin fait ses débuts olympiques à ces Jeux remporte une seconde médaille d"or en combiné et une médaille de bronze en slalom.
+le deuxième à plus de cinq secondes, et il est aussi le seul à s"emparer de trois médailles.
+En revanche, l"or échappe à l"autre grand skieur français du moment: James Couttet.
+Il doit se contenter de l"argent en slalom et du bronze en combiné.
+Mahringer obtient deux fois le bronze en slalom et en combiné.
+==== Les Norvégiens dominent la compétition de saut à ski.
+Ruud gagne la médaille d"or en saut à ski aux Jeux de 1932 et de 1936.
+Ruud est âgé de 36 ans en 1948.
+Il se retire de la compétition et entraîne l"équipe norvégienne.
+Cependant, quand il arrive aux Jeux, il décide d"y participer une dernière fois.
+Malgré son retrait des compétitions depuis plusieurs années, il s"empare de la médaille d"argent.
+Le Norvégien Petter Hugstedt obtient la médaille d"or et son coéquipier Thorleif Schjelderup remporte le bronze.
+sont disputés aux Jeux de 1948.
+La patrouille militaire était déjà un sport de démonstration aux Jeux d"hiver de 1928 et 1936 (après avoir été sport officiel lors des premiers Jeux de 1924).
+La Haye-de-Routot est une commune française située dans le département de l"Eure en région Normandie.
+La Haye-de-Routot est une commune du Nord du département de l"Eure.
+Située en lisière de la forêt de Brotonne, elle appartient à la région naturelle du Roumois.
+Jusqu"en 2015, elle faisait partie du canton de Routot.
+=== En 2010, le climat de la commune est de type climat océanique altéré, selon une étude du CNRS s"appuyant sur une série de données couvrant la période 1971-2000.
+forte humidité de l’air (plus de avec humidité relative > 80 % en hiver), vents forts fréquents.
+Parallèlement le GIEC normand, un groupe régional d’experts sur le climat, différencie quant à lui, dans une étude de 2020, trois grands types de climats pour la région Normandie, nuancés à une échelle plus fine par les facteurs géographiques locaux.
+La commune est, selon ce zonage, exposée à un " climat contrasté des collines ", correspondant au Pays d’Auge, Lieuvin et Roumois, moins directement soumis aux flux océaniques et connaissant toutefois des précipitations assez marquées en raison des reliefs collinaires qui favorisent leur formation. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d’émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+Au, La Haye-de-Routot est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à définie par l"Insee en 2022.
+Elle est située hors unité urbaine.
+Par ailleurs la commune fait partie de l"aire d"attraction de Rouen, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (80, 4 % en 2018), en diminution par rapport à 1990 (97 %).
+La répartition détaillée en 2018 est la suivante: zones agricoles hétérogènes (38, 5 %), terres arables (32, 4 %), zones urbanisées (16, 6 %), prairies (9, 5 %), forêts (3 %).
+L"évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+la maison du sabotier.
+le four à pain, musée. Fichier: LaHayeDeRoutotEglise.
+JPG|Église Notre-Dame.
+JPG|La maison du sabotier.
+Fichier: LaHayeDeRoutotIf2. JPG|L"autre if funéraire.
+Les deux ifs du cimetière,.
+Le diamètre du tronc des deux ifs millénaires a permis d"y établir de petites chapelles.
+Les Jeux olympiques d"hiver de 1952, officiellement connus comme les VI Jeux olympiques d"hiver, ont lieu à Oslo en Norvège, du 14 au.
+Les discussions sur l"organisation des Jeux olympiques d"hiver par Oslo commencent dès 1935 puisque la ville veut accueillir les Jeux de 1948 mais la Seconde Guerre mondiale entraîne le report de ce projet.
+Après la guerre, pour l"accueil des Jeux de 1952, une compétition oppose Oslo aux villes de en Italie et de aux États-Unis, ce sont les Norvégiens qui s"imposent.
+Tous les sites sont dans la zone métropolitaine d"Oslo à part les épreuves de ski alpin qui ont lieu à, à 113 kilomètres de la capitale.
+Un nouvel hôtel est construit pour héberger la presse et les délégations avec trois dortoirs pour accueillir les athlètes et les cela devient le premier village olympique moderne.
+La ville d"Oslo assume la charge financière de l"accueil des Jeux en échange des revenus générés.
+Les Jeux rassemblent 694 athlètes de 30 pays qui participent dans six sports et 22 épreuves.
+Le Japon et l"Allemagne font leur retour dans la compétition olympique, après avoir été écartés du Mouvement olympique à la suite de leur rôle durant la Seconde Guerre mondiale.
+L"Allemagne est uniquement représentée par des athlètes de l"Allemagne de l"Ouest car l"Allemagne de l"Est refuse de participer en tant qu"équipe unifiée.
+Le Portugal et la Nouvelle-Zélande font leurs débuts aux Jeux d"hiver et, pour la première fois, les femmes sont autorisées à participer au ski de fond à travers une nouvelle épreuve, le 10 km.
+L"Allemagne retrouve son hégémonie passée au en remportant les épreuves du bob à deux et du bob à quatre.
+L"Américain Dick Button exécute le premier saut à triple rotation dans une compétition internationale pour obtenir son second titre olympique consécutif chez les hommes en patinage artistique.
+Les Jeux de 1952 comportent un sport de démonstration, le, mais uniquement trois pays, tous nordiques, participent au tournoi.
+La Norvège domine le tableau général des médailles avec seize récompenses dont sept en or.
+Les Jeux se terminent avec la présentation d"un drapeau qui est transmis d"une ville hôte des Jeux olympiques d"hiver à la suivante.
+La bannière, connue plus tard sous le nom du drapeau d"Oslo, est déployée depuis dans la ville hôte lors de chaque édition des Jeux olympiques d"hiver.
+Oslo soumet en vain sa candidature pour l"organisation des Jeux olympiques d"hiver de 1936 mais perd contre l"Allemagne qui accueille les Jeux olympiques d"été de 1936.
+À cette époque, la nation qui organise les Jeux d"été accueille également les Jeux d"hiver.
+Après les Jeux de 1936, le Comité international olympique décide de dissocier l"organisation des Jeux d"hiver et d"été, mais les Jeux sont suspendus durant la Seconde Guerre mondiale.
+Londres accueille les premiers Jeux de l"après-guerre, les Jeux olympiques d"été de 1948 et recommande Oslo pour les Jeux d"hiver de 1948.
+Cependant le conseil municipal refuse.
+Les Norvégiens sont indécis quant à l"accueil de Jeux olympiques d"hiver.
+Culturellement, ils refusent d"associer les sports d"hiver avec l"esprit de compétition, plus particulièrement en ce qui concerne les épreuves de ski, malgré le succès des athlètes norvégiens aux précédents Jeux d"hiver.
+Les organisateurs croient néanmoins que les Jeux de 1952 peuvent être une opportunité pour promouvoir l"unité nationale et montrer au monde que la Norvège s"est remise de la guerre.
+Les concurrents d"Oslo pour l"organisation de ces Jeux sont en Italie et aux États-Unis.
+Cortina d"Ampezzo obtient l"organisation des Jeux de 1956 et Lake Placid, qui a déjà accueilli les Jeux olympiques d"hiver de 1932, est choisie pour organiser les Jeux de 1980.
+La Norvège devient le premier pays scandinave à se voir attribuer des Jeux d"hiver.
+Pour organiser les Jeux, ce comité s"est réuni à 28 reprises pour traiter 335 dossiers, en plus du comité exécutif composé du président et du vice-président du comité d"organisation qui lui s"est réuni 33 fois pour régler 273 questions.
+Pour aider à organiser les Jeux, 107 employés (en ) ont travaillé au secrétariat du comité d"organisation.
+Aussi, des attachés sont désignés pour chaque pays pour établir le contact entre le comité d"organisation et les comités nationaux.
+=== La ville d"Oslo finance entièrement les Jeux, mais en contrepartie elle conserve l"intégralité des revenus générés.
+Pour construire ou améliorer les sites des Jeux olympiques, la municipalité d"Oslo a dû dépenser, dont pour la construction du et pour la rénovation du.
+Les dépenses ne concernant pas les sites s"élèvent à couronnes.
+Elles concernent les travaux préparatoires, l"administration ainsi que l"hébergement et le transport des athlètes, ces derniers frais représentant la majeure partie de la somme.
+Les recettes des Jeux sont, elles, de couronnes.
+Le surplus entre les dépenses et les recettes s"élèvent à couronnes norvégiennes.
+Il est reversé en majeure partie à la ville d"Oslo, ainsi qu"au comité national olympique norvégien.
+Pour aider les automobilistes, une carte de la ville d"Oslo avec les sites olympiques est distribuée dans le journal.
+Enfin, pour le public, le nombre de bus, de taxis (qui passent de 655 à 785) et de passages du est augmenté, tandis que les athlètes et leurs entraîneurs sont transportés de leur côté en bus, en tram ou en train pour aller à.
+Le mois de voit un accroissement du nombre de visiteurs étrangers venant en Norvège, puisqu"ils sont alors à s"y rendre alors qu"ils n’étaient que en et en.
+Le nombre de touristes lors du mois de sera également supérieur à ceux de 1950 et 1951 avec visiteurs.
+C"est celui de Gunnar Furuholmen qui est sélectionné.
+Plus de de ces affiches sont imprimées dans les deux tailles et distribuées dans les instances sportives mondiales et dans les représentations diplomatiques norvégiennes comme les ambassades.
+Oslo vous salue.
+Tout d"abord, écharpes olympiques composées de cinq couleurs ont été fabriquées et vendues pour 12 couronnes norvégiennes.
+Par ailleurs, deux sortes de différents (un de 17 millimètres et un autre de 18 millimètres) ont été mis en vente par les clubs et fédérations sportives norvégiennes.
+Ces timbres mis en circulation du au et coûtant 15, 30 ou 55, ont été vendus à plus d"1, 8 million d"exemplaires.
+ou encore le, un magazine de 32 pages composé des images des Jeux et vendu à copies lors de la cérémonie de clôture et les jours suivants. Enfin, une médaille commémorative est tirée à exemplaires.
+Composée d"un alliage de bronze, elle reprend le motif des médailles olympiques avec l"hôtel de ville d’Oslo et les anneaux olympiques, tandis que le revers de cette médaille montre la devise olympique entre les branches d"un cristal de neige.
+Des discussions ont lieu pour savoir si l"Allemagne doit y participer.
+Le comité national olympique ouest-allemand ayant été reconnu par le, la RFA est officiellement invitée à participer aux Jeux d"hiver de 1952.
+L"Allemagne de l"Est est invitée à participer avec l"Allemagne de l"Ouest au sein d"une équipe unifiée, mais elle refuse.
+Au départ, la Norvège ne voit pas d"un bon œil la venue d"athlètes allemands ou ayant affiché une proximité avec le nazisme par le passé.
+Par exemple, le Norvégien Finn Hodt n"est pas autorisé à intégrer l"équipe de patinage de vitesse car il a collaboré avec les nazis durant la guerre.
+Finalement, malgré ces réticences, la Norvège accepte que les athlètes allemands et japonais participent aux Jeux.
+Zélande et le Portugal prennent part aux Jeux olympiques d"hiver pour la première fois.
+L"Australie, l"Allemagne et le Japon reviennent aux Jeux après 16 ans d"absence.
+Cette dernière ne participe pas aux Jeux en raison de la guerre de Corée qui est en cours à ce moment-là.
+Le nombre indiqué entre parenthèses est le nombre d"athlètes engagés par pays.
+=== La cérémonie d"ouverture a lieu dans le le.
+Le roi George VI du Royaume-Uni décède le, huit jours avant le début des Jeux.
+En conséquence, tous les drapeaux nationaux sont mis en berne et la princesse Ragnhild de Norvège ouvre les Jeux à la place de son grand-père, le roi, alors à Londres pour assister aux funérailles.
+C"est la première fois que les Jeux olympiques sont déclarés ouverts par une femme.
+Les équipes britanniques, australiennes, canadiennes et néo-zélandaises portent toutes des brassards noirs lors de la cérémonie d"ouverture en hommage à leur monarque.
+Après la parade des nations, la flamme olympique est allumée.
+Les épreuves de bobsleigh et de ski alpin ont lieu la veille de la cérémonie d"ouverture.
+Les sportifs de ces épreuves ne pouvant pas participer aux festivités à Oslo, ils bénéficient tout de même de cérémonies d"ouverture plus simples qui se déroulent à, site des épreuves de bobsleigh, et à, site des épreuves de ski alpin.
+=== La cérémonie d"ouverture officielle a lieu le même si deux cérémonies plus confidentielles ont eu lieu le pour se conformer au programme des compétitions.
+Du 15 au, jour de la cérémonie de clôture, au moins une finale d"épreuve se tient chaque jour. 
+Il fait également partie de la sélection de la Ligue de football association, fédération de football active dans la région parisienne de 1910 à 1919.
+Champion de France des patronages (FGSPF) en 1908 et 1910.
+Vainqueur du Trophée de France en 1908 et 1910.
+Red Star Champion de France LFA en 1912.
+Finaliste/deuxième du championnat LFA en 1911, 1913 et 1914.
+Finaliste du Trophée de France en 1912.
+SM Caen Champion de Basse-Normandie en 1920, 1921, 1922, 1923, 1925, 1927, 1928, 1930.
+Une rue porte son nom à Caen dans le quartier du stade de Venoix depuis le.
+À la suite de travaux de restructuration, le stade nautique de Caen porte également son nom depuis.
+Il est notamment connu pour s"être fait une spécialité des buts marqués en projetant le gardien de but (la " charge sur le gardien ") tenant le ballon dans ses propres filets, ce qui était toléré par les règles de l"époque.
+Le progrès social est la recherche d"une amélioration des conditions de vie de l"être humain par un changement dans l"organisation sociale.
+Le progrès social est essentiellement une notion contemporaine parce qu"il est associé aux conditions de vie de l"être humain dans la société moderne.
+liberté de choix et d’opinion.
+Le progrès social a permis non seulement la mise en place de la Sécurité sociale, payée par les cotisations des travailleurs et qui englobe les allocations familiales, les pensions, le chômage, le remboursement des soins de santé, les congés payés mais a également permis l"instauration en France du RMI (revenu minimum d"insertion) devenu le RSA (revenu de solidarité active) en 2009 et en Belgique du revenu d"intégration sociale qui, financés par les impôts, sont un dernier filet avant l"indigence.
+Tous ces droits fondamentaux font partie du progrès social.
+Le progrès social découle non seulement de batailles politiques mais aussi de progrès économique.
+D"ailleurs, de nombreuses réformes considérées aujourd"hui comme des " acquis sociaux ", ont été par des libéraux, afin d’entériner une situation permise grâce à la croissance économique.
+On peut ainsi citer la première limitation du travail des enfants, décidée en 1841 par le libéral François Guizot, premier ministre pendant la monarchie de Juillet, ou encore l"abolition du délit de coalition par le député libéral Émile Ollivier.
+la voie législative: un parti politique au pouvoir décide d"un progrès social et vote une loi en ce sens, c"est souvent la formalisation d"une négociation passée, mais parfois des progrès sociaux se font sans l"aide des syndicats.
+le financement des élections parlementaires.
+On peut aussi parler de la critique provenant de l"École de Francfort et notamment Herbert Marcuse, dans les années 1960, qui, dans L"Homme unidimensionnel, théorise le fait que le capitalisme réduise les possibilités d"existence à un simple comportement unique.
+Un quotidien national, en format papier, porte également le nom Le Progrès Social.
+Il est lancé par des militants associatifs, syndicaux ou politiques engagés dans la construction du progrès social et dans l’éducation populaire au premier trimestre 2016.
+L"herbe aux mouches ou œil de cheval (Inula conyza), encore appelée inule squarreuse, est une espèce de plante à fleurs de la famille des Astéracées.
+Inula squarrosa Bernh.
+= C"est une plante herbacée vivace, poilue, aux tiges érigées se ramifiant aux extrémités, aux feuilles entières, aux fleurs en petits capitules allongés, sans ligules, jaune-verdâtre.
+Julve, Ph., 1998 ff.
+Index botanique, écologique et chorologique de la flore de France.
+Palladius consigna cette pratique dans son De re rustica.
+Allineuc est une commune française du département des Côtes-d"Armor, en région Bretagne, située en Argoat.
+=== En 2010, le climat de la commune est de type climat océanique franc, selon une étude du CNRS s"appuyant sur une série de données couvrant la période 1971-2000.
+En 2020, Météo-France publie une typologie des climats de la France métropolitaine dans laquelle la commune est exposée à un climat océanique et est dans la région climatique Finistère nord, caractérisée par une pluviométrie élevée, des températures douces en hiver (), fraîches en été et des vents forts.
+Parallèlement l"observatoire de l"environnement en Bretagne publie en 2020 un zonage climatique de la région Bretagne, s"appuyant sur des données de Météo-France de 2009.
+La commune est, selon ce zonage, dans la zone " Intérieur ", exposée à un climat médian, à dominante océanique. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d’émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+== Au, Allineuc est catégorisée commune rurale à habitat très dispersé, selon la nouvelle grille communale de densité à définie par l"Insee en 2022.
+Elle est située hors unité urbaine.
+Par ailleurs la commune fait partie de l"aire d"attraction de Saint-Brieuc, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (96, 3 % en 2018), une proportion sensiblement équivalente à celle de 1990 (96, 1 %).
+La répartition détaillée en 2018 est la suivante: terres arables (51, 2 %), zones agricoles hétérogènes (32, 3 %), prairies (12, 8 %), forêts (2, 3 %), eaux continentales (0, 7 %), milieux à végétation arbustive et/ou herbacée (0, 5 %), zones urbanisées (0, 1 %).
+L"évolution de l"occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+Alinoc vers 1330.
+Son nom vient du breton al lineg qui signifie l"" endroit où l"on cultive le lin ".
+La prononciation du nom de la localité en breton a été relevée, à Corlay, sous la forme Alineug par Marsel Klerg.
+1 est mort durant la guerre d"Algérie.
+== Allineuc a perdu 78 % de sa population entre 1851 et 1999, passant de à 497 habitants entre ces deux dates.
+=== Église Saint-Pierre-et-Saint-Paul.
+Menhirs du Moulin de la Brousse: deux menhirs situés à environ 100 m l"un de l"autre, à 1 km au sud-ouest du bourg.
+né à Allineuc le, devient terrassier à Pantin.
+Il participe à la Commune de Paris en 1871.
+Il est condamné le à la déportation simple.
+Il meurt le en déportation à l"Île des Pins en Nouvelle-Calédonie où il est enterré.
+le, renversé par une voiture.
+Une île de l"Antarctique porte son nom.
+Andel est une commune française située dans le département des Côtes-d"Armor, en région Bretagne.
+=== En 2010, le climat de la commune est de type climat océanique franc, selon une étude du CNRS s"appuyant sur une série de données couvrant la période 1971-2000.
+En 2020, Météo-France publie une typologie des climats de la France métropolitaine dans laquelle la commune est exposée à un climat océanique et est dans la région climatique Finistère nord, caractérisée par une pluviométrie élevée, des températures douces en hiver (), fraîches en été et des vents forts.
+Parallèlement l"observatoire de l"environnement en Bretagne publie en 2020 un zonage climatique de la région Bretagne, s"appuyant sur des données de Météo-France de 2009.
+La commune est, selon ce zonage, dans la zone " Intérieur ", exposée à un climat médian, à dominante océanique. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d’émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+Au, Andel est catégorisée bourg rural, selon la nouvelle grille communale de densité à définie par l"Insee en 2022.
+Elle est située hors unité urbaine.
+Par ailleurs la commune fait partie de l"aire d"attraction de Saint-Brieuc, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (96, 4 % en 2018), une proportion sensiblement équivalente à celle de 1990 (97, 1 %).
+La répartition détaillée en 2018 est la suivante: terres arables (79, 2 %), prairies (14, 6 %), zones urbanisées (3, 6 %), zones agricoles hétérogènes (2, 7 %).
+L"évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+== Toponymie == Le nom de la localité est attesté sous la forme Andel en 1145, 1405 et 1516.
+De la racine hydronymique ant, andon qui indique le " domaine de l"eau ", l"" endroit où se trouve l"eau ", autrement dit la " source ".
+1 est mort durant la guerre d"Indochine.
+=== Marché régional aux plantes en mars de chaque année.
+Andel"ir, espace de la Richardais.
+Le Normand de Lourmel.
+Le manoir de La Cour, éponyme de la famille Le Saulnier de la Cour.
+L"église Saint-Pierre-et-Saint-Jean-Baptiste.
+Chapelle Saint-Esprit.
+= Sébastien Couépel, homme politique, né le à Andel.
+Jacques Nicolas Hingant (1745-1822), recteur d"Andel et député aux États généraux en 1789, représentant le diocèse de Saint-Brieuc, né et mort à Andel.
+Le Saulnier du Vauhello (1751-1826), avocat au parlement de Bretagne (1777), procureur général syndic des Côtes-du-Nord (1792), emprisonné sous la Terreur (1793-1794), avocat des chouans et des émigrés, avait épousé en 1781 l"héritière de La Cour.
+Aucaleuc est une commune française située dans le département des Côtes-d"Armor, en région Bretagne.
+=== En 2010, le climat de la commune est de type climat océanique franc, selon une étude du CNRS s"appuyant sur une série de données couvrant la période 1971-2000.
+En 2020, Météo-France publie une typologie des climats de la France métropolitaine dans laquelle la commune est exposée à un climat océanique et est dans la région climatique Bretagne orientale et méridionale, Pays nantais, Vendée, caractérisée par une faible pluviométrie en été et une bonne insolation.
+Parallèlement l"observatoire de l"environnement en Bretagne publie en 2020 un zonage climatique de la région Bretagne, s"appuyant sur des données de Météo-France de 2009.
+La commune est, selon ce zonage, dans la zone " Intérieur ", exposée à un climat médian, à dominante océanique. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d’émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+== Au, Aucaleuc est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à définie par l"Insee en 2022.
+Elle est située hors unité urbaine.
+Par ailleurs la commune fait partie de l"aire d"attraction de Dinan, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (69, 6 % en 2018), en diminution par rapport à 1990 (70, 9 %).
+La répartition détaillée en 2018 est la suivante: zones agricoles hétérogènes (44, 5 %), forêts (19 %), terres arables (12, 8 %), prairies (12, 3 %), zones urbanisées (8, 7 %), zones industrielles ou commerciales et réseaux de communication (2, 7 %).
+L"évolution de l"occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+Le nom est attesté sous les formes Oscaloc (en 1184), Oscalloc, Oscaloc (à la fin du XIIe siècle), Aucalot ou Aucaloc (en 1313), Auqualeuc (à la fin du XIVe siècle).
+cf. gallois -og et gaulois -acon > -acum, remontant tous au celtique *-āko), devenu -euc, fixé ainsi là où le breton a cessé d"être parlé au Moyen Âge, alors que dans les régions restées bretonnante, il a encore évolué en -ec.
+Oscaloc signifie donc " chardonneraie ".
+=== La paroisse d"Aucaleuc, enclavée dans l"évêché de Saint-Malo, faisait partie du doyenné de Bobital relevant de l"évêché de Dol et était sous le vocable de saint Symphorien.
+1 est mort durant la Seconde Guerre mondiale.
+La commune hébergeait un camp d"instruction militaire.
+Un projet de complexe golf et hôtel 3 étoiles est en attente de l"autorisation pour engager les travaux sur le terrain d"une centaine d"hectares.
+Berhet est une commune française située dans le département des Côtes-d"Armor, en région Bretagne.
+=== Berhet est un village du Trégor situé à 16 km au sud-est de la ville de Lannion.
+Situé dans l"aire d"attraction de Lannion et la zone d"emploi de cette ville, il fait partie du bassin de vie de Bégard.
+En 2020, Météo-France publie une typologie des climats de la France métropolitaine dans laquelle la commune est exposée à un climat océanique et est dans la région climatique Finistère nord, caractérisée par une pluviométrie élevée, des températures douces en hiver (), fraîches en été et des vents forts.
+Parallèlement l"observatoire de l"environnement en Bretagne publie en 2020 un zonage climatique de la région Bretagne, s"appuyant sur des données de Météo-France de 2009.
+La commune est, selon ce zonage, dans la zone " Intérieur ", exposée à un climat médian, à dominante océanique. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d"émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+Au, Berhet est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à définie par l"Insee en 2022.
+Elle est située hors unité urbaine.
+Par ailleurs, la commune fait partie de l"aire d"attraction de Lannion, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (88 % en 2018), en diminution par rapport à 1990 (96, 3 %).
+La répartition détaillée en 2018 est la suivante: zones agricoles hétérogènes (72, 3 %), terres arables (15, 7 %), zones urbanisées (8, 3 %), forêts (3, 7 %).
+L"évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+=== Habitat et logement === En 2020, le nombre total de logements dans la commune était de 134, alors qu"il était de 123 en 2015 et de 116 en 2010. Parmi ces logements, 78, 2 % étaient des résidences principales, 10, 1 % des résidences secondaires et 11, 7 % des logements vacants.
+Ces logements étaient pour 96, 8 % d"entre eux des maisons individuelles et pour 3, 2 % des appartements!
+Le nom breton de la commune est Berc"hed, il découle de sainte Berhet (ou en breton santez Berc"hed).
+=== Chapelle Notre-Dame-de-Comfort,, construite en 1523 et entièrement restaurée par l"architecte Guillaume Lageat en 1886 après une tempête, c"est une ancienne chappelle funéraire devenue ensuite une église paroissiale en 1920. Le retable du maître-autel, réalisé par le sculpteur Vincent Rivoalan et le peintre François Bahic de Lannion, date de 1715. Au XVIIe siècle, la chapelle a fait l"objet d"un pèlerinage très fréquenté, auquel des indulgences sont accordées en 1685 et 1687 par le pape Innocent XI.
+Église Sainte-Brigitte, construite en 1850 sur les plans de l"architecte Charles Kerleau) et restaurée en 1886 par l"architecte Lageat, décorée par le peintre Raphaël Donguy.
+La peinture de la voûte est restaurée en.
+trois sont morts durant la Seconde Guerre mondiale.
+Sainte-Brigitte.
+Notre-Dame-de-Comfort.
+Le recteur Bricquir supprima vers le milieu du XIXe siècle le culte lié à la roue à carillon dans la chapelle Notre-Dame de Confort de Berhet.
+Cette disparition ne se produisit pas sans l"énergique protestation des paroissiens.
+Ceux-ci furent si mécontents qu"ils firent une chanson sur.
+-d"Armor en région Bretagne devenue le une commune déléguée au sein de la commune nouvelle de Binic-Étables-sur-Mer.
+Binic appartient au pays historique du Goëlo.
+Elle est notamment connue pour être une station balnéaire attractive, où le tourisme prédomine.
+Binic est appelée aussi le grain de beauté des Côtes-d"Armor.
+se situe dans la partie ouest de la baie de Saint-Brieuc, la Côte du Goëlo (qui va du sillon de Talbert à l’anse d’Yffiniac).
+Son port de plaisance, accessible seulement à marée haute, propose 500 places à flot.
+Il est fréquenté par quelques bateaux de pêche côtière. Selon le recensement de 1999, elle compte 3110 habitants.
+Sa population est à peu près multipliée par trois l’été.
+la Ville-Jacob.
+== Binic tire son nom du préfixe penn (qui signifie tête, chef, bout ou cap) et de Ic qui est le nom de la rivière voisine qui se jette dans la mer.
+Binic est donc l’embouchure de l’Ic.
+L"histoire de Binic remonte au Néolithique (entre 3500 et 1800 av. J.-C.).
+La Table de Margot (détruit en 1816 lors de travaux du port).
+Au Moyen Âge, Binic (alors appelée Benic) était un petit village d"au plus une vingtaine de maisons.
+Mais c"était toutefois un grand lieu de foires et de marchés où venaient les habitants des villages alentour.
+=== Charles Colbert de Croissy écrit en 1665 que " dans les ports de Binic il n"y a, que de petitz (petits) bâtiments (bâtiments) de cinquante à soixante thonneaux (tonneaux) qui s"y puissent retirer, la mer asseichant (asséchant) de fort loing (loin).
+[La côte est] gardée par la parroisse (paroisse) de Plelou (Plélo) qui fournit quatre gardes de cent hommes chacune, et la parroisse d"Estable (Étables-sur-Mer) qui en fournit quatre autres de pareil nombre ".
+= En 1821, grâce à François Le Saulnier de Saint-Jouan, un armateur binicais, avec l"appui de la duchesse d"Angoulême, fille de Louis XVI, Binic devient une commune à part entière en se détachant de la paroisse d"Étables-sur-Mer.
+Elle compte alors 1 611 habitants.
+Il faut attendre 1840 pour que les limites entre Binic et les communes d"Étables-sur-Mer et de Pordic soient définitivement arrêtées.
+Au XIXe siècle, Binic connut son apogée en devenant, en 1845, le premier port français pour la Grande Pêche.
+Le port recevait annuellement 150 à 160 navires et l"activité se partageait entre la pêche à Terre-Neuve et le cabotage (importation de sel, de vin, de bois du Nord, de farines et légumes).
+Binic était alors le premier port de pêche à la morue.
+La période correspondant au premier quart du XXe siècle, jusqu"au seuil des années 1930, est pour la commune celle d"une mutation en profondeur car l"activité de pêche à la morue à Terre-Neuve et en Islande y vit tant bien que mal ses dernières décennies.
+Elle va durer une trentaine d"années. Plus récemment s"est développée la pêche à la coquille Saint-Jacques, spécialité de la baie de Saint-Brieuc.
+Depuis 1992, les chalutiers binicais débarquent leur pêche au nouveau port de Saint-Quay-Portrieux, ville voisine de 6 kilomètres.
+= Entre 1906 et 1956, Binic a été desservie par une ligne des Chemins de fer départementaux des Côtes-du-Nord et a eu sa gare sur l"esplanade de la Banche, vaste espace remblayé et gagné sur la grève d"ailleurs construit à cet effet par l"ingénieur briochin Louis Auguste Harel de la Noë.
+Le chemin de fer a laissé à Binic des traces importantes: citons notamment les deux viaducs (viaduc de la Hasée dit du Chien noir en face de la station d"épuration et viaduc de Beaufeuillage en face de la zone artisanale) situés tous les deux le long de la en direction de Lantic.
+==== Le monument aux morts porte les noms de 31 personnes mortes pour la France durant la Seconde Guerre mondiale.
+", auquel est associé le nom du cours d"eau local (Ic), eau en vieux celtique, ce qui signifie donc estuaire de l"Ic.
+À comparer avec Benodet (" embouchure de l"Odet ").
+Le nom breton de la commune est Binig.
+comporte une zone artisanale où sont notamment situées les entreprises Binic Gastronomie et la minoterie Hinault.
+=== Binic est riche en monuments et lieux touristiques.
+Pour retracer son histoire, le Musée des traditions populaires de Binic regorge d"objets du passé, donnés par des institutions ou des particuliers, et présentés dans leur cadre d"origine.
+Ce sont aussi bien des objets de la vie quotidienne, que des instruments de pêche ou des vêtements traditionnels.
+Le musée évoque la vie quotidienne à Binic il y a un siècle, à travers une collection de coiffes, de costumes bretons et de d"objets divers se rapportant à la vie maritime et à la grande pêche.
+Des reconstitutions (salle de classe, forge, atelier de menuisier) complètent la visite.
+L"église de Binic s"appelle Notre-Dame-de-Bon-Voyage.
+Sa construction a été décidée à la place de l"ancienne chapelle Saint-Julien après l"instauration de Binic comme commune indépendante d"Étables-sur-Mer en 1821.
+Binic compte également la chapelle Saint-Gilles dans le quartier de la ville-Jacob, où a lieu une procession chaque premier dimanche de septembre.
+La chapelle privée Sainte-Anne est située rue de la Griselle.
+possède un très beau cimetière, situé sur les hauteurs qui dominent le bourg.
+Certains personnages connus y sont inhumés: Gérard Hennebert (1913-1953): résistant, Compagnon de la Libération.
+chirurgien, professeur à la Faculté de Médecine.
+Le Douarec (1924-2008): avocat à la cour d’appel de Rennes.
+François Le Saulnier de Saint-Jouan (1784-1847): armateur, fondateur et premier maire de la commune de Binic.
+Régis Le Saulnier de Saint-Jouan (1921-2005), archiviste et historien de Côtes d’Armor.
+Yoko Tani (Yoko Itani: 1928-1999), actrice japonaise qui tourna quelques films dans les années 1950 et qui fut l’épouse du comédien Roland Lesaffre.
+Les monuments les plus intéressants sont les suivants: La chapelle des Verry-Carfantan, famille d"armateurs de Binic.
+Le Suavé, Galerne, Le Noan, Petitjean.
+L"enclos de la famille Besnier-Guilloux, Les stèles de Louis, Samuel et Ange Fichet des Grèves, dont la tradition rapporte qu"ils ont été enterrés debout, La tombe de L. Marie qui porte un crâne et deux tibias, sans doute pour rappeler que, quelle que soit la notoriété du défunt, les hommes sont égaux devant la mort, Le monument funéraire insolite de Yoko Tani.
+Il existe à Binic trois plages donnant sur la Manche.
+L"avant-por" est une plage encadrée de pierres: des rochers à chaque extrémité et la digue la surplombant.
+Au-dessus de la plage, le sentier des douaniers offre un point de vue sur la mer.
+La plage de l"avant-port devient touristique à partir de 1906 avec la construction des premières cabines de bain en bois.
+La rampe en zigzag dite Suavé-Galerne est construite avant 1939.
+Le tunnel sous la falaise du Goulet est construit pendant la Seconde Guerre mondiale par les soldats allemands.
+La Banche est la plus grande plage de Binic.
+On y trouve une piscine, un bassin d"eau de mer et un club de plage pour animer les journées des plus jeunes.
+La plage du corps de garde est elle située dans un décor plus sauvage et est nettement moins fréquentée que les deux précédentes.
+Le port ==== Celui qui vit partir tant de marins au large de Terre-Neuve accueille aujourd"hui plus de 600 unités sur ponton et mouillage dans le bassin et l"avant-port.
+Ceinturé par 1300 m de quais, il est constitué d"un avant-port, de 4 hectares, et d"un bassin à flot, de 3, 35 hectares.
+= Depuis le XVIe siècle, la situation géographique privilégiée du marché et sa vocation maritime ont inscrit Binic dans l"histoire des foires et marchés.
+produits de la mer, de la terre, du négoce et de l"armement de navires.
+Plusieurs foires se déroulaient à date fixe chaque année.
+Depuis la Révolution française, ce marché a lieu chaque jeudi matin.
+Les Roseraies ") à Binic.
+Marcel Reinhard (1899-1973), historien décédé à Binic.
+) est une commune française située dans le département des Côtes-d"Armor, en région Bretagne.
+=== En 2010, le climat de la commune est de type climat océanique franc, selon une étude du CNRS s"appuyant sur une série de données couvrant la période 1971-2000.
+En 2020, Météo-France publie une typologie des climats de la France métropolitaine dans laquelle la commune est exposée à un climat océanique et est dans la région climatique Bretagne orientale et méridionale, Pays nantais, Vendée, caractérisée par une faible pluviométrie en été et une bonne insolation.
+Parallèlement l"observatoire de l"environnement en Bretagne publie en 2020 un zonage climatique de la région Bretagne, s"appuyant sur des données de Météo-France de 2009.
+La commune est, selon ce zonage, dans la zone " Intérieur ", exposée à un climat médian, à dominante océanique. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d’émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+Bobital est catégorisée bourg rural, selon la nouvelle grille communale de densité à définie par l"Insee en 2022.
+Elle appartient à l"unité urbaine de Dinan, une agglomération intra-départementale dont elle est une commune de la banlieue.
+Par ailleurs la commune fait partie de l"aire d"attraction de Dinan, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (66, 3 % en 2018), en diminution par rapport à 1990 (73, 1 %).
+La répartition détaillée en 2018 est la suivante: zones agricoles hétérogènes (41, 5 %), terres arables (19, 2 %), forêts (18 %), zones urbanisées (14, 7 %), prairies (5, 6 %), eaux continentales (1 %).
+L"évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+= Attesté sous la forme Borbytal au XVe siècle.
+Son nom gallo est Bobitau.
+La paroisse de Bobital, enclavée dans l"évêché de Saint-Malo, faisait partie du doyenné de Bobital relevant de l"évêché de Dol et était sous le vocable de saint Samson.
+4 sont morts durant la Seconde Guerre mondiale.
+Église paroissiale Saint-Samson, édifiée en 1856-1857, dont les vitraux ont fait l"objet en 2015-2016 d"un projet de restauration par la Fondation du Patrimoine.
+Le monument aux morts est situé place de l"Église.
+Le site de " France-Genweb " retrace l"identité de ces combattants de Bobital (régiment, classe, grade, matricule, lieu et cause de décès, voire parents, sépultures et décorations).
+D"autre part, une " plaque commémorative " est apposée dans l"église Saint-Samson avec la gravure reprenant Morts pour la Patrie 1914-1918 et les noms des 12 soldats de Bobital ainsi que le nom de leur village.
+Boqueho est une commune française située dans le département des Côtes-d"Armor, en région Bretagne.
+Boqueho appartient au pays historique du Trégor.
+= Attestée sous la forme Botgadou en 1198, Bocazou en 1486.
+Une autre explication suggère que le nom viendrait de bod (buisson en breton) et skav (sureau en breton), correspondant au symbole de Boqueho, un rameau de sureau, avec fleurs et fruits.
+Attesté en breton sous la forme Boska, écrit Boskazoù en breton unifié.
+=== Boqueho se trouve à vol d"oiseau à 6 km au sud de Châtelaudren, à au nord de Quintin, à à l"ouest de Saint-Brieuc et à au sud-est de Guingamp.
+La commune est située à la limite entre la Basse-Bretagne et la Haute-Bretagne.
+Boqueho est une commune très vallonnée de dont le point culminant est le Marc’halla à 284 m (on y trouve d"ailleurs le col de Marhalla (long de 2 km avec 4, 7 de pourcentage moyen par la ).
+Elle est bordée à l"ouest par la forêt départementale du Bois Meur et à l"est et au nord par le Leff.
+L"habitat est dispersé comme dans la plupart des communes rurales de l"Ouest de la France.
+La plupart des noms des hameaux sont d"origine bretonne.
+=== En 2010, le climat de la commune est de type climat océanique franc, selon une étude du Centre national de la recherche scientifique s"appuyant sur une série de données couvrant la période 1971-2000.
+En 2020, Météo-France publie une typologie des climats de la France métropolitaine dans laquelle la commune est exposée à un climat océanique et est dans la région climatique Finistère nord, caractérisée par une pluviométrie élevée, des températures douces en hiver (), fraîches en été et des vents forts.
+Parallèlement l"observatoire de l"environnement en Bretagne publie en 2020 un zonage climatique de la région Bretagne, s"appuyant sur des données de Météo-France de 2009.
+La commune est, selon ce zonage, dans la zone " Intérieur ", exposée à un climat médian, à dominante océanique. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d"émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+Au, Boqueho est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à définie par l"Insee en 2022.
+Elle est située hors unité urbaine.
+Par ailleurs la commune fait partie de l"aire d"attraction de Saint-Brieuc, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (87, 2 % en 2018), une proportion identique à celle de 1990 (87, 2 %).
+La répartition détaillée en 2018 est la suivante: zones agricoles hétérogènes (64 %), terres arables (21, 6 %), forêts (11, 5 %), prairies (1, 6 %), zones urbanisées (1, 3 %).
+L"évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+=== Boqueho fut le fief des Liscouët, illustres au XIVe siècle et au XVIe siècle.
+de Reims. Sous l"Ancien Régime, Boqueho appartenait à l"évêché de Tréguier et au comté de Goëlo.
+1 est mort durant la guerre d"Indochine.
+La commune fut bretonnante la plus grande partie de son histoire.
+Une carte de 1700 place Boquého en Basse-Bretagne (Botcaxo).
+Mais durant la grande recherche linguistique impériale menée par Charles Coquebert de Montbret, Boquého est placé en Haute-Bretagne.
+La chapelle Notre-Dame-de-Pitié, a été restaurée par des bénévoles, elle est gérée par l’association " les Amis de la Chapelle Notre-Dame de Pitié ".
+située à environ 2 km du bourg de Boquého, à proximité du Marc"hallah.
+Pardon le 15 août.
+Église Saint-Tugdual-et-Saint-Yves, fondée par les seigneurs Du Liscoët, située dans le bourg.
+La chapelle Saint-Blaise, fondée par la famille du Liscoët.
+Prendre la direction de Cohiniac.
+Après la Ville Blanche, croisement et prendre à droite direction Saint-Blaise.
+Un pardon s’y tient chaque premier dimanche d’août.
+Petite maison rue Du Rest.
+Elle a servi de refuge et de presbytère à l"abbé Le Sage.
+La mairie a été longtemps le presbytère de la paroisse.
+principalement implantés dans des locaux municipaux.
+Un canal est, dans le langage courant, un conduit, à ciel ouvert ou non, où circule de l"eau.
+Le mot prend un sens spécifique dans divers contextes.
+canal d"irrigation, voie servant à amener de l"eau dans une culture.
+Un canal est une protéine membranaire capable de transporter des métabolites.
+le canal médullaire.
+= Canal, gamme de fréquences (en télédiffusion et en radiodiffusion) assignée par une autorité gouvernementale pour l"exploitation d"une station.
+Canal adjacent, canal situé dans les fréquences latérales au canal utile.
+Canal de communication duplex, moyen de transporter l"information dans les deux sens (bidirectionnel).
+Canal de communication, modèle mathématique représentant un support de transmission d"une certaine quantité d"information depuis une source émettrice vers un destinataire récepteur (théorie de l"information).
+= Entreprises === Canal, bouquet de télévision par satellite (anciennement connu sous le nom Canalsat).
+Canal, société canadienne propriétaire de Canal Savoir.
+Canal, atelier d"architecture.
+Canal Académie, webradio liée à l"Institut de France.
+Canal+, chaîne de télévision française à péage.
+André Canal (1915-?
+Richard Canal (1953-), écrivain de science-fiction.
+canal du Rhône au Rhin, canal français qui relie la Saône, affluent navigable du Rhône, au Rhin.
+=== L"allée du Canal, voie située dans le 19e arrondissement de Paris (France).
+== le canal, hiéroglyphe égyptien.
+Bourbriac est une commune de l"Ouest de la France, bureau centralisateur de canton du département des Côtes-d"Armor, en région Bretagne.
+=== Bourbriac se situe dans le Trégor, en France, à 10 km au sud de Guingamp, en pays d"Argoat.
+=== En 2010, le climat de la commune est de type climat océanique franc, selon une étude du Centre national de la recherche scientifique s"appuyant sur une série de données couvrant la période 1971-2000.
+En 2020, Météo-France publie une typologie des climats de la France métropolitaine dans laquelle la commune est exposée à un climat océanique et est dans la région climatique Finistère nord, caractérisée par une pluviométrie élevée, des températures douces en hiver (), fraîches en été et des vents forts.
+Parallèlement l"observatoire de l"environnement en Bretagne publie en 2020 un zonage climatique de la région Bretagne, s"appuyant sur des données de Météo-France de 2009.
+Monts d"Arrée ", avec des hivers froids, peu de chaleurs et de fortes pluies. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d"émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+Bourbriac est catégorisée commune rurale à habitat très dispersé, selon la nouvelle grille communale de densité à définie par l"Insee en 2022.
+Elle est située hors unité urbaine.
+Par ailleurs la commune fait partie de l"aire d"attraction de Guingamp, dont elle est une commune de la couronne.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (78, 7 % en 2018), une proportion sensiblement équivalente à celle de 1990 (78, 9 %).
+La répartition détaillée en 2018 est la suivante: zones agricoles hétérogènes (42, 9 %), terres arables (33, 2 %), forêts (18, 8 %), prairies (2, 7 %), zones urbanisées (2, 1 %), milieux à végétation arbustive et/ou herbacée (0, 4 %).
+L"évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+== Toponymie == Le nom de la localité est attestée sous la forme Parrochia de Burgobriaci en 1371.
+Bourbriac est issu du breton bourc"h " bourg ", associé à l"anthroponyme Briac.
+=== Deroch, roi légendaire de Domnonée, aurait accordé à saint Briac le droit de construire un monastère près de son château (Coz-Castel).
+Briac quitte ensuite son monastère pour vivre dans un ermitage (Pénity-Briac).
+Parti à Rome, il revient mourir dans son monastère le.
+Ce récit rapporté par l"hagiographe Albert le Grand en 1636, sur la base de manuscrits disparus, semble toutefois fictif.
+Le culte du saint n"apparaît qu"au XIe siècle.
+=== La présence humaine sur le territoire de la commune est attestée dès le Néolithique comme en témoignent la présence de plusieurs mégalithes signalés au XIXe siècle et désormais détruits (dolmens de Kervoaic et de Guerzanguérit) ou toujours visibles (dolmen de Kerivole, Menhir de Creac"h-an-Archant, Tumulus de Tanouédou).
+fut découvert en août 1932 par un cultivateur au village de Kerivoa.
+Le trésor était constitué de plusieurs objets en or: trois lunules, un collier à palettes brisé et des fragments d"un diadème.
+Il se trouve aujourd"hui en vitrine au musée d"Archéologie nationale.
+= Bourbriac est une ancienne paroisse (zone forestière défrichée tardivement) qui est, semble-t-il, un démembrement de la paroisse primitive de Plésidy, et englobait jadis, outre le territoire actuel de Bourbriac, ceux de Coadout, Saint-Adrien, Gurunhuel et Pont-Melvez.
+Constitué en paroisse, ce minihy est, du milieu du XIIe siècle à la fin du XIIIe siècle, une possession de l’abbaye Saint-Melaine de Rennes.
+Le " voyer de Minibriac " (vicarius puis vigerius) est mentionné dès 1205 dans le Cartulaire de Quimperlé.
+La châtellenie, puis seigneurie de Minibriac apparaît dès 1284.
+Elle est jusqu’à la fin de l’Ancien Régime, une annexe de la châtellenie de Guingamp.
+Minihybriac (1158), puis Minibriac (1185) est le nom d’une église qui est qualifiée paroisse dès 1330.
+Par lettres du, le duc Jean V donne à Charles de Rohan, seigneur de Guéméné, la seigneurie de Minibriac, confisquée par la maison de Penthièvre.
+Le, Louis de Rohan, fils de Charles vend à Pierre de Bretagne, seigneur de Guingamp, les seigneuries de Minibriac et Plésidy (Mor., Pr.
+11, 1041 et 1364).
+=== À l"époque de Louis XIV, cinq convenants (Le Coskaer, Penquellen, Kéranrué, Kauffrédou et Saint-Houarneau), d"une dizaine d"ha chacun, habités par plusieurs familles élargies formant de véritables clans, vivant à l"étroit sur quelques parcelles, sont redevables envers l"abbaye Sainte-Croix de Guingamp d"une rente de dix sols, payable tous les sept ans, d"une ou deux poules, de la dîme, du droit de guet et de quelques jours de corvée. étaient entassées dans l"église de Bourbriac en 1684, ce qui posait des problèmes sanitaires.
+organisées dans tous les environs, et jusqu"à Callac, elles réunissent parfois sept cents à huit cents personnes, nu-pieds ou même à genoux.
+Les autorités procèdent à de nombreuses arrestations, suivie de libérations.
+treize autres personnes moururent de la rage entre mai et juillet, contaminées par les morsures.
+en 1905 " Bourbriac, où le saint patron, saint Briac, est invoqué pour la guérison de la folie et de l"épilepsie.
+(.) Les scènes sont affligeantes de cris, de convulsions des malheureux soutenus par leurs parents ou leurs amis pour franchir la porte du sanctuaire.
+On les pousse, parfois on les frappe pour les obliger à passer le seuil, car ils doivent, pour guérir, faire l"expérience pendant sept années de suite, et, s"ils font un faux pas, ils sont obligés à recommencer ".
+Le Cozler, Jean Le Mogne et Arthur Rannou ont été décorés de la Croix de guerre avec étoile de bronze et Théophile Steunou de la Médaille militaire et de la Croix de guerre avec palme.
+le par un tribunal militaire allemand et exécutés le même jour au camp d"aviation de Servel près de Lannion.
+-d"Armor en région Bretagne.
+=== En 2010, le climat de la commune est de type climat océanique franc, selon une étude du Centre national de la recherche scientifique s"appuyant sur une série de données couvrant la période 1971-2000.
+Pays nantais, Vendée ".
+Parallèlement l"observatoire de l"environnement en Bretagne publie en 2020 un zonage climatique de la région Bretagne, s"appuyant sur des données de Météo-France de 2009.
+La commune est, selon ce zonage, dans la zone " Intérieur ", exposée à un climat médian, à dominante océanique. Pour la période 1971-2000, la température annuelle moyenne est de, avec une amplitude thermique annuelle de.
+de, avec de précipitations en janvier et en juillet, est de et le cumul annuel moyen de précipitations est de.
+Pour l"avenir, les paramètres climatiques de la commune estimés pour 2050 selon différents scénarios d"émission de gaz à effet de serre sont consultables sur un site dédié publié par Météo-France en novembre 2022.
+Au, Bourseul est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à définie par l"Insee en 2022.
+Elle est située hors unité urbaine et hors attraction des villes.
+Land Cover (CLC), est marquée par l"importance des territoires agricoles (91, 2 % en 2018), une proportion sensiblement équivalente à celle de 1990 (91, 5 %).
+La répartition détaillée en 2018 est la suivante: terres arables (60, 1 %), prairies (18, 9 %), zones agricoles hétérogènes (12, 1 %), forêts (7, 4 %), zones urbanisées (1, 4 %).
+L"évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire: la carte de Cassini (XVIIIe siècle), la carte d"état-major (1820-1866) et les cartes ou photos aériennes de l"IGN pour la période actuelle (1950 à aujourd"hui).
+== Toponymie == Son nom vient, d"après Bernard Tanguy, en s"appuyant sur les graphies médiévales Borsoult au XIIIe siècle, Boursout au, du vieux breton borr que l"on retrouve avec un sens de protubérance, bosse, gros, important et soult (" domaine appartenant au fisc ").
+1 est mort durant la guerre d"Algérie.
+Né à Bourseul et chaudronnier de métier, Francis Créno s"installe dans la région parisienne.
+Pour avoir distribué des tracts jugés subversifs, il est condamné à 15 ans de prison.
+Le 5 décembre 1941, à la suite d"un attentat contre l"armée d"occupation, les autorités allemandes décident d"exécuter une centaine d"otages " qui avaient des rapports certains avec des auteurs des attentats ".
+Le 15 décembre 1941, les 70 otages, dont Francis Créno, furent fusillés au Mont-Valérien.
+Il avait 32 ans.
+L"église Saint-Nicodème, du XIIe siècle, comprenant un porche sud conservant une porte romane, avec entrée à double meneau central.
+Des masques ornent les chapiteaux.
+La croix de cimetière du XVIIIe siècle, situé au pied de l"église, reposant sur un socle portant les signes sculptés des quatre évangélistes.
+Le château de Beaubois du XVIIe siècle.
+Moulin du Pont Loyer.
+Nicodeme Bourseul 2. png|Église Saint-Nicodème.
+Nicodeme Bourseul 3. png|Église Saint-Nicodème.
+Nicodeme Bourseul 5. png|Église Saint-Nicodème.
+Image: Croix bourseul 1. png|Croix.
+Croix bourseul 2. png|Croix côté église.
+Croix bourseul 3. png|Croix côté opposé.
+Image: Croix bourseul 6. png|Socle de la croix face 1.
+Image: Croix bourseul 4. png|Socle de la croix face 2.
+Croix bourseul 5. png|Socle de la croix face 3.
+Croix bourseul 7. png|Socle de la croix face 4.
+Chateau Beaubois Bourseul 2. png|Château Beaubois.
+En linguistique, des mots homographes sont des mots qui s"écrivent de la même manière, tout en se prononçant ou non de façon différente.
+S"ils se prononcent de la même façon, ils sont alors également homophones.
+Homographes comme homophones font partie de la famille des homonymes.
+Le contraire de l"homographie est l"hétérographie.
+Certains mots homographes se distinguent dans leur prononciation uniquement par la position de l"accent tonique.
+C"est le cas par exemple de mots néerlandais, où on les appelle dans ce cas " ou " et où l"accent tonique peut alors être explicité au moyen d"accents aigus.
+=== Il se gare à la gare sans crier gare.
+Je vais d"abord te dire qu"il est d"abord agréable.
+On ne badine pas avec une badine.
+À Calais, je calais ma voiture.
+Cette dame dame le sol.
+Je ne pense pas qu"il faille relever la faille de son raisonnement.
+Le mousse gratte la mousse de la coque.
+Mets la poêle sur le poêle.
+Tu joues avec ses joues.
+Un avocat mange un avocat.
+Un bleu s"est fait un bleu.
+Rose arrose la rose rose.
+Nous portions nos portions.
+Les poules du couvent couvent.
+Mes fils ont cassé mes fils.
+Je vis ces vis.
+peut-on s"y fier?
+Nous éditions de belles éditions.
+Je suis content qu"ils nous content cette histoire.
+Il convient qu"ils convient leurs amis.
+Ils ont un caractère violent et ils violent leurs promesses.
+Ces dames se parent de fleurs pour leur parent.
+c"est un bon expédient.
+moi, je suis moins négligent.
+Ils résident à Paris chez le résident d"une ambassade étrangère.
+Ces cuisiniers excellent à composer cet excellent plat.
+Les poissons affluent d"un affluent de la rivière.
+Nous objections beaucoup de choses à vos objections.
+Nous nous oignons de purée d"oignons.
+Nous relations nos relations.
+Il est né à l"est.
+Tu as un as dans ton jeu.
+J"ai fait un nœud de chaise avec ce bout de bout.
+La Saponaire officinale (Saponaria officinalis) est une plante herbacée vivace de la famille des Caryophyllaceae.
+On l"appelle aussi savonnaire, savonnière, saponière, herbe à savon, herbe à foulon, savon des fossés ou savon de fosse.
+C"est une plante glabre à tige robuste cylindrique et dure de 40 à 80 cm, foisonnante voire envahissante grâce au développement de ses rhizomes, facile à cultiver.
+Ses feuilles ovales opposées, vert tendre, pointues sont sillonnées par 3 nervures longitudinales, les inférieures pétiolées.
+Ses fleurs, qui peuvent être doubles, sont légèrement parfumées et poussent en cymes denses.
+Elles ont cinq pétales blancs ou rose pâle qui forment un cercle d"environ deux centimètres de diamètre.
+La période de floraison est de juin à octobre.
+Les fruits sont des capsules déhiscentes qui contiennent de petites graines brun-noir, arrondies, en forme de haricot d"environ 1, 5 millimètre de longueur.
+La maturation des fruits a lieu de septembre à octobre.
+Le nombre de chromosomes est de 2n = 28.
+Les fleurs roses doubles ressemblent beaucoup à celles des Phlox ou des Silènes.
+La floraison a lieu d"avril à juillet.
+L"espèce n"est pas encore évaluée à l"échelle mondiale par l"UICN.
+En Europe et en France elle est classée comme non préoccupante.
+Cette plante possède des propriétés dépuratives, diurétiques, cholérétiques et vermifuges.
+On l"emploie contre les rhumatismes et la goutte, contre certaines dermatoses et comme expectorant pour les affections de la cavité orale (angines, aphtes, etc.).
+La décoction de Saponaire appliquée sur le visage permet de lutter efficacement contre les maladies de la peau telles que l"acné.
+Les Romains en mettaient dans leur bain pour guérir les démangeaisons.
+pour nettoyer les plaies des lépreux.
+Les graines de la Saponaire officinale contiennent de la saponine et aussi de la saporine, une protéine inhibitrice de l"activité ribosomique (activité N-glycosidase) de la famille de la ricine, de la curcine et de l"abrine.
+La saponine et la saporine peuvent s"avérer toxique en fonction de la quantité ingérée.
+L"ingestion d"une macération de feuille dans l"eau a occasionné des accidents graves avec tremblements, bouche sèche, paralysie de la langue et dilatation des pupilles.
+= Comme le bois de Panama, les sommités fleuries ou les rhizomes pouvaient remplacer le savon pour laver les vêtements délicats susceptibles de se décolorer.
+On l"utilisait également pour nettoyer les tabliers noirs.
+C"est parce qu"elle contient de la saponine, une substance qui a la propriété de faire mousser comme du savon, que la Saponaire officinale porte aussi le nom d"" herbe à savon ", " savon du fossé ", " savonnière ", " laurier fleuri ", " herbe à femme ".
+Lorsque séchées et nettoyées, les racines peuvent servir dans la fabrication d"une poudre qu"utilisaient jadis les habitants pour se laver les mains.
+Mélangée à de la soude, elle pouvait également dégraisser et blanchir les laines et dentelles pâles, d"où son autre nom d"" herbe à foulon ".
+Natif ", et pour la fabrication du fameux Halva (Turkish Halva).
+Polichinelle est un personnage de la Commedia dell"arte ainsi qu"une marionnette.
+Polichinelle parlait à qui voulait l"entendre en plus d"être menteur et parfois cruel.
+En typographie, on appelle polichinelle la représentation réduite ou à l"échelle d"un document comportant textes, images et illustrations mis en pages.
+Ce document permet de visualiser l"aspect final de l"ouvrage avant de passer à l"étape de production.
+Polichinelle est également le nom donné à une statuette féminine en stéatite verte datée du gravettien, découverte par Édouard Piette.
+Polichinelle est le titre d"une chanson de Chantal Goya.
+Polichinelle est le titre d"une chanson de France Gall (1967).
+Polichinelle est le titre d"une chanson de Rone et Flavien Berger (2021).
+En français familier (argot), l"expression " avoir un polichinelle dans le tiroir " signifie être enceinte.
+C"est aussi le nom donné à un dispositif scénique permettant de dérouler un fond de scène moyennant une barre cylindrique autour de laquelle s"enroule ou se déroule une toile, en tirant ou en lâchant une corde enroulée dans une extrémité autour de la barre dans le sens opposé de la toile.
+À Fosses-la-Ville (Belgique), le carnaval du Laetare est connu depuis le XIXe siècle pour la sortie des Chinels (nom qui serait une contraction de polichinelle), dont le costume est directement inspiré de celui du polichinelle.
+est un procédé d"impression qui est l’amélioration de la lithographie, remplaçant la pierre lithographique par une plaque souple (aluminium ou matière plastique), adaptée à un cylindre, et l"ajout d"un blanchet autour d"un cylindre porte-blanchet (ou cylindre offset), entre le cylindre porte-plaque et le papier.
+Le procédé d"impression repose sur le principe lithographique qui met en jeu par répulsion, l"encre grasse, l"eau et des vernis sélectifs.
+Le procédé offset est actuellement le procédé majeur d"impression professionnelle.
+Son succès est dû à sa souplesse et sa capacité à s"adapter à une large gamme de produits.
+L"offset permet de couvrir une gamme de tirages relativement large.
+En effet, le procédé est préférable à d"autres procédés jusqu"à quelques centaines de milliers d"exemplaires.
+Au-delà, on lui préférera l"héliogravure.
+De plus, ce procédé d"impression fournit des produits de qualité à un coût relativement faible.
+Parmi ses applications, on trouve les publications de tous genres (presses quotidienne et périodique, publicité, livres, catalogues, brochures…), des emballages (cartons, étiquettes…).
+L"impression est également possible sur divers supports (papier, carton, polymère, métal…).
+L"encre issue de l"encrier est au moyen de la batterie d"encrage.
+Des rouleaux distributeurs effectuent un va-et-vient et permettent d"étirer le film d"encre.
+en contact avec la forme imprimante déposent l"encre grasse sur les zones adéquates de la plaque offset.
+Des vis de réglage de l"encrier réglables manuellement, ou des segments d"encrier commandés à distance automatiquement, permettent d"écarter plus ou moins la lame de l"encrier du ducteur, ce qui permet de doser zone par zone le débit d"encre nécessaire à l"impression du document.
+Pour augmenter le débit d"encre dans toute la batterie d"encrage, on peut accélérer la vitesse du ducteur.
+Le nombre important de rouleaux permet un étalement homogène du film d"encre.
+L"encre est par la suite déposée sur la plaque offset où elle ne persistera que sur les zones imprimantes (les zones non-imprimantes sont protégées par de l"eau dans le cas de l"offset par voie humide et par une couche de silicone dans le cas de l"offset par voie sèche).
+L"encre est alors transmise par pression au blanchet, un matériau caoutchouteux qui améliore la qualité du transfert du film d"encre de la plaque sur le papier.
+Le passage par un blanchet évite l"usure prématurée de la plaque offset et fait intervenir un élément compressible, le blanchet, qui permet d"améliorer le transfert de l"encre et de corriger les éventuels défauts de surface du support d"impression. En offset, la forme imprimante est quasi plane (les différences de relief sont de l"ordre du micromètre), contrairement aux autres procédés (en creux pour l"héliogravure et en relief pour la flexographie).
+La distinction entre les zones imprimantes et les zones non-imprimantes ne se fait que par la différence des propriétés physico-chimiques des zones en question.
+== L"offset par voie humide est fondée sur l"antagonisme entre l"eau et la graisse qui sont non miscibles.
+La plaque offset possède une base, souvent en aluminium servant de support à deux couches superposées: une couche hydrophile, généralement un sel, surmontée d"une couche photosensible lipophile, généralement en cuivre ou en polymère.
+Pour créer la forme imprimante, la plaque offset est gravée ou insolée au laser par le procédé computer-to-plate qui retire une partie de la couche photosensible afin de former la zone imprimante avec la couche photosensible lipophile restante et la zone non-imprimante avec la couche hydrophile en dessous.
+La plaque offset est ensuite calée sur le cylindre porte-plaque de la presse offset, dans laquelle elle va être successivement humidifiée par une solution de mouillage, puis encrée avec de l"encre grasse: la couche hydrophile (donc lipophobe) accepte l"eau et repousse l"encre grasse tandis que la couche lipophile (donc hydrophobe) accepte l"encre grasse et repousse l"eau.
+Le transfert de l"encre sur le papier s"effectue alors par un double report: de la plaque sur le blanchet en caoutchouc d"abord, puis du blanchet sur le papier ensuite.
+Les parties en sel ne sont lipophobes que si elles sont humides, sinon l"encre adhérera également sur celles-ci.

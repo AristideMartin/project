@@ -1,0 +1,2 @@
+Vîngt-tch"ieune, connue étout coumme blackjack, est eune gamme dé cartes. Nou la joue coumme chennechîn: deux cartes sont données, ieune pouor lé donneux et l’aut’ pouor lé joueux. Lé joueux dait prendre acouo eune carte et pis chouaîsi s’i’ veurt prendre acouo des cartes. L’idée d’la gamme est d’arriver à vîngt-tch’iun ou d’aver la pus haute mèrque sans pâsser vîngt-tch’ieun.
+Si l’joueux pâsse vîngt-tch’iun, il a pèrdu. S’i’ décide dé garder ses cartes, ch’est l’tou au donneux dé jouer. S’il èrchait pus d’mèrques qué l’joueux sans pâsser vîngt-tch’iun, il a battu lé joueux.
